@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - కుక్కీలు, స్థానిక నిల్వ మరియు సెషన్ నిల్వ మేనేజర్"
+    },
+    "sa_ext_description": {
+        "message": "ఎంచుకున్న ట్యాబ్ కోసం కుక్కీలు, స్థానిక నిల్వ మరియు సెషన్ నిల్వను సులభంగా నిర్వహించండి."
+    },
+    "sa_ph_search": {
+        "message": "శోధన కీ లేదా విలువ..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "JSON ఫార్మాట్‌లో దిగుమతి చేసుకోవడానికి కుక్కీలను ఇక్కడ ఉంచండి"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "JSON ఆకృతిలో దిగుమతి చేయడానికి కీ/విలువ జతలను ఇక్కడ ఉంచండి"
+    },
+    "sa_lbl_local_storage": {
+        "message": "స్థానిక నిల్వ"
+    },
+    "sa_lbl_session_storage": {
+        "message": "సెషన్ నిల్వ"
+    },
+    "sa_lbl_cookies": {
+        "message": "కుక్కీలు"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "చివరి డౌన్‌లోడ్ మార్గాన్ని గుర్తుంచుకో"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "JWTని కాపీ చేయడానికి ఎనేబుల్ బటన్"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "రైట్-క్లిక్ ద్వారా తెరవబడే సందర్భ మెనులో 'StorageAce'ని చూపు"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "కుకీల డౌన్‌లోడ్ ఫార్మాట్"
+    },
+    "sa_lbl_name": {
+        "message": "పేరు"
+    },
+    "sa_lbl_value": {
+        "message": "విలువ"
+    },
+    "sa_lbl_domain": {
+        "message": "డొమైన్"
+    },
+    "sa_lbl_path": {
+        "message": "మార్గం"
+    },
+    "sa_lbl_storeid": {
+        "message": "స్టోర్ ఐడి"
+    },
+    "sa_lbl_expiration": {
+        "message": "గడువు తేదీ"
+    },
+    "sa_lbl_samesite": {
+        "message": "అదే సైట్"
+    },
+    "sa_lbl_hostonly": {
+        "message": "హోస్ట్ మాత్రమే"
+    },
+    "sa_lbl_session": {
+        "message": "సెషన్"
+    },
+    "sa_lbl_secure": {
+        "message": "సురక్షితమైన"
+    },
+    "sa_lbl_httponly": {
+        "message": "Http మాత్రమే"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "JWTని కాపీ చేయండి"
+    },
+    "sa_btn_add": {
+        "message": "జోడించు"
+    },
+    "sa_btn_save": {
+        "message": "సేవ్"
+    },
+    "sa_btn_ok": {
+        "message": "అలాగే"
+    },
+    "sa_btn_cancel": {
+        "message": "రద్దు చేయండి"
+    },
+    "sa_btn_close": {
+        "message": "దగ్గరగా"
+    },
+    "sa_back": {
+        "message": "వెనుకకు"
+    },
+    "sa_btn_save_settings": {
+        "message": "అమరికలను భద్రపరచు"
+    },
+    "sa_tltp_settings": {
+        "message": "సెట్టింగ్‌లు"
+    },
+    "sa_tltp_refresh": {
+        "message": "రిఫ్రెష్"
+    },
+    "sa_tltp_import_json": {
+        "message": "JSONని దిగుమతి చేయి"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "ఎంచుకున్న అంశాలను తొలగించు"
+    },
+    "sa_tltp_download_selected": {
+        "message": "ఎంచుకున్న అంశాలను డౌన్‌లోడ్ చేయి"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "ఎంచుకున్న అంశాలను కాపీ చేయి"
+    },
+    "sa_tltp_view_selected": {
+        "message": "ఎంచుకున్న అంశాలను json ఆకృతిలో వీక్షించండి"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "ఎంచుకున్న అంశాలను json ఆకృతిలో సవరించండి"
+    },
+    "sa_tltp_edit": {
+        "message": "సవరించు"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "చదవడానికి మాత్రమే సెట్"
+    },
+    "sa_tltp_protected": {
+        "message": "రక్షిత"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "అన్ని డొమైన్‌లలో రక్షిత కుక్కీలను వీక్షించండి"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "రక్షిత కుక్కీల జాబితా నుండి తీసివేయి"
+    },
+    "sa_txt_selected_count": {
+        "message": "$totalRowsCount$లో $selectedRowsCount$ ఎంచుకోబడింది",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "అందంగా"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "కుకీని జోడించు"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "కుకీని సవరించు"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "కుకీని వీక్షించండి"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "కీ/విలువను జోడించు"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "ఎడిట్ కీ/విలువ"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "అన్ని రక్షిత కుక్కీలు"
+    },
+    "sa_txt_rate": {
+        "message": "StorageAceని రేట్ చేయండి మరియు అభిప్రాయాన్ని అందించండి"
+    },
+    "sa_msg_no_data_found": {
+        "message": "డేటా కనుగొనబడలేదు"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URLలో తప్పనిసరిగా http(లు) ప్రోటోకాల్ ఉండాలి."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "ఎంచుకున్న నిల్వ రకంలో JWT ఏదీ కనుగొనబడలేదు!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "దయచేసి కనీసం 1 అంశాన్ని ఎంచుకోండి!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "ఈ పొడిగింపును అజ్ఞాత మోడ్‌లో అమలు చేయడానికి, దయచేసి ఇక్కడ స్క్రీన్‌లోని సెట్టింగ్‌ని అప్‌డేట్ చేయండి."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "అజ్ఞాత మోడ్‌లో ఈ పొడిగింపు అమలును అనుమతించకుండా ఉండటానికి, దయచేసి ఇక్కడ స్క్రీన్‌లోని సెట్టింగ్‌ని నవీకరించండి."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "రక్షిత కుక్కీలను మార్చలేరు - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "కుకీలను విజయవంతంగా సెట్ చేసారు -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "కుకీలను సెట్ చేయడంలో విఫలమైంది - "
+    },
+    "sa_col_name": {
+        "message": "పేరు"
+    },
+    "sa_col_key": {
+        "message": "కీ"
+    },
+    "sa_col_value": {
+        "message": "విలువ"
+    },
+    "sa_reload": {
+        "message": "రీలోడ్"
+    },
+    "sa_delete": {
+        "message": "తొలగించు"
+    },
+    "sa_unprotect": {
+        "message": "రక్షణ లేదు"
+    },
+    "sa_import": {
+        "message": "దిగుమతి"
+    },
+    "sa_export": {
+        "message": "ఎగుమతి"
+    },
+    "sa_search": {
+        "message": "వెతకండి"
+    },
+    "sa_copy": {
+        "message": "కాపీ"
+    },
+    "sa_view_json": {
+        "message": "JSONని వీక్షించండి"
+    },
+    "sa_edit_json": {
+        "message": "JSONని సవరించు"
+    },
+    "sa_clear_quick_filters": {
+        "message": "త్వరిత వడపోతలను క్లియర్ చేయండి"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "గరిష్ట కుకీ వయస్సు పరిమితి"
+    },
+    "sa_lbl_max_age": {
+        "message": "గరిష్ట వయస్సు"
+    },
+    "sa_lbl_minute": {
+        "message": "నిమిషాలు"
+    },
+    "sa_lbl_hour": {
+        "message": "గంటలు"
+    },
+    "sa_lbl_day": {
+        "message": "రోజులు"
+    },
+    "sa_lbl_month": {
+        "message": "నెలల"
+    },
+    "sa_lbl_year": {
+        "message": "సంవత్సరాలు"
+    },
+    "sa_invalid_json": {
+        "message": "చెల్లని JSON"
+    },
+    "sa_block": {
+        "message": "బ్లాక్"
+    },
+    "sa_block_rules": {
+        "message": "అన్ని బ్లాక్ చేయబడిన కుక్కీలు"
+    },
+    "sa_edit_block_rule": {
+        "message": "బ్లాక్ కుకీ నియమాన్ని సవరించు"
+    },
+    "sa_add_block_rule": {
+        "message": "బ్లాక్ కుకీ నియమాన్ని జోడించు"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "చెల్లని కుక్కీ ఫార్మాట్."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "బ్లాక్ చేయబడిన కుక్కీలు -"
+    },
+    "sa_block_by_domain": {
+        "message": "డొమైన్ ద్వారా బ్లాక్ చేయండి:"
+    },
+    "sa_block_by_name": {
+        "message": "పేరు ద్వారా నిరోధించు:"
+    },
+    "sa_block_by_value": {
+        "message": "విలువ ఆధారంగా నిరోధించు:"
+    },
+    "sa_protect": {
+        "message": "రక్షించడానికి"
+    },
+    "sa_all_backups": {
+        "message": "అన్ని బ్యాకప్‌లు"
+    },
+    "sa_creation_date": {
+        "message": "సృష్టించిన తేదీ"
+    },
+    "sa_cookies": {
+        "message": "కుకీ కౌంట్"
+    },
+    "sa_invalid_format": {
+        "message": "చెల్లని ఫార్మాట్. చెల్లుబాటు అయ్యే లక్షణాలు: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "కాపీ చేయబడింది!"
+    },
+    "sa_saved": {
+        "message": "సేవ్ చేయబడింది!"
+    },
+    "sa_restore": {
+        "message": "కుకీలను పునరుద్ధరించు"
+    },
+    "sa_lbl_all_domains": {
+        "message": "అన్ని డొమైన్‌లు"
+    },
+    "sa_path_root": {
+        "message": "మార్గం = /"
+    },
+    "sa_samesite_none": {
+        "message": "అదే సైట్ = ఏదీ లేదు"
+    },
+    "sa_samesite_lax": {
+        "message": "అదే సైట్ = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "అదే సైట్ = కఠినమైన"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "అదే సైట్ = పరిమితి లేదు"
+    },
+    "sa_lbl_all_frames": {
+        "message": "అన్ని ఫ్రేమ్‌లు"
+    }
+}

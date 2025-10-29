@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - piškotki, lokalni pomnilnik in upravitelj shranjevanja sej"
+    },
+    "sa_ext_description": {
+        "message": "Preprosto upravljanje piškotkov, lokalnega pomnilnika in shranjevanja sej za izbrani zavihek."
+    },
+    "sa_ph_search": {
+        "message": "Iskalni ključ ali vrednost ..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Sem postavite piškotke za uvoz v formatu JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Tukaj postavite pare ključ/vrednost za uvoz v formatu JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Lokalna shramba"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Shranjevanje seje"
+    },
+    "sa_lbl_cookies": {
+        "message": "Piškotki"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Zapomni si pot zadnjega prenosa"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Omogoči gumb za kopiranje JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Prikaži 'StorageAce' v kontekstnem meniju, ki se odpre z desnim klikom"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Format prenosa piškotkov"
+    },
+    "sa_lbl_name": {
+        "message": "Ime"
+    },
+    "sa_lbl_value": {
+        "message": "Vrednost"
+    },
+    "sa_lbl_domain": {
+        "message": "Domena"
+    },
+    "sa_lbl_path": {
+        "message": "Pot"
+    },
+    "sa_lbl_storeid": {
+        "message": "StoreId"
+    },
+    "sa_lbl_expiration": {
+        "message": "expirationDate"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Samo gostitelj"
+    },
+    "sa_lbl_session": {
+        "message": "Seja"
+    },
+    "sa_lbl_secure": {
+        "message": "Varno"
+    },
+    "sa_lbl_httponly": {
+        "message": "Samo Http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Kopiraj JWT"
+    },
+    "sa_btn_add": {
+        "message": "Dodaj"
+    },
+    "sa_btn_save": {
+        "message": "Shrani"
+    },
+    "sa_btn_ok": {
+        "message": "V REDU"
+    },
+    "sa_btn_cancel": {
+        "message": "Prekliči"
+    },
+    "sa_btn_close": {
+        "message": "Zapri"
+    },
+    "sa_back": {
+        "message": "Nazaj"
+    },
+    "sa_btn_save_settings": {
+        "message": "Shrani nastavitve"
+    },
+    "sa_tltp_settings": {
+        "message": "Nastavitve"
+    },
+    "sa_tltp_refresh": {
+        "message": "Osveži"
+    },
+    "sa_tltp_import_json": {
+        "message": "Uvozi JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Izbriši izbrane elemente"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Prenesi izbrane elemente"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kopiraj izbrane elemente"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Ogled izbranih elementov v formatu json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Uredi izbrane elemente v formatu json"
+    },
+    "sa_tltp_edit": {
+        "message": "Uredi"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Nastavi kot samo za branje"
+    },
+    "sa_tltp_protected": {
+        "message": "Zaščiteno"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Ogled zaščitenih piškotkov v vseh domenah"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Odstrani s seznama zaščitenih piškotkov"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ od $totalRowsCount$ izbranih",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Polepšati"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Dodaj piškotek"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Uredi piškotek"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Ogled piškotka"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Dodaj ključ/vrednost"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Uredi ključ/vrednost"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Vsi zaščiteni piškotki"
+    },
+    "sa_txt_rate": {
+        "message": "Ocenite StorageAce in pošljite povratne informacije"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Ni podatkov"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL mora imeti protokol http(s)."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "V izbrani vrsti pomnilnika ni bilo mogoče najti JWT!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Prosimo, izberite vsaj 1 element!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Če želite tej razširitvi omogočiti delovanje v načinu brez beleženja zgodovine, tukaj posodobite nastavitev na zaslonu."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Če želite onemogočiti izvajanje te razširitve v načinu brez beleženja zgodovine, posodobite nastavitev na zaslonu tukaj."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Zaščitenih piškotkov ni mogoče spremeniti - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Uspešno nastavljeni piškotki - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Nastavitev piškotkov ni uspela - "
+    },
+    "sa_col_name": {
+        "message": "Ime"
+    },
+    "sa_col_key": {
+        "message": "Ključ"
+    },
+    "sa_col_value": {
+        "message": "Vrednost"
+    },
+    "sa_reload": {
+        "message": "Ponovno naloži"
+    },
+    "sa_delete": {
+        "message": "Izbriši"
+    },
+    "sa_unprotect": {
+        "message": "Odstrani zaščito"
+    },
+    "sa_import": {
+        "message": "Uvoz"
+    },
+    "sa_export": {
+        "message": "Izvoz"
+    },
+    "sa_search": {
+        "message": "Iskanje"
+    },
+    "sa_copy": {
+        "message": "Kopirati"
+    },
+    "sa_view_json": {
+        "message": "Ogled JSON"
+    },
+    "sa_edit_json": {
+        "message": "Uredi JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Počisti hitre filtre"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Omeji največjo starost piškotka"
+    },
+    "sa_lbl_max_age": {
+        "message": "Maksimalna starost"
+    },
+    "sa_lbl_minute": {
+        "message": "Minute"
+    },
+    "sa_lbl_hour": {
+        "message": "Ure"
+    },
+    "sa_lbl_day": {
+        "message": "Dnevi"
+    },
+    "sa_lbl_month": {
+        "message": "Meseci"
+    },
+    "sa_lbl_year": {
+        "message": "Leta"
+    },
+    "sa_invalid_json": {
+        "message": "Neveljaven JSON"
+    },
+    "sa_block": {
+        "message": "Blokiraj"
+    },
+    "sa_block_rules": {
+        "message": "Vsi blokirani piškotki"
+    },
+    "sa_edit_block_rule": {
+        "message": "Uredi pravilo za blokiranje piškotkov"
+    },
+    "sa_add_block_rule": {
+        "message": "Dodaj pravilo za blokiranje piškotkov"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Neveljavna oblika piškotka."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Blokirani piškotki - "
+    },
+    "sa_block_by_domain": {
+        "message": "Blokiraj po domeni:"
+    },
+    "sa_block_by_name": {
+        "message": "Blokiraj po imenu:"
+    },
+    "sa_block_by_value": {
+        "message": "Blokiraj po vrednosti:"
+    },
+    "sa_protect": {
+        "message": "Zaščititi"
+    },
+    "sa_all_backups": {
+        "message": "Vse varnostne kopije"
+    },
+    "sa_creation_date": {
+        "message": "Datum nastanka"
+    },
+    "sa_cookies": {
+        "message": "Število piškotkov"
+    },
+    "sa_invalid_format": {
+        "message": "Neveljavna oblika. Veljavne lastnosti so: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Kopirano!"
+    },
+    "sa_saved": {
+        "message": "Shranjeno!"
+    },
+    "sa_restore": {
+        "message": "Obnovi piškotke"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Vse domene"
+    },
+    "sa_path_root": {
+        "message": "Pot = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Brez"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Strogo"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Brez omejitev"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Vsi okvirji"
+    }
+}

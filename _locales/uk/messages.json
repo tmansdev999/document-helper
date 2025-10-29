@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - файли cookie, локальне сховище та менеджер зберігання сеансів"
+    },
+    "sa_ext_description": {
+        "message": "Легке керування файлами cookie, локальним сховищем і сховищем сеансів для вибраної вкладки."
+    },
+    "sa_ph_search": {
+        "message": "Ключ або значення пошуку..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Помістіть тут файли cookie для імпорту у форматі JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Розмістіть тут пари ключ/значення для імпорту у форматі JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Локальне сховище"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Зберігання сеансів"
+    },
+    "sa_lbl_cookies": {
+        "message": "Печиво"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Запам'ятати шлях останнього завантаження"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Увімкнути кнопку копіювання JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Показати 'StorageAce' у контекстному меню, яке відкривається клацанням правою кнопкою миші"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Формат завантаження файлів cookie"
+    },
+    "sa_lbl_name": {
+        "message": "назва"
+    },
+    "sa_lbl_value": {
+        "message": "Значення"
+    },
+    "sa_lbl_domain": {
+        "message": "Домен"
+    },
+    "sa_lbl_path": {
+        "message": "Шлях"
+    },
+    "sa_lbl_storeid": {
+        "message": "storeId"
+    },
+    "sa_lbl_expiration": {
+        "message": "термін придатності"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Тільки хост"
+    },
+    "sa_lbl_session": {
+        "message": "Сесія"
+    },
+    "sa_lbl_secure": {
+        "message": "Безпечний"
+    },
+    "sa_lbl_httponly": {
+        "message": "Тільки Http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Копіювати JWT"
+    },
+    "sa_btn_add": {
+        "message": "Додати"
+    },
+    "sa_btn_save": {
+        "message": "Зберегти"
+    },
+    "sa_btn_ok": {
+        "message": "В ПОРЯДКУ"
+    },
+    "sa_btn_cancel": {
+        "message": "Скасувати"
+    },
+    "sa_btn_close": {
+        "message": "Закрити"
+    },
+    "sa_back": {
+        "message": "Назад"
+    },
+    "sa_btn_save_settings": {
+        "message": "Зберегти налаштування"
+    },
+    "sa_tltp_settings": {
+        "message": "Налаштування"
+    },
+    "sa_tltp_refresh": {
+        "message": "Оновити"
+    },
+    "sa_tltp_import_json": {
+        "message": "Імпорт JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Видалити вибрані елементи"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Завантажити вибрані елементи"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Копіювати вибрані елементи"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Переглянути вибрані елементи у форматі json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Редагувати вибрані елементи у форматі json"
+    },
+    "sa_tltp_edit": {
+        "message": "Редагувати"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Установити лише для читання"
+    },
+    "sa_tltp_protected": {
+        "message": "Захищений"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Перегляд захищених файлів cookie в усіх доменах"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Видалити зі списку захищених файлів cookie"
+    },
+    "sa_txt_selected_count": {
+        "message": "Вибрано $selectedRowsCount$ із $totalRowsCount$",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Прикрашати"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Додати файл cookie"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Редагувати файл cookie"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Переглянути файли cookie"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Додати ключ/значення"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Редагувати ключ/значення"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Усі захищені файли cookie"
+    },
+    "sa_txt_rate": {
+        "message": "Оцініть StorageAce і надішліть відгук"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Даних не знайдено"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL має містити протокол http(s)."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "У вибраному типі пам’яті JWT не знайдено!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Будь ласка, виберіть принаймні 1 товар!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Щоб дозволити цьому розширенню працювати в режимі анонімного перегляду, оновіть налаштування на екрані тут."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Щоб заборонити роботу цього розширення в режимі анонімного перегляду, оновіть налаштування на екрані тут."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Неможливо змінити захищені файли cookie - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Успішно встановлено файли cookie - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Не вдалося встановити файли cookie - "
+    },
+    "sa_col_name": {
+        "message": "назва"
+    },
+    "sa_col_key": {
+        "message": "Ключ"
+    },
+    "sa_col_value": {
+        "message": "Значення"
+    },
+    "sa_reload": {
+        "message": "Перезавантажити"
+    },
+    "sa_delete": {
+        "message": "Видалити"
+    },
+    "sa_unprotect": {
+        "message": "Зняти захист"
+    },
+    "sa_import": {
+        "message": "Імпорт"
+    },
+    "sa_export": {
+        "message": "Експорт"
+    },
+    "sa_search": {
+        "message": "Пошук"
+    },
+    "sa_copy": {
+        "message": "Копіювати"
+    },
+    "sa_view_json": {
+        "message": "Переглянути JSON"
+    },
+    "sa_edit_json": {
+        "message": "Редагувати JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Очистити швидкі фільтри"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Обмеження максимального віку файлів cookie"
+    },
+    "sa_lbl_max_age": {
+        "message": "Максимальний вік"
+    },
+    "sa_lbl_minute": {
+        "message": "Хвилини"
+    },
+    "sa_lbl_hour": {
+        "message": "Годинник"
+    },
+    "sa_lbl_day": {
+        "message": "Дні"
+    },
+    "sa_lbl_month": {
+        "message": "Місяці"
+    },
+    "sa_lbl_year": {
+        "message": "Роки"
+    },
+    "sa_invalid_json": {
+        "message": "Недійсний JSON"
+    },
+    "sa_block": {
+        "message": "Блок"
+    },
+    "sa_block_rules": {
+        "message": "Усі заблоковані файли cookie"
+    },
+    "sa_edit_block_rule": {
+        "message": "Редагувати правило блокування файлів cookie"
+    },
+    "sa_add_block_rule": {
+        "message": "Додати правило блокування файлів cookie"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Недійсний формат файлів cookie."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Заблоковані файли cookie - "
+    },
+    "sa_block_by_domain": {
+        "message": "Блокувати за доменом:"
+    },
+    "sa_block_by_name": {
+        "message": "Блокувати за назвою:"
+    },
+    "sa_block_by_value": {
+        "message": "Блокувати за значенням:"
+    },
+    "sa_protect": {
+        "message": "Захистити"
+    },
+    "sa_all_backups": {
+        "message": "Всі резервні копії"
+    },
+    "sa_creation_date": {
+        "message": "Дата створення"
+    },
+    "sa_cookies": {
+        "message": "Лічильник печива"
+    },
+    "sa_invalid_format": {
+        "message": "Недійсний формат. Дійсні властивості: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Скопійовано!"
+    },
+    "sa_saved": {
+        "message": "Врятовано!"
+    },
+    "sa_restore": {
+        "message": "Відновити файли cookie"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Усі домени"
+    },
+    "sa_path_root": {
+        "message": "Шлях = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = немає"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Строгий"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Без обмежень"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Всі кадри"
+    }
+}

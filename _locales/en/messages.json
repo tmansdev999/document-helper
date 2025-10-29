@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookies, Local Storage and Session Storage Manager"
+    },
+    "sa_ext_description": {
+        "message": "Easily manage Cookies, Local Storage and Session Storage for the selected tab."
+    },
+    "sa_ph_search": {
+        "message": "Search key or value..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Place here the cookies to import in JSON format"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Place here the key/value pairs to import in JSON format"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Local Storage"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Session Storage"
+    },
+    "sa_lbl_cookies": {
+        "message": "Cookies"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Remember Last Download Path"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Enable button to copy JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Show 'StorageAce' in context menu that opens via right-click"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Cookies Download Format"
+    },
+    "sa_lbl_name": {
+        "message": "Name"
+    },
+    "sa_lbl_value": {
+        "message": "Value"
+    },
+    "sa_lbl_domain": {
+        "message": "Domain"
+    },
+    "sa_lbl_path": {
+        "message": "Path"
+    },
+    "sa_lbl_storeid": {
+        "message": "Store ID"
+    },
+    "sa_lbl_expiration": {
+        "message": "Expiration"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "HostOnly"
+    },
+    "sa_lbl_session": {
+        "message": "Session"
+    },
+    "sa_lbl_secure": {
+        "message": "Secure"
+    },
+    "sa_lbl_httponly": {
+        "message": "HttpOnly"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Copy JWT"
+    },
+    "sa_btn_add": {
+        "message": "Add"
+    },
+    "sa_btn_save": {
+        "message": "Save"
+    },
+    "sa_btn_ok": {
+        "message": "OK"
+    },
+    "sa_btn_cancel": {
+        "message": "Cancel"
+    },
+    "sa_btn_close": {
+        "message": "Close"
+    },
+    "sa_back": {
+        "message": "Back"
+    },
+    "sa_btn_save_settings": {
+        "message": "Save Settings"
+    },
+    "sa_tltp_settings": {
+        "message": "Settings"
+    },
+    "sa_tltp_refresh": {
+        "message": "Refresh"
+    },
+    "sa_tltp_import_json": {
+        "message": "Import JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Delete selected items"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Download selected items"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Copy selected items"
+    },
+    "sa_tltp_view_selected": {
+        "message": "View selected items in json format"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Edit selected items in json format"
+    },
+    "sa_tltp_edit": {
+        "message": "Edit"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Set as readonly"
+    },
+    "sa_tltp_protected": {
+        "message": "Protected"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "View protected cookies across all domains"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Remove from Protected Cookies list"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ of $totalRowsCount$ selected",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Beautify"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Add Cookie"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Edit Cookie"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "View Cookie"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Add key/value"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Edit key/value"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "All Protected Cookies"
+    },
+    "sa_txt_rate": {
+        "message": "Rate StorageAce and provide feedback"
+    },
+    "sa_msg_no_data_found": {
+        "message": "No data found"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL must have http(s) protocol."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "No JWT found in the selected storage type!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Please select at least 1 item!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "To allow this extension run in incognito mode, please update the setting in the screen here."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "To disallow this extension run in incognito mode, please update the setting in the screen here."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Cannot change protected cookies - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Successfully set cookies - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Failed to set cookies - "
+    },
+    "sa_col_name": {
+        "message": "Name"
+    },
+    "sa_col_key": {
+        "message": "Key"
+    },
+    "sa_col_value": {
+        "message": "Value"
+    },
+    "sa_reload": {
+        "message": "Reload"
+    },
+    "sa_delete": {
+        "message": "Delete"
+    },
+    "sa_unprotect": {
+        "message": "Unprotect"
+    },
+    "sa_import": {
+        "message": "Import"
+    },
+    "sa_export": {
+        "message": "Export"
+    },
+    "sa_search": {
+        "message": "Search"
+    },
+    "sa_copy": {
+        "message": "Copy"
+    },
+    "sa_view_json": {
+        "message": "View JSON"
+    },
+    "sa_edit_json": {
+        "message": "Edit JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Clear Quick Filters"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Limit Max Cookie Age"
+    },
+    "sa_lbl_max_age": {
+        "message": "Max Age"
+    },
+    "sa_lbl_minute": {
+        "message": "Minutes"
+    },
+    "sa_lbl_hour": {
+        "message": "Hours"
+    },
+    "sa_lbl_day": {
+        "message": "Days"
+    },
+    "sa_lbl_month": {
+        "message": "Months"
+    },
+    "sa_lbl_year": {
+        "message": "Years"
+    },
+    "sa_invalid_json": {
+        "message": "Invalid JSON"
+    },
+    "sa_block": {
+        "message": "Block"
+    },
+    "sa_block_rules": {
+        "message": "All Blocked Cookies"
+    },
+    "sa_edit_block_rule": {
+        "message": "Edit Block Cookie Rule"
+    },
+    "sa_add_block_rule": {
+        "message": "Add Block Cookie Rule"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Invalid Cookie format."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Blocked cookies - "
+    },
+    "sa_block_by_domain": {
+        "message": "Block by domain:"
+    },
+    "sa_block_by_name": {
+        "message": "Block by name:"
+    },
+    "sa_block_by_value": {
+        "message": "Block by value:"
+    },
+    "sa_protect": {
+        "message": "Protect"
+    },
+    "sa_all_backups": {
+        "message": "All Backups"
+    },
+    "sa_creation_date": {
+        "message": "Creation Date"
+    },
+    "sa_cookies": {
+        "message": "Cookie Count"
+    },
+    "sa_invalid_format": {
+        "message": "Invalid format. Valid properties are: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Copied!"
+    },
+    "sa_saved": {
+        "message": "Saved!"
+    },
+    "sa_restore": {
+        "message": "Restore cookies"
+    },
+    "sa_lbl_all_domains": {
+        "message": "All Domains"
+    },
+    "sa_path_root": {
+        "message": "Path = /"
+    },
+    "sa_samesite_none": {
+        "message" : "SameSite = None"
+    },
+    "sa_samesite_lax": {
+        "message" : "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message" : "SameSite = Strict"
+    },
+    "sa_samesite_no_restriction": {
+        "message" : "SameSite = No Restriction"
+    },
+    "sa_lbl_all_frames": {
+        "message": "All Frames"
+    }
+}

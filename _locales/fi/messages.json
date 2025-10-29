@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - evästeet, paikallinen tallennus ja istunnon tallennushallinta"
+    },
+    "sa_ext_description": {
+        "message": "Hallitse valitun välilehden evästeitä, paikallista tallennustilaa ja istunnon tallennusta helposti."
+    },
+    "sa_ph_search": {
+        "message": "Hakuavain tai arvo..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Aseta tähän JSON-muodossa tuotavat evästeet"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Aseta tähän JSON-muodossa tuotavat avain/arvo-parit"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Paikallinen varasto"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Istunnon tallennus"
+    },
+    "sa_lbl_cookies": {
+        "message": "Evästeet"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Muista viimeinen latauspolku"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Ota käyttöön -painike JWT:n kopioimiseksi"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Näytä 'StorageAce' pikavalikossa, joka avautuu hiiren kakkospainikkeella"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Evästeiden latausmuoto"
+    },
+    "sa_lbl_name": {
+        "message": "Nimi"
+    },
+    "sa_lbl_value": {
+        "message": "Arvo"
+    },
+    "sa_lbl_domain": {
+        "message": "Domain"
+    },
+    "sa_lbl_path": {
+        "message": "Polku"
+    },
+    "sa_lbl_storeid": {
+        "message": "StoreId"
+    },
+    "sa_lbl_expiration": {
+        "message": "expirationDate"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Vain isäntä"
+    },
+    "sa_lbl_session": {
+        "message": "Istunto"
+    },
+    "sa_lbl_secure": {
+        "message": "Turvallinen"
+    },
+    "sa_lbl_httponly": {
+        "message": "Vain http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Kopioi JWT"
+    },
+    "sa_btn_add": {
+        "message": "Lisätä"
+    },
+    "sa_btn_save": {
+        "message": "Tallentaa"
+    },
+    "sa_btn_ok": {
+        "message": "OK"
+    },
+    "sa_btn_cancel": {
+        "message": "Peruuttaa"
+    },
+    "sa_btn_close": {
+        "message": "Kiinni"
+    },
+    "sa_back": {
+        "message": "Takaisin"
+    },
+    "sa_btn_save_settings": {
+        "message": "Tallenna asetukset"
+    },
+    "sa_tltp_settings": {
+        "message": "Asetukset"
+    },
+    "sa_tltp_refresh": {
+        "message": "Virkistää"
+    },
+    "sa_tltp_import_json": {
+        "message": "Tuo JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Poista valitut kohteet"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Lataa valitut kohteet"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kopioi valitut kohteet"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Näytä valitut kohteet json-muodossa"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Muokkaa valittuja kohteita json-muodossa"
+    },
+    "sa_tltp_edit": {
+        "message": "Muokata"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Aseta vain luku -muotoiseksi"
+    },
+    "sa_tltp_protected": {
+        "message": "suojattu"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Näytä suojatut evästeet kaikilla verkkotunnuksilla"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Poista suojattujen evästeiden luettelosta"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$/$totalRowsCount$ valittu",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Kaunistaa"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Lisää eväste"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Muokkaa evästettä"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Näytä eväste"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Lisää avain/arvo"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Muokkaa avainta/arvoa"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Kaikki suojatut evästeet"
+    },
+    "sa_txt_rate": {
+        "message": "Arvioi StorageAce ja anna palautetta"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Dataa ei löytynyt"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL-osoitteessa on oltava http(s)-protokolla."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "JWT:tä ei löydy valitusta tallennustyypistä!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Valitse vähintään 1 kohde!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Jos haluat sallia tämän laajennuksen toimimisen incognito-tilassa, päivitä asetus tässä näytössä."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Jos haluat estää tämän laajennuksen suorittamisen incognito-tilassa, päivitä asetus tässä näytössä."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Suojattuja evästeitä ei voi muuttaa - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Evästeiden asettaminen onnistui - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Evästeiden asettaminen epäonnistui -"
+    },
+    "sa_col_name": {
+        "message": "Nimi"
+    },
+    "sa_col_key": {
+        "message": "Avain"
+    },
+    "sa_col_value": {
+        "message": "Arvo"
+    },
+    "sa_reload": {
+        "message": "Lataa uudelleen"
+    },
+    "sa_delete": {
+        "message": "Poistaa"
+    },
+    "sa_unprotect": {
+        "message": "Poista suojaus"
+    },
+    "sa_import": {
+        "message": "Tuonti"
+    },
+    "sa_export": {
+        "message": "Viedä"
+    },
+    "sa_search": {
+        "message": "Hae"
+    },
+    "sa_copy": {
+        "message": "Kopio"
+    },
+    "sa_view_json": {
+        "message": "Näytä JSON"
+    },
+    "sa_edit_json": {
+        "message": "Edit JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Tyhjennä pikasuodattimet"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Limit Max Cookie Age"
+    },
+    "sa_lbl_max_age": {
+        "message": "Max Age"
+    },
+    "sa_lbl_minute": {
+        "message": "Pöytäkirja"
+    },
+    "sa_lbl_hour": {
+        "message": "Tunnit"
+    },
+    "sa_lbl_day": {
+        "message": "Päiviä"
+    },
+    "sa_lbl_month": {
+        "message": "Kuukaudet"
+    },
+    "sa_lbl_year": {
+        "message": "Vuodet"
+    },
+    "sa_invalid_json": {
+        "message": "Virheellinen JSON"
+    },
+    "sa_block": {
+        "message": "Lohko"
+    },
+    "sa_block_rules": {
+        "message": "Kaikki estetyt evästeet"
+    },
+    "sa_edit_block_rule": {
+        "message": "Edit Block Cookie Rule"
+    },
+    "sa_add_block_rule": {
+        "message": "Lisää estoevästesääntö"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Virheellinen evästemuoto."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Estetyt evästeet - "
+    },
+    "sa_block_by_domain": {
+        "message": "Estä verkkotunnuksen mukaan:"
+    },
+    "sa_block_by_name": {
+        "message": "Estä nimellä:"
+    },
+    "sa_block_by_value": {
+        "message": "Block by value:"
+    },
+    "sa_protect": {
+        "message": "Suojella"
+    },
+    "sa_all_backups": {
+        "message": "Kaikki varmuuskopiot"
+    },
+    "sa_creation_date": {
+        "message": "Luomispäivä"
+    },
+    "sa_cookies": {
+        "message": "Evästeiden määrä"
+    },
+    "sa_invalid_format": {
+        "message": "Virheellinen muoto. Kelvollisia ominaisuuksia ovat: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Kopioitu!"
+    },
+    "sa_saved": {
+        "message": "Pelattu!"
+    },
+    "sa_restore": {
+        "message": "Palauta evästeet"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Kaikki verkkotunnukset"
+    },
+    "sa_path_root": {
+        "message": "Path = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = ei mitään"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Strict"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Ei rajoituksia"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Kaikki kehykset"
+    }
+}

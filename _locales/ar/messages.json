@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - ملفات تعريف الارتباط والتخزين المحلي ومدير تخزين الجلسة"
+    },
+    "sa_ext_description": {
+        "message": "بسهولة إدارة ملفات تعريف الارتباط والتخزين المحلي وتخزين الجلسة لعلامة التبويب المحددة."
+    },
+    "sa_ph_search": {
+        "message": "مفتاح البحث أو القيمة ..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "ضع هنا ملفات تعريف الارتباط للاستيراد بتنسيق JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "ضع هنا أزواج المفتاح / القيمة للاستيراد بتنسيق JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "التخزين المحلي"
+    },
+    "sa_lbl_session_storage": {
+        "message": "تخزين الجلسة"
+    },
+    "sa_lbl_cookies": {
+        "message": "بسكويت"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "تذكر مسار التنزيل الأخير"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "زر تمكين لنسخ JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "إظهار 'StorageAce' في قائمة سياق النقر بزر الماوس الأيمن"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "تنسيق تنزيل ملفات تعريف الارتباط"
+    },
+    "sa_lbl_name": {
+        "message": "اسم"
+    },
+    "sa_lbl_value": {
+        "message": "قيمة"
+    },
+    "sa_lbl_domain": {
+        "message": "domain"
+    },
+    "sa_lbl_path": {
+        "message": "طريق"
+    },
+    "sa_lbl_storeid": {
+        "message": "معرف المخزن"
+    },
+    "sa_lbl_expiration": {
+        "message": "انتهاء الصلاحية"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "المضيف فقط"
+    },
+    "sa_lbl_session": {
+        "message": "حصة"
+    },
+    "sa_lbl_secure": {
+        "message": "يؤمن"
+    },
+    "sa_lbl_httponly": {
+        "message": "http فقط"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "نسخ JWT"
+    },
+    "sa_btn_add": {
+        "message": "يضيف"
+    },
+    "sa_btn_save": {
+        "message": "يحفظ"
+    },
+    "sa_btn_ok": {
+        "message": "نعم"
+    },
+    "sa_btn_cancel": {
+        "message": "يلغي"
+    },
+    "sa_btn_close": {
+        "message": "يغلق"
+    },
+    "sa_back": {
+        "message": "خلف"
+    },
+    "sa_btn_save_settings": {
+        "message": "احفظ التغييرات"
+    },
+    "sa_tltp_settings": {
+        "message": "إعدادات"
+    },
+    "sa_tltp_refresh": {
+        "message": "ينعش"
+    },
+    "sa_tltp_import_json": {
+        "message": "استيراد JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "حذف العناصر المحددة"
+    },
+    "sa_tltp_download_selected": {
+        "message": "تنزيل العناصر المحددة"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "نسخ العناصر المحددة"
+    },
+    "sa_tltp_view_selected": {
+        "message": "عرض العناصر المحددة بتنسيق json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "تحرير العناصر المحددة بتنسيق json"
+    },
+    "sa_tltp_edit": {
+        "message": "يحرر"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "تعيين للقراءة فقط"
+    },
+    "sa_tltp_protected": {
+        "message": "محمي"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "عرض ملفات تعريف الارتباط المحمية عبر جميع المجالات"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "إزالة من قائمة ملفات تعريف الارتباط المحمية"
+    },
+    "sa_txt_selected_count": {
+        "message": "تم تحديد $selectedRowsCount$ من $totalRowsCount$",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "تجميل"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "إضافة ملف تعريف الارتباط"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "تحرير ملف تعريف الارتباط"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "عرض ملف تعريف الارتباط"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "إضافة مفتاح / قيمة"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "تعديل المفتاح / القيمة"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "كافة ملفات تعريف الارتباط المحمية"
+    },
+    "sa_txt_rate": {
+        "message": "قيِّم مساحة التخزين وتقديم التعليقات"
+    },
+    "sa_msg_no_data_found": {
+        "message": "لاتوجد بيانات"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "يجب أن يحتوي عنوان URL على بروتوكول http (s)."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "لم يتم العثور على JWT في نوع التخزين المحدد!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "الرجاء تحديد عنصر واحد على الأقل!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "للسماح بتشغيل هذه الإضافة في وضع التصفح المتخفي , يرجى تحديث الإعداد في الشاشة هنا."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "لمنع تشغيل هذه الإضافة في وضع التصفح المتخفي ، يرجى تحديث الإعداد في الشاشة هنا."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "لا يمكن تغيير ملفات تعريف الارتباط المحمية -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "تم بنجاح تعيين ملفات تعريف الارتباط -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "فشل تعيين ملفات تعريف الارتباط -"
+    },
+    "sa_col_name": {
+        "message": "اسم"
+    },
+    "sa_col_key": {
+        "message": "مفتاح"
+    },
+    "sa_col_value": {
+        "message": "قيمة"
+    },
+    "sa_reload": {
+        "message": "إعادة تحميل"
+    },
+    "sa_delete": {
+        "message": "يمسح"
+    },
+    "sa_unprotect": {
+        "message": "عدم الحماية"
+    },
+    "sa_import": {
+        "message": "يستورد"
+    },
+    "sa_export": {
+        "message": "يصدّر"
+    },
+    "sa_search": {
+        "message": "يبحث"
+    },
+    "sa_copy": {
+        "message": "ينسخ"
+    },
+    "sa_view_json": {
+        "message": "عرض JSON"
+    },
+    "sa_edit_json": {
+        "message": "تحرير JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "مسح عوامل التصفية السريعة"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "الحد الأقصى لعمر ملفات تعريف الارتباط"
+    },
+    "sa_lbl_max_age": {
+        "message": "الحد الأقصى للعمر"
+    },
+    "sa_lbl_minute": {
+        "message": "دقائق"
+    },
+    "sa_lbl_hour": {
+        "message": "ساعات"
+    },
+    "sa_lbl_day": {
+        "message": "أيام"
+    },
+    "sa_lbl_month": {
+        "message": "شهور"
+    },
+    "sa_lbl_year": {
+        "message": "سنين"
+    },
+    "sa_invalid_json": {
+        "message": "JSON غير صالح"
+    },
+    "sa_block": {
+        "message": "حاجز"
+    },
+    "sa_block_rules": {
+        "message": "كافة ملفات تعريف الارتباط المحظورة"
+    },
+    "sa_edit_block_rule": {
+        "message": "تحرير قاعدة ملف تعريف الارتباط بلوك"
+    },
+    "sa_add_block_rule": {
+        "message": "إضافة قاعدة حظر ملف تعريف الارتباط"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "تنسيق ملف تعريف الارتباط غير صالح."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "ملفات تعريف الارتباط المحظورة -"
+    },
+    "sa_block_by_domain": {
+        "message": "حظر حسب المجال:"
+    },
+    "sa_block_by_name": {
+        "message": "حظر بالاسم:"
+    },
+    "sa_block_by_value": {
+        "message": "حظر حسب القيمة:"
+    },
+    "sa_protect": {
+        "message": "يحمي"
+    },
+    "sa_all_backups": {
+        "message": "كافة النسخ الاحتياطية"
+    },
+    "sa_creation_date": {
+        "message": "تاريخ الإنشاء"
+    },
+    "sa_cookies": {
+        "message": "عدد ملفات تعريف الارتباط"
+    },
+    "sa_invalid_format": {
+        "message": "تنسيق غير صالح. الخصائص الصالحة هي: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "نسخ!"
+    },
+    "sa_saved": {
+        "message": "أنقذ!"
+    },
+    "sa_restore": {
+        "message": "استعادة ملفات تعريف الارتباط"
+    },
+    "sa_lbl_all_domains": {
+        "message": "كافة المجالات"
+    },
+    "sa_path_root": {
+        "message": "طريق = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = لا شيء"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Strict"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = بلا قيود"
+    },
+    "sa_lbl_all_frames": {
+        "message": "جميع الإطارات"
+    }
+}

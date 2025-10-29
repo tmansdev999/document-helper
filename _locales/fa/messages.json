@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - کوکی‌ها، ذخیره‌سازی محلی و مدیر ذخیره‌سازی جلسه"
+    },
+    "sa_ext_description": {
+        "message": "کوکی‌ها، فضای ذخیره‌سازی محلی و ذخیره‌سازی جلسه را به راحتی برای برگه انتخاب شده مدیریت کنید."
+    },
+    "sa_ph_search": {
+        "message": "جستجو کلید یا مقدار..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "کوکی‌ها را برای وارد کردن در قالب JSON در اینجا قرار دهید"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "جفت‌های کلید/مقدار برای وارد کردن در قالب JSON را در اینجا قرار دهید"
+    },
+    "sa_lbl_local_storage": {
+        "message": "ذخیره سازی محلی"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Session Storage"
+    },
+    "sa_lbl_cookies": {
+        "message": "بیسکویت ها"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "آخرین مسیر دانلود را به خاطر بسپار"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "دکمه فعال کردن برای کپی JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "نمایش 'StorageAce' در منوی زمینه که با کلیک راست باز می شود,"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "فرمت دانلود کوکی ها"
+    },
+    "sa_lbl_name": {
+        "message": "نام"
+    },
+    "sa_lbl_value": {
+        "message": "ارزش"
+    },
+    "sa_lbl_domain": {
+        "message": "domain"
+    },
+    "sa_lbl_path": {
+        "message": "مسیر"
+    },
+    "sa_lbl_storeid": {
+        "message": "شناسه فروشگاه"
+    },
+    "sa_lbl_expiration": {
+        "message": "expirationDate"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "HostOnly"
+    },
+    "sa_lbl_session": {
+        "message": "جلسه"
+    },
+    "sa_lbl_secure": {
+        "message": "امن است"
+    },
+    "sa_lbl_httponly": {
+        "message": "فقط http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "کپی JWT"
+    },
+    "sa_btn_add": {
+        "message": "اضافه کردن"
+    },
+    "sa_btn_save": {
+        "message": "صرفه جویی"
+    },
+    "sa_btn_ok": {
+        "message": "خوب"
+    },
+    "sa_btn_cancel": {
+        "message": "لغو"
+    },
+    "sa_btn_close": {
+        "message": "بستن"
+    },
+    "sa_back": {
+        "message": "بازگشت"
+    },
+    "sa_btn_save_settings": {
+        "message": "تنظیمات را ذخیره کن"
+    },
+    "sa_tltp_settings": {
+        "message": "تنظیمات"
+    },
+    "sa_tltp_refresh": {
+        "message": "تازه کردن"
+    },
+    "sa_tltp_import_json": {
+        "message": "وارد کردن JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "حذف موارد انتخاب شده"
+    },
+    "sa_tltp_download_selected": {
+        "message": "دانلود موارد انتخاب شده"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "کپی موارد انتخاب شده"
+    },
+    "sa_tltp_view_selected": {
+        "message": "مشاهده موارد انتخاب شده با فرمت json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "ویرایش موارد انتخاب شده در قالب json"
+    },
+    "sa_tltp_edit": {
+        "message": "ویرایش"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "تنظیم به عنوان فقط خواندنی"
+    },
+    "sa_tltp_protected": {
+        "message": "حفاظت شده"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "مشاهده کوکی های محافظت شده در همه دامنه ها"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "حذف از لیست کوکی های محافظت شده"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ از $totalRowsCount$ انتخاب شد",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "زیبا کردن"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "افزودن کوکی"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "ویرایش کوکی"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "مشاهده کوکی"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "افزودن کلید/مقدار"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "ویرایش کلید/مقدار"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "همه کوکی های محافظت شده"
+    },
+    "sa_txt_rate": {
+        "message": "به StorageAce امتیاز دهید و بازخورد ارائه دهید"
+    },
+    "sa_msg_no_data_found": {
+        "message": "داده ای یافت نشد"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL باید دارای پروتکل http(s) باشد."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "هیچ JWT در نوع ذخیره سازی انتخاب شده یافت نشد!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "لطفا حداقل 1 مورد را انتخاب کنید!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "برای اینکه اجازه دهید این برنامه افزودنی در حالت ناشناس اجرا شود, لطفاً تنظیمات را در صفحه اینجا به‌روزرسانی کنید."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "برای جلوگیری از اجرای این برنامه افزودنی در حالت ناشناس, لطفاً تنظیمات را در صفحه اینجا به‌روزرسانی کنید."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "نمی توان کوکی های محافظت شده را تغییر داد - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "کوکی ها با موفقیت تنظیم شدند - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "کوکی ها تنظیم نشد - "
+    },
+    "sa_col_name": {
+        "message": "نام"
+    },
+    "sa_col_key": {
+        "message": "کلید"
+    },
+    "sa_col_value": {
+        "message": "ارزش"
+    },
+    "sa_reload": {
+        "message": "بارگذاری مجدد"
+    },
+    "sa_delete": {
+        "message": "حذف"
+    },
+    "sa_unprotect": {
+        "message": "لغو محافظت"
+    },
+    "sa_import": {
+        "message": "وارد كردن"
+    },
+    "sa_export": {
+        "message": "صادرات"
+    },
+    "sa_search": {
+        "message": "جستجو کردن"
+    },
+    "sa_copy": {
+        "message": "کپی 🀄"
+    },
+    "sa_view_json": {
+        "message": "مشاهده JSON"
+    },
+    "sa_edit_json": {
+        "message": "ویرایش JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "پاک کردن فیلترهای سریع"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "محدود کردن حداکثر سن کوکی"
+    },
+    "sa_lbl_max_age": {
+        "message": "حداکثر سن"
+    },
+    "sa_lbl_minute": {
+        "message": "دقایق"
+    },
+    "sa_lbl_hour": {
+        "message": "ساعت ها"
+    },
+    "sa_lbl_day": {
+        "message": "روزها"
+    },
+    "sa_lbl_month": {
+        "message": "ماه ها"
+    },
+    "sa_lbl_year": {
+        "message": "سال ها"
+    },
+    "sa_invalid_json": {
+        "message": "JSON نامعتبر"
+    },
+    "sa_block": {
+        "message": "مسدود کردن"
+    },
+    "sa_block_rules": {
+        "message": "همه کوکی های مسدود شده"
+    },
+    "sa_edit_block_rule": {
+        "message": "ویرایش قانون بلوک کوکی"
+    },
+    "sa_add_block_rule": {
+        "message": "افزودن قانون کوکی بلوک"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "قالب کوکی نامعتبر."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "کوکی های مسدود شده - "
+    },
+    "sa_block_by_domain": {
+        "message": "مسدود بر اساس دامنه:"
+    },
+    "sa_block_by_name": {
+        "message": "Block by name:"
+    },
+    "sa_block_by_value": {
+        "message": "مسدود بر اساس مقدار:"
+    },
+    "sa_protect": {
+        "message": "محافظت"
+    },
+    "sa_all_backups": {
+        "message": "همه نسخه های پشتیبان"
+    },
+    "sa_creation_date": {
+        "message": "تاریخ ایجاد"
+    },
+    "sa_cookies": {
+        "message": "تعداد کوکی"
+    },
+    "sa_invalid_format": {
+        "message": "قالب نامعتبر. ویژگی های معتبر عبارتند از: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "کپی شده!"
+    },
+    "sa_saved": {
+        "message": "ذخیره!"
+    },
+    "sa_restore": {
+        "message": "بازیابی کوکی ها"
+    },
+    "sa_lbl_all_domains": {
+        "message": "همه دامنه ها"
+    },
+    "sa_path_root": {
+        "message": "مسیر = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = هیچ"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = سست"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = سختگیرانه"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = بدون محدودیت"
+    },
+    "sa_lbl_all_frames": {
+        "message": "همه فریم ها"
+    }
+}

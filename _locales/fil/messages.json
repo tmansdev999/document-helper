@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookies, Lokal na Storage at Session Storage Manager"
+    },
+    "sa_ext_description": {
+        "message": "Madaling pamahalaan ang Cookies, Local Storage at Session Storage para sa napiling tab."
+    },
+    "sa_ph_search": {
+        "message": "Search key o value..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Ilagay dito ang cookies na ii-import sa JSON format"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Ilagay dito ang key/value pairs na ii-import sa JSON format"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Lokal na imbakan"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Imbakan ng Session"
+    },
+    "sa_lbl_cookies": {
+        "message": "Cookies"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Tandaan ang Huling Download Path"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Paganahin ang pindutan upang kopyahin ang JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Ipakita ang 'StorageAce' sa menu ng konteksto na bubukas sa pamamagitan ng pag-right-click"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Format ng Pag-download ng Cookies"
+    },
+    "sa_lbl_name": {
+        "message": "Pangalan"
+    },
+    "sa_lbl_value": {
+        "message": "Halaga"
+    },
+    "sa_lbl_domain": {
+        "message": "Domain"
+    },
+    "sa_lbl_path": {
+        "message": "Landas"
+    },
+    "sa_lbl_storeid": {
+        "message": "storeId"
+    },
+    "sa_lbl_expiration": {
+        "message": "Petsa ng pagkawalang bisa"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "HostOnly"
+    },
+    "sa_lbl_session": {
+        "message": "Session"
+    },
+    "sa_lbl_secure": {
+        "message": "Ligtas"
+    },
+    "sa_lbl_httponly": {
+        "message": "HttpOnly"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Kopyahin ang JWT"
+    },
+    "sa_btn_add": {
+        "message": "Idagdag"
+    },
+    "sa_btn_save": {
+        "message": "I-save"
+    },
+    "sa_btn_ok": {
+        "message": "OK"
+    },
+    "sa_btn_cancel": {
+        "message": "Kanselahin"
+    },
+    "sa_btn_close": {
+        "message": "Malapit"
+    },
+    "sa_back": {
+        "message": "Bumalik"
+    },
+    "sa_btn_save_settings": {
+        "message": "I-save ang Mga Setting"
+    },
+    "sa_tltp_settings": {
+        "message": "Mga Setting"
+    },
+    "sa_tltp_refresh": {
+        "message": "Refresh"
+    },
+    "sa_tltp_import_json": {
+        "message": "I-import ang JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Tanggalin ang mga napiling item"
+    },
+    "sa_tltp_download_selected": {
+        "message": "I-download ang mga napiling item"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kopyahin ang mga napiling item"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Tingnan ang mga napiling item sa json format"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "I-edit ang mga napiling item sa json format"
+    },
+    "sa_tltp_edit": {
+        "message": "I-edit"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Itakda bilang readonly"
+    },
+    "sa_tltp_protected": {
+        "message": "Protektado"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Tingnan ang protektadong cookies sa lahat ng domain"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Alisin mula sa listahan ng Protected Cookies"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ ng $totalRowsCount$ ang napili",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Pagandahin"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Magdagdag ng Cookie"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "I-edit ang Cookie"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Tingnan ang Cookie"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Magdagdag ng susi/halaga"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "I-edit ang key/value"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Lahat ng Pinoprotektahang Cookies"
+    },
+    "sa_txt_rate": {
+        "message": "I-rate ang StorageAce at magbigay ng feedback"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Walang nakitang data"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "Dapat may http(s) protocol ang URL."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Walang nakitang JWT sa napiling uri ng storage!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Mangyaring pumili ng hindi bababa sa 1 item!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Upang payagan ang extension na ito na tumakbo sa incognito mode, paki-update ang setting sa screen dito."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Upang hindi payagan ang extension na ito na tumakbo sa incognito mode, paki-update ang setting sa screen dito."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Hindi mababago ang protektadong cookies - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Matagumpay na naitakda ang cookies - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Nabigong magtakda ng cookies - "
+    },
+    "sa_col_name": {
+        "message": "Pangalan"
+    },
+    "sa_col_key": {
+        "message": "Susi"
+    },
+    "sa_col_value": {
+        "message": "Halaga"
+    },
+    "sa_reload": {
+        "message": "Reload"
+    },
+    "sa_delete": {
+        "message": "Tanggalin"
+    },
+    "sa_unprotect": {
+        "message": "Hindi protektahan"
+    },
+    "sa_import": {
+        "message": "Angkat"
+    },
+    "sa_export": {
+        "message": "I-export"
+    },
+    "sa_search": {
+        "message": "Paghahanap"
+    },
+    "sa_copy": {
+        "message": "Kopya"
+    },
+    "sa_view_json": {
+        "message": "Tingnan ang JSON"
+    },
+    "sa_edit_json": {
+        "message": "I-edit ang JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "I-clear ang Mga Mabilisang Filter"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Limitahan ang Max Cookie Age"
+    },
+    "sa_lbl_max_age": {
+        "message": "Max na Edad"
+    },
+    "sa_lbl_minute": {
+        "message": "Mga minuto"
+    },
+    "sa_lbl_hour": {
+        "message": "Oras"
+    },
+    "sa_lbl_day": {
+        "message": "Mga araw"
+    },
+    "sa_lbl_month": {
+        "message": "Mga buwan"
+    },
+    "sa_lbl_year": {
+        "message": "Taon"
+    },
+    "sa_invalid_json": {
+        "message": "Di-wastong JSON"
+    },
+    "sa_block": {
+        "message": "Harangin"
+    },
+    "sa_block_rules": {
+        "message": "Lahat ng Naka-block na Cookies"
+    },
+    "sa_edit_block_rule": {
+        "message": "I-edit ang Block Cookie Rule"
+    },
+    "sa_add_block_rule": {
+        "message": "Magdagdag ng Block Cookie Rule"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Di-wastong format ng Cookie."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Naka-block na cookies -"
+    },
+    "sa_block_by_domain": {
+        "message": "I-block ayon sa domain:"
+    },
+    "sa_block_by_name": {
+        "message": "I-block ayon sa pangalan:"
+    },
+    "sa_block_by_value": {
+        "message": "I-block ayon sa halaga:"
+    },
+    "sa_protect": {
+        "message": "Protektahan"
+    },
+    "sa_all_backups": {
+        "message": "Lahat ng Backup"
+    },
+    "sa_creation_date": {
+        "message": "Petsa ng Paglikha"
+    },
+    "sa_cookies": {
+        "message": "Bilang ng Cookie"
+    },
+    "sa_invalid_format": {
+        "message": "Di-wastong format. Ang mga wastong katangian ay: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Kopya!"
+    },
+    "sa_saved": {
+        "message": "Nailigtas!"
+    },
+    "sa_restore": {
+        "message": "Ibalik ang cookies"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Lahat ng Domain"
+    },
+    "sa_path_root": {
+        "message": "landas = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Wala"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Mahigpit"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Walang Paghihigpit"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Lahat ng Frame"
+    }
+}

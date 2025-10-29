@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookies、本地存储和会话存储管理器"
+    },
+    "sa_ext_description": {
+        "message": "轻松管理所选选项卡的 Cookie、本地存储和会话存储。"
+    },
+    "sa_ph_search": {
+        "message": "搜索键或值..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "将要以 JSON 格式导入的 cookie 放在这里"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "在此处放置要以 JSON 格式导入的键/值对"
+    },
+    "sa_lbl_local_storage": {
+        "message": "本地存储"
+    },
+    "sa_lbl_session_storage": {
+        "message": "会话存储"
+    },
+    "sa_lbl_cookies": {
+        "message": "Cookies"
+    },
+    "sa_lbl_url": {
+        "message": "网址"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "记住上次下载路径"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "啟用按鈕複製 JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "在右键单击打开的上下文菜单中显示“StorageAce”"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Cookie 下载格式"
+    },
+    "sa_lbl_name": {
+        "message": "姓名"
+    },
+    "sa_lbl_value": {
+        "message": "价值"
+    },
+    "sa_lbl_domain": {
+        "message": "领域"
+    },
+    "sa_lbl_path": {
+        "message": "路徑"
+    },
+    "sa_lbl_storeid": {
+        "message": "商店编号"
+    },
+    "sa_lbl_expiration": {
+        "message": "有效期"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "仅限主机"
+    },
+    "sa_lbl_session": {
+        "message": "Session"
+    },
+    "sa_lbl_secure": {
+        "message": "安全"
+    },
+    "sa_lbl_httponly": {
+        "message": "仅限HTTP"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "复制智威汤逊"
+    },
+    "sa_btn_add": {
+        "message": "添加"
+    },
+    "sa_btn_save": {
+        "message": "节省"
+    },
+    "sa_btn_ok": {
+        "message": "好的"
+    },
+    "sa_btn_cancel": {
+        "message": "取消"
+    },
+    "sa_btn_close": {
+        "message": "关闭"
+    },
+    "sa_back": {
+        "message": "后退"
+    },
+    "sa_btn_save_settings": {
+        "message": "保存设置"
+    },
+    "sa_tltp_settings": {
+        "message": "设置"
+    },
+    "sa_tltp_refresh": {
+        "message": "刷新"
+    },
+    "sa_tltp_import_json": {
+        "message": "导入 JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "删除所选项目"
+    },
+    "sa_tltp_download_selected": {
+        "message": "下载所选项目"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "复制所选项目"
+    },
+    "sa_tltp_view_selected": {
+        "message": "以json格式查看选中项"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "以 json 格式编辑所选项目"
+    },
+    "sa_tltp_edit": {
+        "message": "编辑"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "设为只读"
+    },
+    "sa_tltp_protected": {
+        "message": "受保护"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "查看所有域中受保护的 cookie"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "从受保护的 Cookie 列表中删除"
+    },
+    "sa_txt_selected_count": {
+        "message": "已选择 $selectedRowsCount$，共 $totalRowsCount$",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "美化"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "添加饼干"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "编辑 Cookie"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "查看 Cookie"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "添加键/值"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "编辑键/值"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "所有受保护的 Cookie"
+    },
+    "sa_txt_rate": {
+        "message": "评价 StorageAce 并提供反馈"
+    },
+    "sa_msg_no_data_found": {
+        "message": "没有找到数据"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL 必须具有 http(s) 协议。"
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "在所選存儲類型中未找到 JWT！"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "请至少选择一项！"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "要允许此扩展程序以隐身模式运行，请在此处更新屏幕中的设置。"
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "要禁止此扩展程序以隐身模式运行，请在此处更新屏幕中的设置。"
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "无法更改受保护的 cookies -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "成功设置cookies-"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "设置 cookie 失败 - "
+    },
+    "sa_col_name": {
+        "message": "姓名"
+    },
+    "sa_col_key": {
+        "message": "钥匙"
+    },
+    "sa_col_value": {
+        "message": "价值"
+    },
+    "sa_reload": {
+        "message": "重新加载"
+    },
+    "sa_delete": {
+        "message": "删除"
+    },
+    "sa_unprotect": {
+        "message": "取消保护"
+    },
+    "sa_import": {
+        "message": "进口"
+    },
+    "sa_export": {
+        "message": "导出"
+    },
+    "sa_search": {
+        "message": "搜索"
+    },
+    "sa_copy": {
+        "message": "复制"
+    },
+    "sa_view_json": {
+        "message": "查看 JSON"
+    },
+    "sa_edit_json": {
+        "message": "编辑 JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "清除快速过滤器"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "限制最大 Cookie 年龄"
+    },
+    "sa_lbl_max_age": {
+        "message": "最大年龄"
+    },
+    "sa_lbl_minute": {
+        "message": "分钟"
+    },
+    "sa_lbl_hour": {
+        "message": "小时"
+    },
+    "sa_lbl_day": {
+        "message": "天"
+    },
+    "sa_lbl_month": {
+        "message": "月份"
+    },
+    "sa_lbl_year": {
+        "message": "年"
+    },
+    "sa_invalid_json": {
+        "message": "无效的 JSON"
+    },
+    "sa_block": {
+        "message": "阻止"
+    },
+    "sa_block_rules": {
+        "message": "所有被阻止的 cookie"
+    },
+    "sa_edit_block_rule": {
+        "message": "编辑阻止 Cookie 规则"
+    },
+    "sa_add_block_rule": {
+        "message": "添加阻止 cookie 规则"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "无效的 Cookie 格式。"
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "阻止的 cookie - "
+    },
+    "sa_block_by_domain": {
+        "message": "按域名屏蔽:"
+    },
+    "sa_block_by_name": {
+        "message": "按Cookie名称屏蔽:"
+    },
+    "sa_block_by_value": {
+        "message": "按Cookie值屏蔽:"
+    },
+    "sa_protect": {
+        "message": "保护"
+    },
+    "sa_all_backups": {
+        "message": "所有备份"
+    },
+    "sa_creation_date": {
+        "message": "创建日期"
+    },
+    "sa_cookies": {
+        "message": "cookie计数"
+    },
+    "sa_invalid_format": {
+        "message": "无效的格式。 有效属性是：$validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "已复制！"
+    },
+    "sa_saved": {
+        "message": "已保存！"
+    },
+    "sa_restore": {
+        "message": "恢复 cookie"
+    },
+    "sa_lbl_all_domains": {
+        "message": "所有域"
+    },
+    "sa_path_root": {
+        "message": "路徑 = /"
+    },
+    "sa_samesite_none": {
+        "message" : "SameSite = None"
+    },
+    "sa_samesite_lax": {
+        "message" : "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message" : "SameSite = Strict"
+    },
+    "sa_samesite_no_restriction": {
+        "message" : "SameSite = No Restriction"
+    },
+    "sa_lbl_all_frames": {
+        "message": "所有帧"
+    }
+}

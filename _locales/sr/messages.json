@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "СторагеАце – колачићи, локално складиште и менаџер складиштења сесија"
+    },
+    "sa_ext_description": {
+        "message": "Лако управљајте колачићима, локалним складиштем и складиштем сесија за изабрану картицу."
+    },
+    "sa_ph_search": {
+        "message": "Кључ за претрагу или вредност..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Овде ставите колачиће за увоз у ЈСОН формату"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Овде ставите парове кључ/вредност за увоз у ЈСОН формату"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Локално складиште"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Складиштење сесија"
+    },
+    "sa_lbl_cookies": {
+        "message": "колачићи"
+    },
+    "sa_lbl_url": {
+        "message": "УРЛ"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Запамти пут последњег преузимања"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Омогући дугме за копирање ЈВТ"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Прикажи 'СторагеАце' у контекстуалном менију који се отвара десним кликом"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Формат за преузимање колачића"
+    },
+    "sa_lbl_name": {
+        "message": "име"
+    },
+    "sa_lbl_value": {
+        "message": "Вредност"
+    },
+    "sa_lbl_domain": {
+        "message": "Домен"
+    },
+    "sa_lbl_path": {
+        "message": "Пут"
+    },
+    "sa_lbl_storeid": {
+        "message": "стореИд"
+    },
+    "sa_lbl_expiration": {
+        "message": "Рок употребе"
+    },
+    "sa_lbl_samesite": {
+        "message": "СамеСите"
+    },
+    "sa_lbl_hostonly": {
+        "message": "хостОнли"
+    },
+    "sa_lbl_session": {
+        "message": "Седница"
+    },
+    "sa_lbl_secure": {
+        "message": "сигуран"
+    },
+    "sa_lbl_httponly": {
+        "message": "ХттпОнли"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Копирај ЈВТ"
+    },
+    "sa_btn_add": {
+        "message": "Додати"
+    },
+    "sa_btn_save": {
+        "message": "Сачувати"
+    },
+    "sa_btn_ok": {
+        "message": "ОК"
+    },
+    "sa_btn_cancel": {
+        "message": "Поништити, отказати"
+    },
+    "sa_btn_close": {
+        "message": "Близу"
+    },
+    "sa_back": {
+        "message": "Назад"
+    },
+    "sa_btn_save_settings": {
+        "message": "Сачувај подешавања"
+    },
+    "sa_tltp_settings": {
+        "message": "Подешавања"
+    },
+    "sa_tltp_refresh": {
+        "message": "Освјежи"
+    },
+    "sa_tltp_import_json": {
+        "message": "Увези ЈСОН"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Избриши изабране ставке"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Преузми изабране ставке"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Копирај изабране ставке"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Прикажи изабране ставке у јсон формату"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Измени изабране ставке у јсон формату"
+    },
+    "sa_tltp_edit": {
+        "message": "Уредити"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Постави као само за читање"
+    },
+    "sa_tltp_protected": {
+        "message": "Заштићени"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Прикажи заштићене колачиће на свим доменима"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Уклони са листе заштићених колачића"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ од $totalRowsCount$ изабрано",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Улепшати"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Додај колачић"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Уреди колачић"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Прикажи колачић"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Додај кључ/вредност"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Измени кључ/вредност"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Сви заштићени колачићи"
+    },
+    "sa_txt_rate": {
+        "message": "Оцените СторагеАце и пружите повратне информације"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Није пронађен ниједан Подаци"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "УРЛ мора имати хттп(с) протокол."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Није пронађен ЈВТ у изабраном типу складиштења!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Молимо изаберите најмање 1 ставку!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Да бисте дозволили да ова екстензија ради у режиму без архивирања, ажурирајте подешавања на екрану овде."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Да бисте онемогућили покретање ове екстензије у режиму без архивирања, ажурирајте подешавања на екрану овде."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Не могу променити заштићене колачиће - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Успешно постављени колачићи - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Постављање колачића није успело - "
+    },
+    "sa_col_name": {
+        "message": "име"
+    },
+    "sa_col_key": {
+        "message": "Кључ"
+    },
+    "sa_col_value": {
+        "message": "Вредност"
+    },
+    "sa_reload": {
+        "message": "Освежи"
+    },
+    "sa_delete": {
+        "message": "Избриши"
+    },
+    "sa_unprotect": {
+        "message": "Уклонити заштиту"
+    },
+    "sa_import": {
+        "message": "Увоз"
+    },
+    "sa_export": {
+        "message": "Извоз"
+    },
+    "sa_search": {
+        "message": "Претрага"
+    },
+    "sa_copy": {
+        "message": "Копија"
+    },
+    "sa_view_json": {
+        "message": "Прикажи ЈСОН"
+    },
+    "sa_edit_json": {
+        "message": "Измени ЈСОН"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Обриши брзе филтере"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Ограничите максималну старост колачића"
+    },
+    "sa_lbl_max_age": {
+        "message": "Максимална старост"
+    },
+    "sa_lbl_minute": {
+        "message": "Минута"
+    },
+    "sa_lbl_hour": {
+        "message": "Сати"
+    },
+    "sa_lbl_day": {
+        "message": "Дани"
+    },
+    "sa_lbl_month": {
+        "message": "Месеци"
+    },
+    "sa_lbl_year": {
+        "message": "године"
+    },
+    "sa_invalid_json": {
+        "message": "Неважећи ЈСОН"
+    },
+    "sa_block": {
+        "message": "Блокирати"
+    },
+    "sa_block_rules": {
+        "message": "Сви блокирани колачићи"
+    },
+    "sa_edit_block_rule": {
+        "message": "Измени правило за блокирање колачића"
+    },
+    "sa_add_block_rule": {
+        "message": "Додај правило за блокирање колачића"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Неважећи формат колачића."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Блокирани колачићи - "
+    },
+    "sa_block_by_domain": {
+        "message": "Блокирај по домену:"
+    },
+    "sa_block_by_name": {
+        "message": "Блокирај по имену:"
+    },
+    "sa_block_by_value": {
+        "message": "Блокирај по вредности:"
+    },
+    "sa_protect": {
+        "message": "Заштити"
+    },
+    "sa_all_backups": {
+        "message": "Све резервне копије"
+    },
+    "sa_creation_date": {
+        "message": "Датум израде"
+    },
+    "sa_cookies": {
+        "message": "Број колачића"
+    },
+    "sa_invalid_format": {
+        "message": "Неважећи формат. Важећа својства су: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Копирано!"
+    },
+    "sa_saved": {
+        "message": "Спасено!"
+    },
+    "sa_restore": {
+        "message": "Врати колачиће"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Сви домени"
+    },
+    "sa_path_root": {
+        "message": "Путања = /"
+    },
+    "sa_samesite_none": {
+        "message": "СамеСите = Ноне"
+    },
+    "sa_samesite_lax": {
+        "message": "СамеСите = Лак"
+    },
+    "sa_samesite_strict": {
+        "message": "СамеСите = Строг"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "СамеСите = Без ограничења"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Сви оквири"
+    }
+}

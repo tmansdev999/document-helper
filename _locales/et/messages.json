@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce – küpsised, kohalik salvestusruum ja seansisalvestuse haldur"
+    },
+    "sa_ext_description": {
+        "message": "Hallake valitud vahekaardi küpsiseid, kohalikku salvestusruumi ja seansisalvestust hõlpsalt."
+    },
+    "sa_ph_search": {
+        "message": "Otsinguvõti või väärtus..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Asetage siia JSON-vormingus importimiseks küpsised"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Paigutage siia JSON-vormingus importimiseks võtme/väärtuse paarid"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Kohalik salvestusruum"
+    },
+    "sa_lbl_session_storage": {
+        "message": "SessionStorage"
+    },
+    "sa_lbl_cookies": {
+        "message": "küpsised"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Jäta viimast allalaadimistee meelde"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Luba nupp JWT kopeerimiseks"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Näita 'StorageAce' kontekstimenüüs, mis avaneb paremklõpsuga"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Küpsiste allalaadimise vorming"
+    },
+    "sa_lbl_name": {
+        "message": "Nimi"
+    },
+    "sa_lbl_value": {
+        "message": "Väärtus"
+    },
+    "sa_lbl_domain": {
+        "message": "Domeen"
+    },
+    "sa_lbl_path": {
+        "message": "Tee"
+    },
+    "sa_lbl_storeid": {
+        "message": "Poe ID"
+    },
+    "sa_lbl_expiration": {
+        "message": "aegumiskuupäev"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Ainult host"
+    },
+    "sa_lbl_session": {
+        "message": "Sessioon"
+    },
+    "sa_lbl_secure": {
+        "message": "Turvaline"
+    },
+    "sa_lbl_httponly": {
+        "message": "Ainult http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Kopeeri JWT"
+    },
+    "sa_btn_add": {
+        "message": "Lisama"
+    },
+    "sa_btn_save": {
+        "message": "Salvesta"
+    },
+    "sa_btn_ok": {
+        "message": "OKEI"
+    },
+    "sa_btn_cancel": {
+        "message": "Tühista"
+    },
+    "sa_btn_close": {
+        "message": "Sulge"
+    },
+    "sa_back": {
+        "message": "Tagasi"
+    },
+    "sa_btn_save_settings": {
+        "message": "Salvesta sätted"
+    },
+    "sa_tltp_settings": {
+        "message": "Seaded"
+    },
+    "sa_tltp_refresh": {
+        "message": "Värskenda"
+    },
+    "sa_tltp_import_json": {
+        "message": "Impordi JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Kustuta valitud üksused"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Laadi valitud üksused alla"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kopeeri valitud üksused"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Kuva valitud üksused json-vormingus"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Muuda valitud üksusi JSON-vormingus"
+    },
+    "sa_tltp_edit": {
+        "message": "Muuda"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Määra kirjutuskaitstuks"
+    },
+    "sa_tltp_protected": {
+        "message": "Kaitstud"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Kuva kaitstud küpsised kõigis domeenides"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Eemalda kaitstud küpsiste loendist"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ $totalRowsCount$-st valitud",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Kaunistada"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Lisa küpsis"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Muuda küpsist"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Kuva küpsis"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Lisa võti/väärtus"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Muuda võtit/väärtust"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Kõik kaitstud küpsised"
+    },
+    "sa_txt_rate": {
+        "message": "Rate StorageAce ja andke tagasisidet"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Andmeid ei leitud"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL-il peab olema http(id) protokoll."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Valitud salvestustüübist JWT-d ei leitud!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Palun valige vähemalt 1 üksus!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Selle laienduse inkognito režiimis käitamise lubamiseks värskendage seadet siin ekraanil."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Selle laienduse inkognito režiimis töötamise keelamiseks värskendage siin kuval olevat seadet."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Kaitstud küpsiseid ei saa muuta - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Küpsiste seadistamine õnnestus -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Küpsiste seadistamine ebaõnnestus - "
+    },
+    "sa_col_name": {
+        "message": "Nimi"
+    },
+    "sa_col_key": {
+        "message": "Võti"
+    },
+    "sa_col_value": {
+        "message": "Väärtus"
+    },
+    "sa_reload": {
+        "message": "Laadi uuesti"
+    },
+    "sa_delete": {
+        "message": "Kustuta"
+    },
+    "sa_unprotect": {
+        "message": "Tühista kaitse"
+    },
+    "sa_import": {
+        "message": "Import"
+    },
+    "sa_export": {
+        "message": "Eksport"
+    },
+    "sa_search": {
+        "message": "Otsing"
+    },
+    "sa_copy": {
+        "message": "Kopeeri"
+    },
+    "sa_view_json": {
+        "message": "Kuva JSON"
+    },
+    "sa_edit_json": {
+        "message": "Muuda JSON-i"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Tühjenda kiirfiltrid"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Limit Max Cookie Age"
+    },
+    "sa_lbl_max_age": {
+        "message": "Maksimaalne vanus"
+    },
+    "sa_lbl_minute": {
+        "message": "Minutid"
+    },
+    "sa_lbl_hour": {
+        "message": "tunnid"
+    },
+    "sa_lbl_day": {
+        "message": "Päevad"
+    },
+    "sa_lbl_month": {
+        "message": "kuud"
+    },
+    "sa_lbl_year": {
+        "message": "Aastad"
+    },
+    "sa_invalid_json": {
+        "message": "Vigane JSON"
+    },
+    "sa_block": {
+        "message": "Blokeeri"
+    },
+    "sa_block_rules": {
+        "message": "Kõik blokeeritud küpsised"
+    },
+    "sa_edit_block_rule": {
+        "message": "Muuda plokkküpsisereeglit"
+    },
+    "sa_add_block_rule": {
+        "message": "Lisa plokkküpsise reegel"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Küpsise kehtetu vorming."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Blokeeritud küpsised - "
+    },
+    "sa_block_by_domain": {
+        "message": "Blokeeri domeeni järgi:"
+    },
+    "sa_block_by_name": {
+        "message": "Blokeeri nime järgi:"
+    },
+    "sa_block_by_value": {
+        "message": "Blokeeri väärtuse järgi:"
+    },
+    "sa_protect": {
+        "message": "Kaitse"
+    },
+    "sa_all_backups": {
+        "message": "Kõik varukoopiad"
+    },
+    "sa_creation_date": {
+        "message": "Loomise kuupäev"
+    },
+    "sa_cookies": {
+        "message": "Küpsiste arv"
+    },
+    "sa_invalid_format": {
+        "message": "Vigane vorming. Kehtivad omadused on: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Kopeeritud!"
+    },
+    "sa_saved": {
+        "message": "Päästetud!"
+    },
+    "sa_restore": {
+        "message": "Taasta küpsised"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Kõik domeenid"
+    },
+    "sa_path_root": {
+        "message": "Path = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = puudub"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Range"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = piiranguid pole"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Kõik raamid"
+    }
+}

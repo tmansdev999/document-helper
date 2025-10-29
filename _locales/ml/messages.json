@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - കുക്കികൾ, ലോക്കൽ സ്റ്റോറേജ് ആൻഡ് സെഷൻ സ്റ്റോറേജ് മാനേജർ"
+    },
+    "sa_ext_description": {
+        "message": "തിരഞ്ഞെടുത്ത ടാബിനായി കുക്കികൾ, ലോക്കൽ സ്റ്റോറേജ്, സെഷൻ സ്റ്റോറേജ് എന്നിവ എളുപ്പത്തിൽ നിയന്ത്രിക്കുക."
+    },
+    "sa_ph_search": {
+        "message": "തിരയൽ കീ അല്ലെങ്കിൽ മൂല്യം..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "JSON ഫോർമാറ്റിൽ ഇറക്കുമതി ചെയ്യാൻ കുക്കികൾ ഇവിടെ സ്ഥാപിക്കുക"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "JSON ഫോർമാറ്റിൽ ഇമ്പോർട്ടുചെയ്യാൻ കീ/മൂല്യം ജോഡികൾ ഇവിടെ സ്ഥാപിക്കുക"
+    },
+    "sa_lbl_local_storage": {
+        "message": "പ്രാദേശിക സംഭരണം"
+    },
+    "sa_lbl_session_storage": {
+        "message": "സെഷൻ സ്റ്റോറേജ്"
+    },
+    "sa_lbl_cookies": {
+        "message": "കുക്കികൾ"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "അവസാന ഡൗൺലോഡ് പാത ഓർക്കുക"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "JWT പകർത്താൻ ബട്ടൺ പ്രവർത്തനക്ഷമമാക്കുക"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "വലത്-ക്ലിക്ക് വഴി തുറക്കുന്ന സന്ദർഭ മെനുവിൽ 'StorageAce' കാണിക്കുക"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "കുക്കികൾ ഡൗൺലോഡ് ഫോർമാറ്റ്"
+    },
+    "sa_lbl_name": {
+        "message": "പേര്"
+    },
+    "sa_lbl_value": {
+        "message": "മൂല്യം"
+    },
+    "sa_lbl_domain": {
+        "message": "ഡൊമെയ്ൻ"
+    },
+    "sa_lbl_path": {
+        "message": "പാത"
+    },
+    "sa_lbl_storeid": {
+        "message": "സ്റ്റോർ ഐഡി"
+    },
+    "sa_lbl_expiration": {
+        "message": "കാലഹരണപ്പെടുന്ന തീയതി"
+    },
+    "sa_lbl_samesite": {
+        "message": "അതേ സൈറ്റ്"
+    },
+    "sa_lbl_hostonly": {
+        "message": "ഹോസ്റ്റ് മാത്രം"
+    },
+    "sa_lbl_session": {
+        "message": "സെഷൻ"
+    },
+    "sa_lbl_secure": {
+        "message": "സുരക്ഷിത"
+    },
+    "sa_lbl_httponly": {
+        "message": "Http മാത്രം"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "JWT പകർത്തുക"
+    },
+    "sa_btn_add": {
+        "message": "ചേർക്കുക"
+    },
+    "sa_btn_save": {
+        "message": "രക്ഷിക്കും"
+    },
+    "sa_btn_ok": {
+        "message": "ശരി"
+    },
+    "sa_btn_cancel": {
+        "message": "റദ്ദാക്കുക"
+    },
+    "sa_btn_close": {
+        "message": "അടയ്ക്കുക"
+    },
+    "sa_back": {
+        "message": "പിന്നിലേക്ക്"
+    },
+    "sa_btn_save_settings": {
+        "message": "ക്രമീകരണങ്ങൾ സംരക്ഷിക്കുക"
+    },
+    "sa_tltp_settings": {
+        "message": "ക്രമീകരണങ്ങൾ"
+    },
+    "sa_tltp_refresh": {
+        "message": "പുതുക്കുക"
+    },
+    "sa_tltp_import_json": {
+        "message": "JSON ഇറക്കുമതി ചെയ്യുക"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "തിരഞ്ഞെടുത്ത ഇനങ്ങൾ ഇല്ലാതാക്കുക"
+    },
+    "sa_tltp_download_selected": {
+        "message": "തിരഞ്ഞെടുത്ത ഇനങ്ങൾ ഡൗൺലോഡ് ചെയ്യുക"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "തിരഞ്ഞെടുത്ത ഇനങ്ങൾ പകർത്തുക"
+    },
+    "sa_tltp_view_selected": {
+        "message": "തിരഞ്ഞെടുത്ത ഇനങ്ങൾ json ഫോർമാറ്റിൽ കാണുക"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "തിരഞ്ഞെടുത്ത ഇനങ്ങൾ json ഫോർമാറ്റിൽ എഡിറ്റ് ചെയ്യുക"
+    },
+    "sa_tltp_edit": {
+        "message": "എഡിറ്റ്"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "വായന മാത്രമായി സജ്ജമാക്കുക"
+    },
+    "sa_tltp_protected": {
+        "message": "സംരക്ഷിത"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "എല്ലാ ഡൊമെയ്‌നുകളിലും സംരക്ഷിത കുക്കികൾ കാണുക"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "സംരക്ഷിത കുക്കികളുടെ പട്ടികയിൽ നിന്ന് നീക്കം ചെയ്യുക"
+    },
+    "sa_txt_selected_count": {
+        "message": "$totalRowsCount$-ൽ $selectedRowsCount$ തിരഞ്ഞെടുത്തു",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "മനോഹരമാക്കുക"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "കുക്കി ചേർക്കുക"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "കുക്കി എഡിറ്റ് ചെയ്യുക"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "കുക്കി കാണുക"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "കീ/മൂല്യം ചേർക്കുക"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "എഡിറ്റ് കീ/മൂല്യം"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "എല്ലാ പരിരക്ഷിത കുക്കികളും"
+    },
+    "sa_txt_rate": {
+        "message": "StorageAce റേറ്റുചെയ്‌ത് ഫീഡ്‌ബാക്ക് നൽകുക"
+    },
+    "sa_msg_no_data_found": {
+        "message": "ഡാറ്റയൊന്നും കണ്ടെത്തിയില്ല"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL-ന് http(s) പ്രോട്ടോക്കോൾ ഉണ്ടായിരിക്കണം."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "തിരഞ്ഞെടുത്ത സ്റ്റോറേജ് തരത്തിൽ JWT ഒന്നും കണ്ടെത്തിയില്ല!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "ദയവായി ഒരു ഇനമെങ്കിലും തിരഞ്ഞെടുക്കുക!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "ആൾമാറാട്ട മോഡിൽ ഈ വിപുലീകരണം പ്രവർത്തിക്കാൻ അനുവദിക്കുന്നതിന്, ദയവായി ഇവിടെയുള്ള സ്‌ക്രീനിലെ ക്രമീകരണം അപ്‌ഡേറ്റ് ചെയ്യുക."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "ആൾമാറാട്ട മോഡിൽ ഈ വിപുലീകരണം അനുവദിക്കാതിരിക്കാൻ, ദയവായി ഇവിടെയുള്ള സ്‌ക്രീനിലെ ക്രമീകരണം അപ്‌ഡേറ്റ് ചെയ്യുക."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "സംരക്ഷിത കുക്കികൾ മാറ്റാൻ കഴിയില്ല -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "കുക്കികൾ സജ്ജീകരിച്ചു -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "കുക്കികൾ സജ്ജീകരിക്കുന്നതിൽ പരാജയപ്പെട്ടു - "
+    },
+    "sa_col_name": {
+        "message": "പേര്"
+    },
+    "sa_col_key": {
+        "message": "കീ"
+    },
+    "sa_col_value": {
+        "message": "മൂല്യം"
+    },
+    "sa_reload": {
+        "message": "റീലോഡ്"
+    },
+    "sa_delete": {
+        "message": "ഇല്ലാതാക്കുക"
+    },
+    "sa_unprotect": {
+        "message": "സംരക്ഷിക്കാതിരിക്കുക"
+    },
+    "sa_import": {
+        "message": "ഇറക്കുമതി"
+    },
+    "sa_export": {
+        "message": "കയറ്റുമതി"
+    },
+    "sa_search": {
+        "message": "തിരയൽ"
+    },
+    "sa_copy": {
+        "message": "പകർപ്പ്"
+    },
+    "sa_view_json": {
+        "message": "JSON കാണുക"
+    },
+    "sa_edit_json": {
+        "message": "JSON എഡിറ്റ് ചെയ്യുക"
+    },
+    "sa_clear_quick_filters": {
+        "message": "ദ്രുത ഫിൽട്ടറുകൾ മായ്ക്കുക"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "പരമാവധി കുക്കി പ്രായം പരിമിതപ്പെടുത്തുക"
+    },
+    "sa_lbl_max_age": {
+        "message": "പരമാവധി പ്രായം"
+    },
+    "sa_lbl_minute": {
+        "message": "മിനിറ്റുകൾ"
+    },
+    "sa_lbl_hour": {
+        "message": "മണിക്കൂറുകൾ"
+    },
+    "sa_lbl_day": {
+        "message": "ദിവസങ്ങളിൽ"
+    },
+    "sa_lbl_month": {
+        "message": "മാസങ്ങൾ"
+    },
+    "sa_lbl_year": {
+        "message": "വർഷങ്ങൾ"
+    },
+    "sa_invalid_json": {
+        "message": "അസാധുവായ JSON"
+    },
+    "sa_block": {
+        "message": "ബ്ലോക്ക്"
+    },
+    "sa_block_rules": {
+        "message": "എല്ലാ തടഞ്ഞ കുക്കികളും"
+    },
+    "sa_edit_block_rule": {
+        "message": "ബ്ലോക്ക് കുക്കി റൂൾ എഡിറ്റ് ചെയ്യുക"
+    },
+    "sa_add_block_rule": {
+        "message": "ബ്ലോക്ക് കുക്കി റൂൾ ചേർക്കുക"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "അസാധുവായ കുക്കി ഫോർമാറ്റ്."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "തടഞ്ഞ കുക്കികൾ -"
+    },
+    "sa_block_by_domain": {
+        "message": "ഡൊമെയ്ൻ പ്രകാരം തടയുക:"
+    },
+    "sa_block_by_name": {
+        "message": "പേര് പ്രകാരം തടയുക:"
+    },
+    "sa_block_by_value": {
+        "message": "മൂല്യമനുസരിച്ച് തടയുക:"
+    },
+    "sa_protect": {
+        "message": "സംരക്ഷിക്കുക"
+    },
+    "sa_all_backups": {
+        "message": "എല്ലാ ബാക്കപ്പുകളും"
+    },
+    "sa_creation_date": {
+        "message": "സൃഷ്ടി തീയതി"
+    },
+    "sa_cookies": {
+        "message": "കുക്കി എണ്ണം"
+    },
+    "sa_invalid_format": {
+        "message": "അസാധുവായ ഫോർമാറ്റ്. സാധുവായ പ്രോപ്പർട്ടികൾ ഇവയാണ്: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "പകർത്തിരിക്കുന്നു!"
+    },
+    "sa_saved": {
+        "message": "സംരക്ഷിച്ചു!"
+    },
+    "sa_restore": {
+        "message": "കുക്കികൾ പുനഃസ്ഥാപിക്കുക"
+    },
+    "sa_lbl_all_domains": {
+        "message": "എല്ലാ ഡൊമെയ്‌നുകളും"
+    },
+    "sa_path_root": {
+        "message": "പാത = /"
+    },
+    "sa_samesite_none": {
+        "message": "അതേ സൈറ്റ് = ഒന്നുമില്ല"
+    },
+    "sa_samesite_lax": {
+        "message": "അതേ സൈറ്റ് = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "അതേ സൈറ്റ് = കർശനമായത്"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "അതേ സൈറ്റ് = നിയന്ത്രണമില്ല"
+    },
+    "sa_lbl_all_frames": {
+        "message": "എല്ലാ ഫ്രെയിമുകളും"
+    }
+}

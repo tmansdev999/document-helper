@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - কুকিজ, স্থানীয় স্টোরেজ এবং সেশন স্টোরেজ ম্যানেজার"
+    },
+    "sa_ext_description": {
+        "message": "নির্বাচিত ট্যাবের জন্য সহজেই কুকিজ, স্থানীয় স্টোরেজ এবং সেশন স্টোরেজ পরিচালনা করুন।"
+    },
+    "sa_ph_search": {
+        "message": "সার্চ কী বা মান..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "JSON ফরম্যাটে আমদানি করার জন্য কুকিগুলি এখানে রাখুন"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "JSON ফর্ম্যাটে আমদানি করতে কী/মান জোড়া এখানে রাখুন"
+    },
+    "sa_lbl_local_storage": {
+        "message": "স্থানীয় স্টোরেজ"
+    },
+    "sa_lbl_session_storage": {
+        "message": "সেশন স্টোরেজ"
+    },
+    "sa_lbl_cookies": {
+        "message": "কুকিজ"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "শেষ ডাউনলোড পথ মনে রাখবেন"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "JWT অনুলিপি করতে বোতাম সক্ষম করুন"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "প্রসঙ্গ মেনুতে 'StorageAce' দেখান যা ডান-ক্লিকের মাধ্যমে খোলে"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "কুকিজ ডাউনলোড ফরম্যাট"
+    },
+    "sa_lbl_name": {
+        "message": "নাম"
+    },
+    "sa_lbl_value": {
+        "message": "মান"
+    },
+    "sa_lbl_domain": {
+        "message": "ডোমেইন"
+    },
+    "sa_lbl_path": {
+        "message": "পথ"
+    },
+    "sa_lbl_storeid": {
+        "message": "স্টোর আইডি"
+    },
+    "sa_lbl_expiration": {
+        "message": "মেয়াদ শেষ হওয়ার তারিখ"
+    },
+    "sa_lbl_samesite": {
+        "message": "একই সাইট"
+    },
+    "sa_lbl_hostonly": {
+        "message": "শুধুমাত্র হোস্ট"
+    },
+    "sa_lbl_session": {
+        "message": "সেশন"
+    },
+    "sa_lbl_secure": {
+        "message": "নিরাপদ"
+    },
+    "sa_lbl_httponly": {
+        "message": "শুধুমাত্র Http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "JWT অনুলিপি করুন"
+    },
+    "sa_btn_add": {
+        "message": "যোগ করুন"
+    },
+    "sa_btn_save": {
+        "message": "সংরক্ষণ"
+    },
+    "sa_btn_ok": {
+        "message": "ঠিক আছে"
+    },
+    "sa_btn_cancel": {
+        "message": "বাতিল"
+    },
+    "sa_btn_close": {
+        "message": "বন্ধ"
+    },
+    "sa_back": {
+        "message": "পেছনে"
+    },
+    "sa_btn_save_settings": {
+        "message": "সেটিংস সংরক্ষণ করুন"
+    },
+    "sa_tltp_settings": {
+        "message": "সেটিংস"
+    },
+    "sa_tltp_refresh": {
+        "message": "রিফ্রেশ"
+    },
+    "sa_tltp_import_json": {
+        "message": "JSON আমদানি করুন"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "নির্বাচিত আইটেম মুছুন"
+    },
+    "sa_tltp_download_selected": {
+        "message": "নির্বাচিত আইটেম ডাউনলোড করুন"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "নির্বাচিত আইটেমগুলি অনুলিপি করুন"
+    },
+    "sa_tltp_view_selected": {
+        "message": "জেসন ফরম্যাটে নির্বাচিত আইটেম দেখুন"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "জেসন ফরম্যাটে নির্বাচিত আইটেমগুলি সম্পাদনা করুন"
+    },
+    "sa_tltp_edit": {
+        "message": "সম্পাদনা"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "শুধু পঠন হিসাবে সেট করুন"
+    },
+    "sa_tltp_protected": {
+        "message": "সুরক্ষিত"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "সমস্ত ডোমেন জুড়ে সুরক্ষিত কুকি দেখুন"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "সুরক্ষিত কুকিজ তালিকা থেকে সরান"
+    },
+    "sa_txt_selected_count": {
+        "message": "$totalRowsCount$ এর $selectedRowsCount$ নির্বাচিত",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "সুন্দর করা"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "কুকি যোগ করুন"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "কুকি সম্পাদনা করুন"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "কুকি দেখুন"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "কী/মান যোগ করুন"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "কী/মান সম্পাদনা করুন"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "সমস্ত সুরক্ষিত কুকিজ"
+    },
+    "sa_txt_rate": {
+        "message": "StorageAce রেট দিন এবং প্রতিক্রিয়া প্রদান করুন"
+    },
+    "sa_msg_no_data_found": {
+        "message": "কোন তথ্য পাওয়া যায়নি"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL অবশ্যই http(গুলি) প্রোটোকল থাকতে হবে।"
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "নির্বাচিত স্টোরেজ টাইপের মধ্যে কোন JWT পাওয়া যায়নি!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "অনুগ্রহ করে অন্তত 1টি আইটেম নির্বাচন করুন!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "ছদ্মবেশী মোডে এই এক্সটেনশনটি চালানোর অনুমতি দিতে, অনুগ্রহ করে এখানে স্ক্রিনে সেটিংস আপডেট করুন।"
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "ছদ্মবেশী মোডে এই এক্সটেনশনটি চালানোর অনুমতি না দিতে, অনুগ্রহ করে এখানে স্ক্রিনে সেটিংস আপডেট করুন।"
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "সুরক্ষিত কুকিজ পরিবর্তন করা যাবে না - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "সফলভাবে কুকিজ সেট করা হয়েছে - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "কুকিজ সেট করতে ব্যর্থ - "
+    },
+    "sa_col_name": {
+        "message": "নাম"
+    },
+    "sa_col_key": {
+        "message": "চাবি"
+    },
+    "sa_col_value": {
+        "message": "মান"
+    },
+    "sa_reload": {
+        "message": "পুনরায় লোড"
+    },
+    "sa_delete": {
+        "message": "মুছে ফেলা"
+    },
+    "sa_unprotect": {
+        "message": "অরক্ষিত"
+    },
+    "sa_import": {
+        "message": "আমদানি"
+    },
+    "sa_export": {
+        "message": "রপ্তানি"
+    },
+    "sa_search": {
+        "message": "অনুসন্ধান"
+    },
+    "sa_copy": {
+        "message": "কপি"
+    },
+    "sa_view_json": {
+        "message": "JSON দেখুন"
+    },
+    "sa_edit_json": {
+        "message": "JSON সম্পাদনা করুন"
+    },
+    "sa_clear_quick_filters": {
+        "message": "দ্রুত ফিল্টার সাফ করুন"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "সর্বোচ্চ কুকির বয়স সীমাবদ্ধ করুন"
+    },
+    "sa_lbl_max_age": {
+        "message": "সর্বোচ্চ বয়স"
+    },
+    "sa_lbl_minute": {
+        "message": "মিনিট"
+    },
+    "sa_lbl_hour": {
+        "message": "ঘন্টার"
+    },
+    "sa_lbl_day": {
+        "message": "দিন"
+    },
+    "sa_lbl_month": {
+        "message": "মাস"
+    },
+    "sa_lbl_year": {
+        "message": "বছর"
+    },
+    "sa_invalid_json": {
+        "message": "অবৈধ JSON"
+    },
+    "sa_block": {
+        "message": "ব্লক"
+    },
+    "sa_block_rules": {
+        "message": "সমস্ত অবরুদ্ধ কুকিজ"
+    },
+    "sa_edit_block_rule": {
+        "message": "ব্লক কুকি নিয়ম সম্পাদনা করুন"
+    },
+    "sa_add_block_rule": {
+        "message": "ব্লক কুকি নিয়ম যোগ করুন"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "অবৈধ কুকি বিন্যাস।"
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "অবরুদ্ধ কুকিজ - "
+    },
+    "sa_block_by_domain": {
+        "message": "ডোমেন দ্বারা ব্লক করুন:"
+    },
+    "sa_block_by_name": {
+        "message": "নাম দ্বারা ব্লক করুন:"
+    },
+    "sa_block_by_value": {
+        "message": "মান অনুসারে ব্লক করুন:"
+    },
+    "sa_protect": {
+        "message": "রক্ষা করুন"
+    },
+    "sa_all_backups": {
+        "message": "সমস্ত ব্যাকআপ"
+    },
+    "sa_creation_date": {
+        "message": "তৈরির তারিখ"
+    },
+    "sa_cookies": {
+        "message": "কুকি কাউন্ট"
+    },
+    "sa_invalid_format": {
+        "message": "অবৈধ বিন্যাস। বৈধ বৈশিষ্ট্য হল: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "কপি করা হয়েছে!"
+    },
+    "sa_saved": {
+        "message": "সংরক্ষিত!"
+    },
+    "sa_restore": {
+        "message": "কুকিজ পুনরুদ্ধার করুন"
+    },
+    "sa_lbl_all_domains": {
+        "message": "সমস্ত ডোমেন"
+    },
+    "sa_path_root": {
+        "message": "পথ = /"
+    },
+    "sa_samesite_none": {
+        "message": "একই সাইট = কোনটিই নয়"
+    },
+    "sa_samesite_lax": {
+        "message": "একই সাইট = লাক্স"
+    },
+    "sa_samesite_strict": {
+        "message": "একই সাইট = কঠোর"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "একই সাইট = কোন সীমাবদ্ধতা নেই"
+    },
+    "sa_lbl_all_frames": {
+        "message": "সব ফ্রেম"
+    }
+}

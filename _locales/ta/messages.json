@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - குக்கீகள், உள்ளூர் சேமிப்பு மற்றும் அமர்வு சேமிப்பக மேலாளர்"
+    },
+    "sa_ext_description": {
+        "message": "தேர்ந்தெடுக்கப்பட்ட தாவலுக்கு குக்கீகள், உள்ளூர் சேமிப்பு மற்றும் அமர்வு சேமிப்பகத்தை எளிதாக நிர்வகிக்கவும்."
+    },
+    "sa_ph_search": {
+        "message": "தேடல் விசை அல்லது மதிப்பு..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "JSON வடிவத்தில் இறக்குமதி செய்ய குக்கீகளை இங்கே வைக்கவும்"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "JSON வடிவத்தில் இறக்குமதி செய்ய விசை/மதிப்பு ஜோடிகளை இங்கே வைக்கவும்"
+    },
+    "sa_lbl_local_storage": {
+        "message": "உள்ளூர் சேமிப்பு"
+    },
+    "sa_lbl_session_storage": {
+        "message": "அமர்வு சேமிப்பு"
+    },
+    "sa_lbl_cookies": {
+        "message": "குக்கீகள்"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "கடைசி பதிவிறக்க பாதையை நினைவில் கொள்ளுங்கள்"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "JWT ஐ நகலெடுக்க பொத்தானை இயக்கு"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "வலது கிளிக் மூலம் திறக்கும் சூழல் மெனுவில் 'StorageAce' ஐக் காட்டு"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "குக்கீகள் பதிவிறக்க வடிவம்"
+    },
+    "sa_lbl_name": {
+        "message": "பெயர்"
+    },
+    "sa_lbl_value": {
+        "message": "மதிப்பு"
+    },
+    "sa_lbl_domain": {
+        "message": "களம்"
+    },
+    "sa_lbl_path": {
+        "message": "பாதை"
+    },
+    "sa_lbl_storeid": {
+        "message": "ஸ்டோர் ஐடி"
+    },
+    "sa_lbl_expiration": {
+        "message": "காலாவதி"
+    },
+    "sa_lbl_samesite": {
+        "message": "அதே தளம்"
+    },
+    "sa_lbl_hostonly": {
+        "message": "ஹோஸ்ட் மட்டும்"
+    },
+    "sa_lbl_session": {
+        "message": "அமர்வு"
+    },
+    "sa_lbl_secure": {
+        "message": "பாதுகாப்பான"
+    },
+    "sa_lbl_httponly": {
+        "message": "Http மட்டும்"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "JWT நகலெடு"
+    },
+    "sa_btn_add": {
+        "message": "கூட்டு"
+    },
+    "sa_btn_save": {
+        "message": "சேமி"
+    },
+    "sa_btn_ok": {
+        "message": "சரி"
+    },
+    "sa_btn_cancel": {
+        "message": "ரத்துசெய்"
+    },
+    "sa_btn_close": {
+        "message": "நெருக்கமான"
+    },
+    "sa_back": {
+        "message": "மீண்டும்"
+    },
+    "sa_btn_save_settings": {
+        "message": "அமைப்புகளைச் சேமி"
+    },
+    "sa_tltp_settings": {
+        "message": "அமைப்புகள்"
+    },
+    "sa_tltp_refresh": {
+        "message": "புதுப்பிப்பு"
+    },
+    "sa_tltp_import_json": {
+        "message": "இறக்குமதி JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "தேர்ந்தெடுக்கப்பட்ட பொருட்களை நீக்கு"
+    },
+    "sa_tltp_download_selected": {
+        "message": "தேர்ந்தெடுக்கப்பட்ட பொருட்களைப் பதிவிறக்கு"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "தேர்ந்தெடுக்கப்பட்ட பொருட்களை நகலெடு"
+    },
+    "sa_tltp_view_selected": {
+        "message": "தேர்ந்தெடுக்கப்பட்ட உருப்படிகளை json வடிவத்தில் காண்க"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "தேர்ந்தெடுக்கப்பட்ட உருப்படிகளை json வடிவத்தில் திருத்து"
+    },
+    "sa_tltp_edit": {
+        "message": "தொகு"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "படிக்க மட்டும் என அமை"
+    },
+    "sa_tltp_protected": {
+        "message": "பாதுகாக்கப்பட்ட"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "அனைத்து டொமைன்களிலும் பாதுகாக்கப்பட்ட குக்கீகளைக் காண்க"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "பாதுகாக்கப்பட்ட குக்கீகள் பட்டியலில் இருந்து நீக்கு"
+    },
+    "sa_txt_selected_count": {
+        "message": "$totalRowsCount$ இல் $selectedRowsCount$ தேர்ந்தெடுக்கப்பட்டது",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "அழகு"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "குக்கீயைச் சேர்"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "குக்கீயைத் திருத்து"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "பார் குக்கீ"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "விசை/மதிப்பைச் சேர்"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "திருத்து விசை/மதிப்பு"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "அனைத்து பாதுகாக்கப்பட்ட குக்கீகள்"
+    },
+    "sa_txt_rate": {
+        "message": "StorageAce ஐ மதிப்பிடவும் மற்றும் கருத்துக்களை வழங்கவும்"
+    },
+    "sa_msg_no_data_found": {
+        "message": "வேறு தகவல்கள் இல்லை"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL இல் கண்டிப்பாக http(கள்) நெறிமுறை இருக்க வேண்டும்."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "தேர்ந்தெடுக்கப்பட்ட சேமிப்பக வகைகளில் JWT இல்லை!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "குறைந்தது 1 உருப்படியைத் தேர்ந்தெடுக்கவும்!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "இந்த நீட்டிப்பை மறைநிலைப் பயன்முறையில் இயக்க அனுமதிக்க, இங்கே திரையில் உள்ள அமைப்பைப் புதுப்பிக்கவும்."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "இந்த நீட்டிப்பை மறைநிலைப் பயன்முறையில் இயக்க அனுமதிக்காமல் இருக்க, இங்கே திரையில் உள்ள அமைப்பைப் புதுப்பிக்கவும்."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "பாதுகாக்கப்பட்ட குக்கீகளை மாற்ற முடியாது -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "குக்கீகள் வெற்றிகரமாக அமைக்கப்பட்டன -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "குக்கீகளை அமைப்பதில் தோல்வி -"
+    },
+    "sa_col_name": {
+        "message": "பெயர்"
+    },
+    "sa_col_key": {
+        "message": "விசை"
+    },
+    "sa_col_value": {
+        "message": "மதிப்பு"
+    },
+    "sa_reload": {
+        "message": "ஏற்றவும்"
+    },
+    "sa_delete": {
+        "message": "அழி"
+    },
+    "sa_unprotect": {
+        "message": "பாதுகாப்பற்ற"
+    },
+    "sa_import": {
+        "message": "இறக்குமதி"
+    },
+    "sa_export": {
+        "message": "ஏற்றுமதி"
+    },
+    "sa_search": {
+        "message": "தேடல்"
+    },
+    "sa_copy": {
+        "message": "நகல்"
+    },
+    "sa_view_json": {
+        "message": "JSON ஐக் காண்க"
+    },
+    "sa_edit_json": {
+        "message": "JSON ஐ திருத்து"
+    },
+    "sa_clear_quick_filters": {
+        "message": "விரைவு வடிகட்டிகளை அழி"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "அதிகபட்ச குக்கீ வயது வரம்பு"
+    },
+    "sa_lbl_max_age": {
+        "message": "அதிகபட்ச வயது"
+    },
+    "sa_lbl_minute": {
+        "message": "நிமிடங்கள்"
+    },
+    "sa_lbl_hour": {
+        "message": "மணிநேரம்"
+    },
+    "sa_lbl_day": {
+        "message": "நாட்களில்"
+    },
+    "sa_lbl_month": {
+        "message": "மாதங்கள்"
+    },
+    "sa_lbl_year": {
+        "message": "ஆண்டுகள்"
+    },
+    "sa_invalid_json": {
+        "message": "தவறான JSON"
+    },
+    "sa_block": {
+        "message": "தடு"
+    },
+    "sa_block_rules": {
+        "message": "அனைத்து தடுக்கப்பட்ட குக்கீகள்"
+    },
+    "sa_edit_block_rule": {
+        "message": "தடுப்பு குக்கீ விதியைத் திருத்து"
+    },
+    "sa_add_block_rule": {
+        "message": "தடுப்பு குக்கீ விதியைச் சேர்"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "தவறான குக்கீ வடிவம்."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "தடுக்கப்பட்ட குக்கீகள் -"
+    },
+    "sa_block_by_domain": {
+        "message": "டொமைன் மூலம் தடு:"
+    },
+    "sa_block_by_name": {
+        "message": "பெயர் மூலம் தடு:"
+    },
+    "sa_block_by_value": {
+        "message": "மதிப்பின்படி தடு:"
+    },
+    "sa_protect": {
+        "message": "பாதுகாக்க"
+    },
+    "sa_all_backups": {
+        "message": "அனைத்து காப்புப்பிரதிகளும்"
+    },
+    "sa_creation_date": {
+        "message": "உருவாக்கிய தேதி"
+    },
+    "sa_cookies": {
+        "message": "குக்கீ எண்ணிக்கை"
+    },
+    "sa_invalid_format": {
+        "message": "தவறான வடிவம். செல்லுபடியாகும் பண்புகள்: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "நகலெடுக்கப்பட்டது!"
+    },
+    "sa_saved": {
+        "message": "சேமிக்கப்பட்டது!"
+    },
+    "sa_restore": {
+        "message": "குக்கீகளை மீட்டமை"
+    },
+    "sa_lbl_all_domains": {
+        "message": "அனைத்து களங்களும்"
+    },
+    "sa_path_root": {
+        "message": "பாதை = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = எதுவுமில்லை"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = கண்டிப்பானது"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = கட்டுப்பாடு இல்லை"
+    },
+    "sa_lbl_all_frames": {
+        "message": "அனைத்து சட்டங்களும்"
+    }
+}

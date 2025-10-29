@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookie, Penyimpanan Lokal, dan Manajer Penyimpanan Sesi"
+    },
+    "sa_ext_description": {
+        "message": "Kelola Cookie, Penyimpanan Lokal, dan Penyimpanan Sesi dengan mudah untuk tab yang dipilih."
+    },
+    "sa_ph_search": {
+        "message": "Telusuri kunci atau nilai..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Letakkan di sini cookie untuk diimpor dalam format JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Tempatkan di sini pasangan kunci/nilai untuk diimpor dalam format JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Penyimpanan lokal"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Penyimpanan Sesi"
+    },
+    "sa_lbl_cookies": {
+        "message": "Cookie"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Ingat Jalur Download Terakhir"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Aktifkan tombol untuk menyalin JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Tampilkan 'StorageAce' di menu konteks yang terbuka melalui klik kanan"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Format Pengunduhan Cookie"
+    },
+    "sa_lbl_name": {
+        "message": "Nama"
+    },
+    "sa_lbl_value": {
+        "message": "Nilai"
+    },
+    "sa_lbl_domain": {
+        "message": "Domain"
+    },
+    "sa_lbl_path": {
+        "message": "Jalur"
+    },
+    "sa_lbl_storeid": {
+        "message": "storeId"
+    },
+    "sa_lbl_expiration": {
+        "message": "Kadaluarsa"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "hostOnly"
+    },
+    "sa_lbl_session": {
+        "message": "Sesi"
+    },
+    "sa_lbl_secure": {
+        "message": "Amankan"
+    },
+    "sa_lbl_httponly": {
+        "message": "httpOnly"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Salin JWT"
+    },
+    "sa_btn_add": {
+        "message": "Menambahkan"
+    },
+    "sa_btn_save": {
+        "message": "Menyimpan"
+    },
+    "sa_btn_ok": {
+        "message": "OKE"
+    },
+    "sa_btn_cancel": {
+        "message": "Membatalkan"
+    },
+    "sa_btn_close": {
+        "message": "Menutup"
+    },
+    "sa_back": {
+        "message": "Kembali"
+    },
+    "sa_btn_save_settings": {
+        "message": "Simpan Pengaturan"
+    },
+    "sa_tltp_settings": {
+        "message": "Pengaturan"
+    },
+    "sa_tltp_refresh": {
+        "message": "Menyegarkan"
+    },
+    "sa_tltp_import_json": {
+        "message": "Impor JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Hapus item yang dipilih"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Unduh item yang dipilih"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Salin item yang dipilih"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Lihat item yang dipilih dalam format json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Edit item yang dipilih dalam format json"
+    },
+    "sa_tltp_edit": {
+        "message": "Edit"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Tetapkan sebagai hanya baca"
+    },
+    "sa_tltp_protected": {
+        "message": "Terlindung"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Lihat cookie yang dilindungi di semua domain"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Hapus dari daftar Cookie yang Dilindungi"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ dari $totalRowsCount$ dipilih",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Mempercantik"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Tambahkan Kuki"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Edit Kuki"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Lihat Kuki"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Tambahkan kunci/nilai"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Edit kunci/nilai"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Semua Cookie yang Dilindungi"
+    },
+    "sa_txt_rate": {
+        "message": "Beri Nilai StorageAce dan berikan umpan balik"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Tidak ada data ditemukan"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL harus memiliki protokol http."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Tidak ditemukan JWT dalam jenis penyimpanan yang dipilih!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Silahkan pilih minimal 1 item!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Agar ekstensi ini berjalan dalam mode penyamaran, perbarui setelan di layar di sini."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Untuk melarang ekstensi ini berjalan dalam mode penyamaran, perbarui setelan di layar di sini."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Tidak dapat mengubah cookie yang dilindungi -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Berhasil menyetel cookie -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Gagal menyetel cookie -"
+    },
+    "sa_col_name": {
+        "message": "Nama"
+    },
+    "sa_col_key": {
+        "message": "Kunci"
+    },
+    "sa_col_value": {
+        "message": "Nilai"
+    },
+    "sa_reload": {
+        "message": "Muat ulang"
+    },
+    "sa_delete": {
+        "message": "Menghapus"
+    },
+    "sa_unprotect": {
+        "message": "Buka perlindungan"
+    },
+    "sa_import": {
+        "message": "Impor"
+    },
+    "sa_export": {
+        "message": "Ekspor"
+    },
+    "sa_search": {
+        "message": "Mencari"
+    },
+    "sa_copy": {
+        "message": "Menyalin"
+    },
+    "sa_view_json": {
+        "message": "Lihat JSON"
+    },
+    "sa_edit_json": {
+        "message": "Edit JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Hapus Filter Cepat"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Batasi Usia Cookie Maks"
+    },
+    "sa_lbl_max_age": {
+        "message": "Umur Maks"
+    },
+    "sa_lbl_minute": {
+        "message": "Menit"
+    },
+    "sa_lbl_hour": {
+        "message": "Jam"
+    },
+    "sa_lbl_day": {
+        "message": "Hari"
+    },
+    "sa_lbl_month": {
+        "message": "Bulan"
+    },
+    "sa_lbl_year": {
+        "message": "Bertahun-tahun"
+    },
+    "sa_invalid_json": {
+        "message": "JSON tidak valid"
+    },
+    "sa_block": {
+        "message": "Memblokir"
+    },
+    "sa_block_rules": {
+        "message": "Semua Cookie yang Diblokir"
+    },
+    "sa_edit_block_rule": {
+        "message": "Edit Aturan Blok Cookie"
+    },
+    "sa_add_block_rule": {
+        "message": "Tambahkan Aturan Blok Cookie"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Format Cookie tidak valid."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Cookie yang diblokir -"
+    },
+    "sa_block_by_domain": {
+        "message": "Blokir menurut domain:"
+    },
+    "sa_block_by_name": {
+        "message": "Blokir dengan nama:"
+    },
+    "sa_block_by_value": {
+        "message": "Blokir berdasarkan nilai:"
+    },
+    "sa_protect": {
+        "message": "Melindungi"
+    },
+    "sa_all_backups": {
+        "message": "Semua Cadangan"
+    },
+    "sa_creation_date": {
+        "message": "Tanggal Penciptaan"
+    },
+    "sa_cookies": {
+        "message": "Penghitungan Kue"
+    },
+    "sa_invalid_format": {
+        "message": "Format tidak valid. Properti yang valid adalah: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Disalin!"
+    },
+    "sa_saved": {
+        "message": "Diselamatkan!"
+    },
+    "sa_restore": {
+        "message": "Pulihkan cookie"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Semua Domain"
+    },
+    "sa_path_root": {
+        "message": "Jalur = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Tidak Ada"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lemah"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Ketat"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Tanpa Batasan"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Semua Bingkai"
+    }
+}

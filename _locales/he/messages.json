@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - קובצי Cookie, מנהל אחסון מקומי ואחסון הפעלות"
+    },
+    "sa_ext_description": {
+        "message": "נהל בקלות קובצי Cookie, אחסון מקומי ואחסון הפעלה עבור הכרטיסייה שנבחרה."
+    },
+    "sa_ph_search": {
+        "message": "חיפוש מפתח או ערך..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "הצב כאן את העוגיות לייבוא ​​בפורמט JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "הצב כאן את צמדי המפתח/ערך לייבוא ​​בפורמט JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "אחסון מקומי"
+    },
+    "sa_lbl_session_storage": {
+        "message": "אחסון הפעלה"
+    },
+    "sa_lbl_cookies": {
+        "message": "עוגיות"
+    },
+    "sa_lbl_url": {
+        "message": "כתובת אתר"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "זכור את נתיב ההורדה האחרון"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "כפתור הפעל להעתקת JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "הצג את 'StorageAce' בתפריט ההקשר שנפתח באמצעות לחיצה ימנית"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "פורמט הורדת קובצי Cookie"
+    },
+    "sa_lbl_name": {
+        "message": "שֵׁם"
+    },
+    "sa_lbl_value": {
+        "message": "ערך"
+    },
+    "sa_lbl_domain": {
+        "message": "תְחוּם"
+    },
+    "sa_lbl_path": {
+        "message": "נָתִיב"
+    },
+    "sa_lbl_storeid": {
+        "message": "storeId"
+    },
+    "sa_lbl_expiration": {
+        "message": "תאריך תפוגה"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "מארח בלבד"
+    },
+    "sa_lbl_session": {
+        "message": "מוֹשָׁב"
+    },
+    "sa_lbl_secure": {
+        "message": "לבטח"
+    },
+    "sa_lbl_httponly": {
+        "message": "http בלבד"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "העתק JWT"
+    },
+    "sa_btn_add": {
+        "message": "לְהוֹסִיף"
+    },
+    "sa_btn_save": {
+        "message": "להציל"
+    },
+    "sa_btn_ok": {
+        "message": "בסדר"
+    },
+    "sa_btn_cancel": {
+        "message": "לְבַטֵל"
+    },
+    "sa_btn_close": {
+        "message": "סגור"
+    },
+    "sa_back": {
+        "message": "חזור"
+    },
+    "sa_btn_save_settings": {
+        "message": "שמור הגדרות"
+    },
+    "sa_tltp_settings": {
+        "message": "הגדרות"
+    },
+    "sa_tltp_refresh": {
+        "message": "לְרַעֲנֵן"
+    },
+    "sa_tltp_import_json": {
+        "message": "ייבוא ​​JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "מחק פריטים נבחרים"
+    },
+    "sa_tltp_download_selected": {
+        "message": "הורד פריטים נבחרים"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "העתק פריטים נבחרים"
+    },
+    "sa_tltp_view_selected": {
+        "message": "הצג פריטים נבחרים בפורמט json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "ערוך פריטים נבחרים בפורמט json"
+    },
+    "sa_tltp_edit": {
+        "message": "לַעֲרוֹך"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "הגדר לקריאה בלבד"
+    },
+    "sa_tltp_protected": {
+        "message": "מוּגָן"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "הצג קובצי Cookie מוגנים בכל הדומיינים"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "הסר מרשימת העוגיות המוגנות"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ של $totalRowsCount$ נבחר",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "לְפַאֵר"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "הוסף Cookie"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "ערוך קוקי"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "הצג Cookie"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "הוסף מפתח/ערך"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "ערוך מפתח/ערך"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "כל העוגיות המוגנות"
+    },
+    "sa_txt_rate": {
+        "message": "דרג את StorageAce וספק משוב"
+    },
+    "sa_msg_no_data_found": {
+        "message": "לא נמצאו נתונים"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "כתובת האתר חייבת להיות פרוטוקול http(s)."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "לא נמצא JWT בסוג האחסון שנבחר!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "אנא בחר פריט אחד לפחות!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "כדי לאפשר הפעלה של תוסף זה במצב גלישה בסתר, אנא עדכן את ההגדרה במסך כאן."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "כדי לא לאפשר הפעלת תוסף זה במצב גלישה בסתר, אנא עדכן את ההגדרה במסך כאן."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "לא ניתן לשנות עוגיות מוגנות -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "הגדר בהצלחה קובצי Cookie -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "נכשל בהגדרת קובצי Cookie -"
+    },
+    "sa_col_name": {
+        "message": "שֵׁם"
+    },
+    "sa_col_key": {
+        "message": "מַפְתֵחַ"
+    },
+    "sa_col_value": {
+        "message": "ערך"
+    },
+    "sa_reload": {
+        "message": "לִטעוֹן מִחָדָשׁ"
+    },
+    "sa_delete": {
+        "message": "לִמְחוֹק"
+    },
+    "sa_unprotect": {
+        "message": "הסר הגנה"
+    },
+    "sa_import": {
+        "message": "יְבוּא"
+    },
+    "sa_export": {
+        "message": "יְצוּא"
+    },
+    "sa_search": {
+        "message": "לחפש"
+    },
+    "sa_copy": {
+        "message": "עותק"
+    },
+    "sa_view_json": {
+        "message": "הצג JSON"
+    },
+    "sa_edit_json": {
+        "message": "ערוך JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "נקה מסננים מהירים"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "הגבלת גיל העוגיות המקסימלי"
+    },
+    "sa_lbl_max_age": {
+        "message": "גיל מקסימלי"
+    },
+    "sa_lbl_minute": {
+        "message": "דקות"
+    },
+    "sa_lbl_hour": {
+        "message": "שעה (ות"
+    },
+    "sa_lbl_day": {
+        "message": "ימים"
+    },
+    "sa_lbl_month": {
+        "message": "חודשים"
+    },
+    "sa_lbl_year": {
+        "message": "שנים"
+    },
+    "sa_invalid_json": {
+        "message": "JSON לא חוקי"
+    },
+    "sa_block": {
+        "message": "לַחסוֹם"
+    },
+    "sa_block_rules": {
+        "message": "כל העוגיות החסומות"
+    },
+    "sa_edit_block_rule": {
+        "message": "ערוך חוק קובצי Cookie"
+    },
+    "sa_add_block_rule": {
+        "message": "הוסף כלל קובצי Cookie"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "פורמט Cookie לא חוקי."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "קובצי Cookie חסומים -"
+    },
+    "sa_block_by_domain": {
+        "message": "חסום לפי דומיין:"
+    },
+    "sa_block_by_name": {
+        "message": "חסום לפי שם:"
+    },
+    "sa_block_by_value": {
+        "message": "חסום לפי ערך:"
+    },
+    "sa_protect": {
+        "message": "לְהַגֵן"
+    },
+    "sa_all_backups": {
+        "message": "כל הגיבויים"
+    },
+    "sa_creation_date": {
+        "message": "תאריך היווצרות"
+    },
+    "sa_cookies": {
+        "message": "ספירת עוגיות"
+    },
+    "sa_invalid_format": {
+        "message": "פורמט לא חוקי. מאפיינים חוקיים הם: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "מוּעֲתָק!"
+    },
+    "sa_saved": {
+        "message": "שמור!"
+    },
+    "sa_restore": {
+        "message": "שחזר קובצי Cookie"
+    },
+    "sa_lbl_all_domains": {
+        "message": "כל הדומיינים"
+    },
+    "sa_path_root": {
+        "message": "נתיב = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = None"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Strict"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = No Restriction"
+    },
+    "sa_lbl_all_frames": {
+        "message": "כל המסגרות"
+    }
+}

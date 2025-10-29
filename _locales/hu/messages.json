@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookie-k, helyi tárhely és munkamenet-tárhelykezelő"
+    },
+    "sa_ext_description": {
+        "message": "Könnyen kezelheti a cookie-kat, a helyi tárolást és a munkamenet-tárolást a kiválasztott lapon."
+    },
+    "sa_ph_search": {
+        "message": "Keresési kulcs vagy érték..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Helyezze ide a JSON formátumban importálandó cookie-kat"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Helyezze ide a JSON formátumban importálandó kulcs/érték párokat"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Helyi raktár"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Session Storage"
+    },
+    "sa_lbl_cookies": {
+        "message": "Cookie-k"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Remember Last Download Path"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Engedélyezés gomb a JWT másolásához"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Show 'StorageAce' a helyi menüben, amely a jobb gombbal megnyílik"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Cookie-k letöltési formátuma"
+    },
+    "sa_lbl_name": {
+        "message": "Név"
+    },
+    "sa_lbl_value": {
+        "message": "Érték"
+    },
+    "sa_lbl_domain": {
+        "message": "Tartomány"
+    },
+    "sa_lbl_path": {
+        "message": "Pálya"
+    },
+    "sa_lbl_storeid": {
+        "message": "storeId"
+    },
+    "sa_lbl_expiration": {
+        "message": "lejárati dátum"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "HostOnly"
+    },
+    "sa_lbl_session": {
+        "message": "Ülés"
+    },
+    "sa_lbl_secure": {
+        "message": "Biztonságos"
+    },
+    "sa_lbl_httponly": {
+        "message": "Csak http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "JWT másolása"
+    },
+    "sa_btn_add": {
+        "message": "Hozzáadás"
+    },
+    "sa_btn_save": {
+        "message": "Megment"
+    },
+    "sa_btn_ok": {
+        "message": "RENDBEN"
+    },
+    "sa_btn_cancel": {
+        "message": "Megszünteti"
+    },
+    "sa_btn_close": {
+        "message": "Bezárás"
+    },
+    "sa_back": {
+        "message": "Vissza"
+    },
+    "sa_btn_save_settings": {
+        "message": "Beállítások mentése"
+    },
+    "sa_tltp_settings": {
+        "message": "Beállítások"
+    },
+    "sa_tltp_refresh": {
+        "message": "Frissítés"
+    },
+    "sa_tltp_import_json": {
+        "message": "JSON importálása"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Kijelölt elemek törlése"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Kiválasztott elemek letöltése"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kijelölt elemek másolása"
+    },
+    "sa_tltp_view_selected": {
+        "message": "A kiválasztott elemek megtekintése json formátumban"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Kijelölt elemek szerkesztése json formátumban"
+    },
+    "sa_tltp_edit": {
+        "message": "Szerkesztés"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Beállítás írásvédettként"
+    },
+    "sa_tltp_protected": {
+        "message": "Védett"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Az összes domain védett cookie-jainak megtekintése"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Eltávolítás a védett cookie-k listájából"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ / $totalRowsCount$ kiválasztott",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Szépít"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Süti hozzáadása"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Süti szerkesztése"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Süti megtekintése"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Kulcs/érték hozzáadása"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Kulcs/érték szerkesztése"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Minden védett süti"
+    },
+    "sa_txt_rate": {
+        "message": "Rate StorageAce és visszajelzés küldése"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Nem található adat"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "Az URL-nek rendelkeznie kell http(ek) protokollal."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Nem található JWT a kiválasztott tárolótípusban!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Kérjük, válasszon legalább 1 elemet!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Ha engedélyezni szeretné a bővítmény inkognitómódban való futtatását, frissítse a beállítást az itteni képernyőn."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "A bővítmény inkognitómódban való futtatásának letiltásához frissítse a beállítást az itt látható képernyőn."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "A védett cookie-k nem módosíthatók - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "A cookie-k beállítása sikeresen -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Nem sikerült beállítani a cookie-kat - "
+    },
+    "sa_col_name": {
+        "message": "Név"
+    },
+    "sa_col_key": {
+        "message": "Kulcs"
+    },
+    "sa_col_value": {
+        "message": "Érték"
+    },
+    "sa_reload": {
+        "message": "Újratöltés"
+    },
+    "sa_delete": {
+        "message": "Töröl"
+    },
+    "sa_unprotect": {
+        "message": "Védelem megszüntetése"
+    },
+    "sa_import": {
+        "message": "Importálás"
+    },
+    "sa_export": {
+        "message": "Export"
+    },
+    "sa_search": {
+        "message": "Keresés"
+    },
+    "sa_copy": {
+        "message": "Másolat"
+    },
+    "sa_view_json": {
+        "message": "JSON megtekintése"
+    },
+    "sa_edit_json": {
+        "message": "JSON szerkesztése"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Gyorsszűrők törlése"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Limit Max Cookie Age"
+    },
+    "sa_lbl_max_age": {
+        "message": "Maximális életkor"
+    },
+    "sa_lbl_minute": {
+        "message": "Percek"
+    },
+    "sa_lbl_hour": {
+        "message": "Órák"
+    },
+    "sa_lbl_day": {
+        "message": "Napok"
+    },
+    "sa_lbl_month": {
+        "message": "Hónapok"
+    },
+    "sa_lbl_year": {
+        "message": "Évek"
+    },
+    "sa_invalid_json": {
+        "message": "Érvénytelen JSON"
+    },
+    "sa_block": {
+        "message": "Blokk"
+    },
+    "sa_block_rules": {
+        "message": "Minden blokkolt cookie"
+    },
+    "sa_edit_block_rule": {
+        "message": "Edit Block Cookie Rule"
+    },
+    "sa_add_block_rule": {
+        "message": "Block Cookie-szabály hozzáadása"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Érvénytelen cookie-formátum."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Blocked cookies - "
+    },
+    "sa_block_by_domain": {
+        "message": "Letiltás domain szerint:"
+    },
+    "sa_block_by_name": {
+        "message": "Letiltás név szerint:"
+    },
+    "sa_block_by_value": {
+        "message": "Block by value:"
+    },
+    "sa_protect": {
+        "message": "védeni"
+    },
+    "sa_all_backups": {
+        "message": "Minden biztonsági másolat"
+    },
+    "sa_creation_date": {
+        "message": "Készítés ideje"
+    },
+    "sa_cookies": {
+        "message": "Cookie Count"
+    },
+    "sa_invalid_format": {
+        "message": "Érvénytelen formátum. Az érvényes tulajdonságok: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Másolva!"
+    },
+    "sa_saved": {
+        "message": "Mentett!"
+    },
+    "sa_restore": {
+        "message": "Cookie-k visszaállítása"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Minden domain"
+    },
+    "sa_path_root": {
+        "message": "pálya = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Nincs"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Strict"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Nincs korlátozás"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Minden keret"
+    }
+}

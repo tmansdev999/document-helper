@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Menedżer plików cookie, pamięci lokalnej i pamięci sesji"
+    },
+    "sa_ext_description": {
+        "message": "Łatwo zarządzaj plikami cookie, lokalną pamięcią masową i pamięcią sesji dla wybranej karty."
+    },
+    "sa_ph_search": {
+        "message": "Wyszukaj klucz lub wartość..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Umieść tutaj pliki cookies do zaimportowania w formacie JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Umieść tutaj pary klucz/wartość do zaimportowania w formacie JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Lokalny magazyn"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Przechowywanie sesji"
+    },
+    "sa_lbl_cookies": {
+        "message": "cookies"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Zapamiętaj ostatnią ścieżkę pobierania"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Włącz przycisk, aby skopiować JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Pokaż 'StorageAce' w menu kontekstowym otwieranym po kliknięciu prawym przyciskiem myszy"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "format pobierania plików cookies"
+    },
+    "sa_lbl_name": {
+        "message": "Nazwa"
+    },
+    "sa_lbl_value": {
+        "message": "Wartość"
+    },
+    "sa_lbl_domain": {
+        "message": "Domena"
+    },
+    "sa_lbl_path": {
+        "message": "Ścieżka"
+    },
+    "sa_lbl_storeid": {
+        "message": "Identyfikator sklepu"
+    },
+    "sa_lbl_expiration": {
+        "message": "Wygaśnięcie"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Tylko Host"
+    },
+    "sa_lbl_session": {
+        "message": "Sesja"
+    },
+    "sa_lbl_secure": {
+        "message": "Zabezpiecz"
+    },
+    "sa_lbl_httponly": {
+        "message": "Tylko HTTP"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Kopiuj JWT"
+    },
+    "sa_btn_add": {
+        "message": "Dodać"
+    },
+    "sa_btn_save": {
+        "message": "Ratować"
+    },
+    "sa_btn_ok": {
+        "message": "OK"
+    },
+    "sa_btn_cancel": {
+        "message": "Anulować"
+    },
+    "sa_btn_close": {
+        "message": "Zamknąć"
+    },
+    "sa_back": {
+        "message": "Z powrotem"
+    },
+    "sa_btn_save_settings": {
+        "message": "Zapisz ustawienia"
+    },
+    "sa_tltp_settings": {
+        "message": "Ustawienia"
+    },
+    "sa_tltp_refresh": {
+        "message": "Odświeżać"
+    },
+    "sa_tltp_import_json": {
+        "message": "Importuj JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Usuń zaznaczone pozycje"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Pobierz wybrane pozycje"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kopiuj wybrane pozycje"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Wyświetl wybrane pozycje w formacie json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Edytuj wybrane elementy w formacie json"
+    },
+    "sa_tltp_edit": {
+        "message": "Edytować"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Ustaw jako tylko do odczytu"
+    },
+    "sa_tltp_protected": {
+        "message": "Chroniony"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Wyświetl chronione pliki cookie we wszystkich domenach"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Usuń z listy Chronionych Plików Cookies"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ z $totalRowsCount$ wybranych",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Upiększać"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Dodaj plik cookie"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Edytuj plik cookie"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Wyświetl plik cookie"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Dodaj klucz/wartość"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Edytuj klucz/wartość"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Wszystkie chronione pliki cookie"
+    },
+    "sa_txt_rate": {
+        "message": "Oceń StorageAce i prześlij opinię"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Nie znaleziono danych"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "Adres URL musi mieć protokół http(s)."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Nie znaleziono JWT w wybranym typie magazynu!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Proszę wybrać co najmniej 1 przedmiot!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Aby umożliwić uruchamianie tego rozszerzenia w trybie incognito, zaktualizuj ustawienie na ekranie tutaj."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Aby uniemożliwić uruchamianie tego rozszerzenia w trybie incognito, zaktualizuj ustawienie na ekranie tutaj."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Nie można zmienić chronionych plików cookie -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Pomyślnie ustawiono pliki cookie -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Nie udało się ustawić plików cookie -"
+    },
+    "sa_col_name": {
+        "message": "Nazwa"
+    },
+    "sa_col_key": {
+        "message": "Klucz"
+    },
+    "sa_col_value": {
+        "message": "Wartość"
+    },
+    "sa_reload": {
+        "message": "Przeładować"
+    },
+    "sa_delete": {
+        "message": "Usuwać"
+    },
+    "sa_unprotect": {
+        "message": "Nie chroń"
+    },
+    "sa_import": {
+        "message": "Import"
+    },
+    "sa_export": {
+        "message": "Eksport"
+    },
+    "sa_search": {
+        "message": "Szukaj"
+    },
+    "sa_copy": {
+        "message": "Kopiuj"
+    },
+    "sa_view_json": {
+        "message": "Wyświetl JSON"
+    },
+    "sa_edit_json": {
+        "message": "Edytuj JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Wyczyść szybkie filtry"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Ogranicz maksymalny wiek plików cookie"
+    },
+    "sa_lbl_max_age": {
+        "message": "Maksymalny wiek"
+    },
+    "sa_lbl_minute": {
+        "message": "Minuty"
+    },
+    "sa_lbl_hour": {
+        "message": "Godziny"
+    },
+    "sa_lbl_day": {
+        "message": "Dni"
+    },
+    "sa_lbl_month": {
+        "message": "Miesiące"
+    },
+    "sa_lbl_year": {
+        "message": "Lata"
+    },
+    "sa_invalid_json": {
+        "message": "Nieprawidłowy JSON"
+    },
+    "sa_block": {
+        "message": "Blok"
+    },
+    "sa_block_rules": {
+        "message": "Wszystkie zablokowane pliki cookie"
+    },
+    "sa_edit_block_rule": {
+        "message": "Edytuj regułę blokowania plików cookie"
+    },
+    "sa_add_block_rule": {
+        "message": "Dodaj regułę blokowania plików cookie"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Nieprawidłowy format pliku cookie."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Zablokowane pliki cookie –"
+    },
+    "sa_block_by_domain": {
+        "message": "Blokuj według domeny:"
+    },
+    "sa_block_by_name": {
+        "message": "Blokuj według nazwy:"
+    },
+    "sa_block_by_value": {
+        "message": "Blokuj według wartości:"
+    },
+    "sa_protect": {
+        "message": "Chronić"
+    },
+    "sa_all_backups": {
+        "message": "Wszystkie kopie zapasowe"
+    },
+    "sa_creation_date": {
+        "message": "Data utworzenia"
+    },
+    "sa_cookies": {
+        "message": "liczba ciasteczek"
+    },
+    "sa_invalid_format": {
+        "message": "Nieprawidłowy format. Prawidłowe właściwości to: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Skopiowano!"
+    },
+    "sa_saved": {
+        "message": "Zapisane!"
+    },
+    "sa_restore": {
+        "message": "Przywróć pliki cookies"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Wszystkie domeny"
+    },
+    "sa_path_root": {
+        "message": "Ścieżka = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = brak"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Luźny"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = ścisłe"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Brak ograniczeń"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Wszystkie ramki"
+    }
+}

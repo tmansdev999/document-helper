@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookies, lokal lagring och sessionslagringshanterare"
+    },
+    "sa_ext_description": {
+        "message": "Hantera enkelt cookies, lokal lagring och sessionslagring för den valda fliken."
+    },
+    "sa_ph_search": {
+        "message": "Söknyckel eller värde..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Placera här cookies för att importera i JSON-format"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Placera här nyckel-/värdeparen som ska importeras i JSON-format"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Lokalt utrymme"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Sessionslagring"
+    },
+    "sa_lbl_cookies": {
+        "message": "Cookies"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Kom ihåg senaste nedladdningsvägen"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Aktivera-knapp för att kopiera JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Visa 'StorageAce' i snabbmenyn som öppnas via högerklick"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Hämta format för cookies"
+    },
+    "sa_lbl_name": {
+        "message": "Namn"
+    },
+    "sa_lbl_value": {
+        "message": "Värde"
+    },
+    "sa_lbl_domain": {
+        "message": "Domän"
+    },
+    "sa_lbl_path": {
+        "message": "Väg"
+    },
+    "sa_lbl_storeid": {
+        "message": "storeId"
+    },
+    "sa_lbl_expiration": {
+        "message": "utgångsdatum"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Endast värd"
+    },
+    "sa_lbl_session": {
+        "message": "Session"
+    },
+    "sa_lbl_secure": {
+        "message": "Säkra"
+    },
+    "sa_lbl_httponly": {
+        "message": "httpEndast"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Kopiera JWT"
+    },
+    "sa_btn_add": {
+        "message": "Lägg till"
+    },
+    "sa_btn_save": {
+        "message": "Spara"
+    },
+    "sa_btn_ok": {
+        "message": "OK"
+    },
+    "sa_btn_cancel": {
+        "message": "Annullera"
+    },
+    "sa_btn_close": {
+        "message": "Stänga"
+    },
+    "sa_back": {
+        "message": "Tillbaka"
+    },
+    "sa_btn_save_settings": {
+        "message": "Spara inställningar"
+    },
+    "sa_tltp_settings": {
+        "message": "Inställningar"
+    },
+    "sa_tltp_refresh": {
+        "message": "Uppdatera"
+    },
+    "sa_tltp_import_json": {
+        "message": "Importera JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Ta bort markerade objekt"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Ladda ner valda objekt"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kopiera markerade objekt"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Visa valda objekt i json-format"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Redigera valda objekt i json-format"
+    },
+    "sa_tltp_edit": {
+        "message": "Redigera"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Ange som skrivskyddad"
+    },
+    "sa_tltp_protected": {
+        "message": "Skyddad"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Visa skyddade cookies över alla domäner"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Ta bort från listan med skyddade kakor"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ av $totalRowsCount$ valt",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Försköna"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Lägg till kaka"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Redigera kaka"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Visa kaka"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Lägg till nyckel/värde"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Redigera nyckel/värde"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Alla skyddade cookies"
+    },
+    "sa_txt_rate": {
+        "message": "Betygsätt StorageAce och ge feedback"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Ingen information hittad"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL måste ha http(s)-protokoll."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Ingen JWT hittades i den valda lagringstypen!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Välj minst 1 objekt!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "För att tillåta att det här tillägget körs i inkognitoläge, uppdatera inställningen på skärmen här."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "För att inte tillåta att det här tillägget körs i inkognitoläge, uppdatera inställningen på skärmen här."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Kan inte ändra skyddade cookies -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Cookies har ställts in -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Det gick inte att ställa in cookies -"
+    },
+    "sa_col_name": {
+        "message": "Namn"
+    },
+    "sa_col_key": {
+        "message": "Nyckel"
+    },
+    "sa_col_value": {
+        "message": "Värde"
+    },
+    "sa_reload": {
+        "message": "Ladda om"
+    },
+    "sa_delete": {
+        "message": "Radera"
+    },
+    "sa_unprotect": {
+        "message": "Avskydda"
+    },
+    "sa_import": {
+        "message": "Importera"
+    },
+    "sa_export": {
+        "message": "Exportera"
+    },
+    "sa_search": {
+        "message": "Sök"
+    },
+    "sa_copy": {
+        "message": "Kopiera"
+    },
+    "sa_view_json": {
+        "message": "Visa JSON"
+    },
+    "sa_edit_json": {
+        "message": "Redigera JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Rensa snabbfilter"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Begränsa max cookiesålder"
+    },
+    "sa_lbl_max_age": {
+        "message": "Max Age"
+    },
+    "sa_lbl_minute": {
+        "message": "Minuter"
+    },
+    "sa_lbl_hour": {
+        "message": "Timmar"
+    },
+    "sa_lbl_day": {
+        "message": "Dagar"
+    },
+    "sa_lbl_month": {
+        "message": "Månader"
+    },
+    "sa_lbl_year": {
+        "message": "År"
+    },
+    "sa_invalid_json": {
+        "message": "Ogiltig JSON"
+    },
+    "sa_block": {
+        "message": "Blockera"
+    },
+    "sa_block_rules": {
+        "message": "Alla blockerade cookies"
+    },
+    "sa_edit_block_rule": {
+        "message": "Redigera regel för blockering av kakor"
+    },
+    "sa_add_block_rule": {
+        "message": "Add Block Cookie Rule"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Ogiltigt cookie-format."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Blockerade cookies -"
+    },
+    "sa_block_by_domain": {
+        "message": "Blockera efter domän:"
+    },
+    "sa_block_by_name": {
+        "message": "Blockera med namn:"
+    },
+    "sa_block_by_value": {
+        "message": "Blockera efter värde:"
+    },
+    "sa_protect": {
+        "message": "Skydda"
+    },
+    "sa_all_backups": {
+        "message": "Alla säkerhetskopior"
+    },
+    "sa_creation_date": {
+        "message": "Skapelsedagen"
+    },
+    "sa_cookies": {
+        "message": "Cookie Count"
+    },
+    "sa_invalid_format": {
+        "message": "Ogiltigt format. Giltiga egenskaper är: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Kopierat!"
+    },
+    "sa_saved": {
+        "message": "Räddad!"
+    },
+    "sa_restore": {
+        "message": "Återställ cookies"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Alla domäner"
+    },
+    "sa_path_root": {
+        "message": "Väg = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Ingen"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Strikt"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Ingen begränsning"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Alla ramar"
+    }
+}

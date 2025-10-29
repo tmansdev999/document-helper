@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "ಸ್ಟೋರೇಜ್ ಏಸ್ - ಕುಕೀಸ್, ಸ್ಥಳೀಯ ಸಂಗ್ರಹಣೆ ಮತ್ತು ಸೆಷನ್ ಸ್ಟೋರೇಜ್ ಮ್ಯಾನೇಜರ್"
+    },
+    "sa_ext_description": {
+        "message": "ಆಯ್ದ ಟ್ಯಾಬ್‌ಗಾಗಿ ಕುಕೀಗಳು, ಸ್ಥಳೀಯ ಸಂಗ್ರಹಣೆ ಮತ್ತು ಸೆಷನ್ ಸಂಗ್ರಹಣೆಯನ್ನು ಸುಲಭವಾಗಿ ನಿರ್ವಹಿಸಿ."
+    },
+    "sa_ph_search": {
+        "message": "ಹುಡುಕಾಟ ಕೀ ಅಥವಾ ಮೌಲ್ಯ..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "JSON ಫಾರ್ಮ್ಯಾಟ್‌ನಲ್ಲಿ ಆಮದು ಮಾಡಿಕೊಳ್ಳಲು ಕುಕೀಗಳನ್ನು ಇಲ್ಲಿ ಇರಿಸಿ"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "JSON ಫಾರ್ಮ್ಯಾಟ್‌ನಲ್ಲಿ ಆಮದು ಮಾಡಲು ಕೀ/ಮೌಲ್ಯ ಜೋಡಿಗಳನ್ನು ಇಲ್ಲಿ ಇರಿಸಿ"
+    },
+    "sa_lbl_local_storage": {
+        "message": "ಸ್ಥಳೀಯ ಸಂಗ್ರಹಣೆ"
+    },
+    "sa_lbl_session_storage": {
+        "message": "ಸೆಷನ್ ಸ್ಟೋರೇಜ್"
+    },
+    "sa_lbl_cookies": {
+        "message": "ಕುಕೀಸ್"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "ಕೊನೆಯ ಡೌನ್‌ಲೋಡ್ ಮಾರ್ಗವನ್ನು ನೆನಪಿಡಿ"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "JWT ನಕಲಿಸಲು ಬಟನ್ ಸಕ್ರಿಯಗೊಳಿಸಿ"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "ಬಲ-ಕ್ಲಿಕ್ ಮೂಲಕ ತೆರೆಯುವ ಸಂದರ್ಭ ಮೆನುವಿನಲ್ಲಿ 'ಸ್ಟೋರೇಜ್ ಏಸ್' ತೋರಿಸು"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "ಕುಕೀಸ್ ಡೌನ್‌ಲೋಡ್ ಫಾರ್ಮ್ಯಾಟ್"
+    },
+    "sa_lbl_name": {
+        "message": "ಹೆಸರು"
+    },
+    "sa_lbl_value": {
+        "message": "ಮೌಲ್ಯ"
+    },
+    "sa_lbl_domain": {
+        "message": "ಡೊಮೇನ್"
+    },
+    "sa_lbl_path": {
+        "message": "ಮಾರ್ಗ"
+    },
+    "sa_lbl_storeid": {
+        "message": "ಸ್ಟೋರ್ ಐಡಿ"
+    },
+    "sa_lbl_expiration": {
+        "message": "ಮುಕ್ತಾಯ ದಿನಾಂಕ"
+    },
+    "sa_lbl_samesite": {
+        "message": "ಅದೇ ಸೈಟ್"
+    },
+    "sa_lbl_hostonly": {
+        "message": "ಹೋಸ್ಟ್ ಮಾತ್ರ"
+    },
+    "sa_lbl_session": {
+        "message": "ಅಧಿವೇಶನ"
+    },
+    "sa_lbl_secure": {
+        "message": "ಸುರಕ್ಷಿತ"
+    },
+    "sa_lbl_httponly": {
+        "message": "Http ಮಾತ್ರ"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "JWT ನಕಲು"
+    },
+    "sa_btn_add": {
+        "message": "ಸೇರಿಸು"
+    },
+    "sa_btn_save": {
+        "message": "ಉಳಿಸು"
+    },
+    "sa_btn_ok": {
+        "message": "ಸರಿ"
+    },
+    "sa_btn_cancel": {
+        "message": "ರದ್ದುಮಾಡು"
+    },
+    "sa_btn_close": {
+        "message": "ಮುಚ್ಚು"
+    },
+    "sa_back": {
+        "message": "ಹಿಂದೆ"
+    },
+    "sa_btn_save_settings": {
+        "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಿ"
+    },
+    "sa_tltp_settings": {
+        "message": "ಸಂಯೋಜನೆಗಳು"
+    },
+    "sa_tltp_refresh": {
+        "message": "ರಿಫ್ರೆಶ್"
+    },
+    "sa_tltp_import_json": {
+        "message": "JSON ಆಮದು ಮಾಡಿ"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "ಆಯ್ಕೆಮಾಡಿದ ಐಟಂಗಳನ್ನು ಅಳಿಸಿ"
+    },
+    "sa_tltp_download_selected": {
+        "message": "ಆಯ್ದ ಐಟಂಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "ಆಯ್ದ ವಸ್ತುಗಳನ್ನು ನಕಲಿಸಿ"
+    },
+    "sa_tltp_view_selected": {
+        "message": "ಆಯ್ದ ಐಟಂಗಳನ್ನು json ಫಾರ್ಮ್ಯಾಟ್‌ನಲ್ಲಿ ವೀಕ್ಷಿಸಿ"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "ಆಯ್ದ ಐಟಂಗಳನ್ನು json ಫಾರ್ಮ್ಯಾಟ್‌ನಲ್ಲಿ ಸಂಪಾದಿಸಿ"
+    },
+    "sa_tltp_edit": {
+        "message": "ತಿದ್ದು"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "ಓದಲು ಮಾತ್ರ ಹೊಂದಿಸಿ"
+    },
+    "sa_tltp_protected": {
+        "message": "ರಕ್ಷಿತ"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "ಎಲ್ಲಾ ಡೊಮೇನ್‌ಗಳಾದ್ಯಂತ ಸಂರಕ್ಷಿತ ಕುಕೀಗಳನ್ನು ವೀಕ್ಷಿಸಿ"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "ರಕ್ಷಿತ ಕುಕೀಗಳ ಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕಿ"
+    },
+    "sa_txt_selected_count": {
+        "message": "$totalRowsCount$ ರಲ್ಲಿ $selectedRowsCount$ ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "ಸುಂದರಗೊಳಿಸು"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "ಕುಕೀ ಸೇರಿಸಿ"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "ಕುಕಿ ಸಂಪಾದಿಸು"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "ಕುಕೀ ವೀಕ್ಷಿಸಿ"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "ಕೀಲಿ/ಮೌಲ್ಯವನ್ನು ಸೇರಿಸಿ"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "ಎಡಿಟ್ ಕೀ/ಮೌಲ್ಯ"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "ಎಲ್ಲಾ ರಕ್ಷಿತ ಕುಕೀಗಳು"
+    },
+    "sa_txt_rate": {
+        "message": "StorageAce ಅನ್ನು ರೇಟ್ ಮಾಡಿ ಮತ್ತು ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಒದಗಿಸಿ"
+    },
+    "sa_msg_no_data_found": {
+        "message": "ಯಾವುದೇ ಡೇಟಾ ಕಂಡುಬಂದಿಲ್ಲ"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL http(s) ಪ್ರೋಟೋಕಾಲ್ ಅನ್ನು ಹೊಂದಿರಬೇಕು."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "ಆಯ್ದ ಶೇಖರಣಾ ಪ್ರಕಾರದಲ್ಲಿ ಯಾವುದೇ JWT ಕಂಡುಬಂದಿಲ್ಲ!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "ದಯವಿಟ್ಟು ಕನಿಷ್ಠ 1 ಐಟಂ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "ಈ ವಿಸ್ತರಣೆಯನ್ನು ಅಜ್ಞಾತ ಮೋಡ್‌ನಲ್ಲಿ ಚಲಾಯಿಸಲು ಅನುಮತಿಸಲು, ದಯವಿಟ್ಟು ಇಲ್ಲಿ ಪರದೆಯಲ್ಲಿನ ಸೆಟ್ಟಿಂಗ್ ಅನ್ನು ನವೀಕರಿಸಿ."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "ಈ ವಿಸ್ತರಣೆಯನ್ನು ಅಜ್ಞಾತ ಮೋಡ್‌ನಲ್ಲಿ ಚಲಾಯಿಸಲು ಅನುಮತಿಸದಿರಲು, ದಯವಿಟ್ಟು ಇಲ್ಲಿ ಪರದೆಯಲ್ಲಿನ ಸೆಟ್ಟಿಂಗ್ ಅನ್ನು ನವೀಕರಿಸಿ."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "ರಕ್ಷಿತ ಕುಕೀಗಳನ್ನು ಬದಲಾಯಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "ಕುಕೀಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಹೊಂದಿಸಲಾಗಿದೆ -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "ಕುಕೀಗಳನ್ನು ಹೊಂದಿಸಲು ವಿಫಲವಾಗಿದೆ -"
+    },
+    "sa_col_name": {
+        "message": "ಹೆಸರು"
+    },
+    "sa_col_key": {
+        "message": "ಕೀ"
+    },
+    "sa_col_value": {
+        "message": "ಮೌಲ್ಯ"
+    },
+    "sa_reload": {
+        "message": "ಮರುಲೋಡ್"
+    },
+    "sa_delete": {
+        "message": "ಅಳಿಸು"
+    },
+    "sa_unprotect": {
+        "message": "ಅಸುರಕ್ಷಿತ"
+    },
+    "sa_import": {
+        "message": "ಆಮದು"
+    },
+    "sa_export": {
+        "message": "ರಫ್ತು"
+    },
+    "sa_search": {
+        "message": "ಹುಡುಕಿ Kannada"
+    },
+    "sa_copy": {
+        "message": "ನಕಲು"
+    },
+    "sa_view_json": {
+        "message": "JSON ವೀಕ್ಷಿಸಿ"
+    },
+    "sa_edit_json": {
+        "message": "JSON ಸಂಪಾದಿಸಿ"
+    },
+    "sa_clear_quick_filters": {
+        "message": "ತ್ವರಿತ ಶೋಧಕಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "ಗರಿಷ್ಠ ಕುಕಿ ವಯಸ್ಸನ್ನು ಮಿತಿಗೊಳಿಸಿ"
+    },
+    "sa_lbl_max_age": {
+        "message": "ಗರಿಷ್ಠ ವಯಸ್ಸು"
+    },
+    "sa_lbl_minute": {
+        "message": "ನಿಮಿಷಗಳು"
+    },
+    "sa_lbl_hour": {
+        "message": "ಗಂಟೆಗಳು"
+    },
+    "sa_lbl_day": {
+        "message": "ದಿನಗಳು"
+    },
+    "sa_lbl_month": {
+        "message": "ತಿಂಗಳು"
+    },
+    "sa_lbl_year": {
+        "message": "ವರ್ಷಗಳು"
+    },
+    "sa_invalid_json": {
+        "message": "ಅಮಾನ್ಯ JSON"
+    },
+    "sa_block": {
+        "message": "ಬ್ಲಾಕ್"
+    },
+    "sa_block_rules": {
+        "message": "ಎಲ್ಲಾ ನಿರ್ಬಂಧಿಸಿದ ಕುಕೀಗಳು"
+    },
+    "sa_edit_block_rule": {
+        "message": "ಬ್ಲಾಕ್ ಕುಕೀ ನಿಯಮವನ್ನು ಸಂಪಾದಿಸಿ"
+    },
+    "sa_add_block_rule": {
+        "message": "ಬ್ಲಾಕ್ ಕುಕೀ ನಿಯಮವನ್ನು ಸೇರಿಸಿ"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "ಅಮಾನ್ಯ ಕುಕೀ ಫಾರ್ಮ್ಯಾಟ್."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "ನಿರ್ಬಂಧಿತ ಕುಕೀಗಳು -"
+    },
+    "sa_block_by_domain": {
+        "message": "ಡೊಮೇನ್ ಮೂಲಕ ನಿರ್ಬಂಧಿಸಿ:"
+    },
+    "sa_block_by_name": {
+        "message": "ಹೆಸರಿನಿಂದ ನಿರ್ಬಂಧಿಸಿ:"
+    },
+    "sa_block_by_value": {
+        "message": "ಮೌಲ್ಯದಿಂದ ನಿರ್ಬಂಧಿಸಿ:"
+    },
+    "sa_protect": {
+        "message": "ರಕ್ಷಿಸು"
+    },
+    "sa_all_backups": {
+        "message": "ಎಲ್ಲಾ ಬ್ಯಾಕಪ್‌ಗಳು"
+    },
+    "sa_creation_date": {
+        "message": "ರಚನೆ ದಿನಾಂಕ"
+    },
+    "sa_cookies": {
+        "message": "ಕುಕೀ ಕೌಂಟ್"
+    },
+    "sa_invalid_format": {
+        "message": "ಅಮಾನ್ಯ ಸ್ವರೂಪ. ಮಾನ್ಯ ಗುಣಲಕ್ಷಣಗಳೆಂದರೆ: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "ನಕಲು ಮಾಡಲಾಗಿದೆ!"
+    },
+    "sa_saved": {
+        "message": "ಉಳಿಸಲಾಗಿದೆ!"
+    },
+    "sa_restore": {
+        "message": "ಕುಕೀಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ"
+    },
+    "sa_lbl_all_domains": {
+        "message": "ಎಲ್ಲಾ ಡೊಮೇನ್‌ಗಳು"
+    },
+    "sa_path_root": {
+        "message": "ಮಾರ್ಗ = /"
+    },
+    "sa_samesite_none": {
+        "message": "ಅದೇ ಸೈಟ್ = ಯಾವುದೂ ಇಲ್ಲ"
+    },
+    "sa_samesite_lax": {
+        "message": "ಅದೇ ಸೈಟ್ = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "ಅದೇ ಸೈಟ್ = ಕಟ್ಟುನಿಟ್ಟಾದ"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "ಅದೇ ಸೈಟ್ = ಯಾವುದೇ ನಿರ್ಬಂಧವಿಲ್ಲ"
+    },
+    "sa_lbl_all_frames": {
+        "message": "ಎಲ್ಲಾ ಚೌಕಟ್ಟುಗಳು"
+    }
+}

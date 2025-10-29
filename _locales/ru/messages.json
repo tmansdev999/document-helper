@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce — файлы cookie, локальное хранилище и диспетчер хранилища сеансов"
+    },
+    "sa_ext_description": {
+        "message": "Легко управлять файлами cookie, локальным хранилищем и хранилищем сеансов для выбранной вкладки."
+    },
+    "sa_ph_search": {
+        "message": "Поиск по ключу или значению..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Поместите сюда файлы cookie для импорта в формате JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Поместите сюда пары ключ/значение для импорта в формате JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Локальное хранилище"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Хранилище сессий"
+    },
+    "sa_lbl_cookies": {
+        "message": "cookie"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Запомнить последний путь загрузки"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Включить кнопку для копирования JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Показать 'StorageAce' в контекстном меню правой кнопки мыши"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Формат загрузки файлов cookie"
+    },
+    "sa_lbl_name": {
+        "message": "Имя"
+    },
+    "sa_lbl_value": {
+        "message": "Ценить"
+    },
+    "sa_lbl_domain": {
+        "message": "Домен"
+    },
+    "sa_lbl_path": {
+        "message": "Путь"
+    },
+    "sa_lbl_storeid": {
+        "message": "Идентификатор магазина"
+    },
+    "sa_lbl_expiration": {
+        "message": "Срок годности"
+    },
+    "sa_lbl_samesite": {
+        "message": "Тот же сайт"
+    },
+    "sa_lbl_hostonly": {
+        "message": "ТолькоДомен"
+    },
+    "sa_lbl_session": {
+        "message": "Сессия"
+    },
+    "sa_lbl_secure": {
+        "message": "Безопасный"
+    },
+    "sa_lbl_httponly": {
+        "message": "Только HTTP"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Копировать JWT"
+    },
+    "sa_btn_add": {
+        "message": "Добавлять"
+    },
+    "sa_btn_save": {
+        "message": "Сохранять"
+    },
+    "sa_btn_ok": {
+        "message": "ХОРОШО"
+    },
+    "sa_btn_cancel": {
+        "message": "Отмена"
+    },
+    "sa_btn_close": {
+        "message": "Закрывать"
+    },
+    "sa_back": {
+        "message": "Назад"
+    },
+    "sa_btn_save_settings": {
+        "message": "Сохранить настройки"
+    },
+    "sa_tltp_settings": {
+        "message": "Настройки"
+    },
+    "sa_tltp_refresh": {
+        "message": "Обновить"
+    },
+    "sa_tltp_import_json": {
+        "message": "Импорт JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Удалить выбранные элементы"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Загрузить выбранные элементы"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Копировать выбранные элементы"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Просмотреть выбранные элементы в формате json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Редактировать выбранные элементы в формате json"
+    },
+    "sa_tltp_edit": {
+        "message": "Редактировать"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Установить только для чтения"
+    },
+    "sa_tltp_protected": {
+        "message": "Защищенный"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Просмотреть защищенные файлы cookie во всех доменах"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Удалить из списка защищенных файлов cookie"
+    },
+    "sa_txt_selected_count": {
+        "message": "Выбрано $selectedRowsCount$ из $totalRowsCount$",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Украсить"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Добавить куки"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Редактировать куки"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Просмотреть куки"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Добавить ключ/значение"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Редактировать ключ/значение"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Все защищенные файлы cookie"
+    },
+    "sa_txt_rate": {
+        "message": "Оцените StorageAce и оставьте отзыв"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Данные не найдены"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL должен иметь протокол http(s)."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "В выбранном типе хранилища JWT не найден!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Пожалуйста, выберите хотя бы 1 элемент!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Чтобы разрешить этому расширению работать в режиме инкогнито, обновите настройки на экране здесь."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Чтобы запретить запуск этого расширения в режиме инкогнито, обновите настройки на экране здесь."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Невозможно изменить защищенные файлы cookie - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Успешно установлены файлы cookie - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Не удалось установить файлы cookie - "
+    },
+    "sa_col_name": {
+        "message": "Имя"
+    },
+    "sa_col_key": {
+        "message": "Ключ"
+    },
+    "sa_col_value": {
+        "message": "Ценить"
+    },
+    "sa_reload": {
+        "message": "Перезагрузить"
+    },
+    "sa_delete": {
+        "message": "Удалить"
+    },
+    "sa_unprotect": {
+        "message": "Снять защиту"
+    },
+    "sa_import": {
+        "message": "Импорт"
+    },
+    "sa_export": {
+        "message": "Экспорт"
+    },
+    "sa_search": {
+        "message": "Поиск"
+    },
+    "sa_copy": {
+        "message": "Копировать"
+    },
+    "sa_view_json": {
+        "message": "Просмотреть JSON"
+    },
+    "sa_edit_json": {
+        "message": "Редактировать JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Очистить быстрые фильтры"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Ограничить максимальный возраст файлов cookie"
+    },
+    "sa_lbl_max_age": {
+        "message": "Максимальный возраст"
+    },
+    "sa_lbl_minute": {
+        "message": "Минуты"
+    },
+    "sa_lbl_hour": {
+        "message": "Часы"
+    },
+    "sa_lbl_day": {
+        "message": "Дни"
+    },
+    "sa_lbl_month": {
+        "message": "Месяцы"
+    },
+    "sa_lbl_year": {
+        "message": "Годы"
+    },
+    "sa_invalid_json": {
+        "message": "Неверный JSON"
+    },
+    "sa_block": {
+        "message": "Блокировать"
+    },
+    "sa_block_rules": {
+        "message": "Все заблокированные файлы cookie"
+    },
+    "sa_edit_block_rule": {
+        "message": "Редактировать правило блокировки файлов cookie"
+    },
+    "sa_add_block_rule": {
+        "message": "Добавить правило блокировки файлов cookie"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Недопустимый формат файла cookie."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Заблокированные файлы cookie - "
+    },
+    "sa_block_by_domain": {
+        "message": "Блокировать по домену:"
+    },
+    "sa_block_by_name": {
+        "message": "Блокировать по имени:"
+    },
+    "sa_block_by_value": {
+        "message": "Блокировать по значению:"
+    },
+    "sa_protect": {
+        "message": "Защищать"
+    },
+    "sa_all_backups": {
+        "message": "Все резервные копии"
+    },
+    "sa_creation_date": {
+        "message": "Дата создания"
+    },
+    "sa_cookies": {
+        "message": "Счетчик печенья"
+    },
+    "sa_invalid_format": {
+        "message": "Недопустимый формат. Допустимые свойства: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Скопировано!"
+    },
+    "sa_saved": {
+        "message": "Спас!"
+    },
+    "sa_restore": {
+        "message": "Восстановить куки"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Все домены"
+    },
+    "sa_path_root": {
+        "message": "Путь = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Нет"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Лакс"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Строгий"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = без ограничений"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Все кадры"
+    }
+}

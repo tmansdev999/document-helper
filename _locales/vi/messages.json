@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookie, Bộ nhớ cục bộ và Trình quản lý lưu trữ phiên"
+    },
+    "sa_ext_description": {
+        "message": "Dễ dàng quản lý Cookie, Bộ nhớ cục bộ và Bộ nhớ phiên cho tab đã chọn."
+    },
+    "sa_ph_search": {
+        "message": "Khóa hoặc giá trị tìm kiếm..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Đặt ở đây cookie để nhập ở định dạng JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Đặt ở đây các cặp khóa/giá trị để nhập ở định dạng JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Lưu trữ cục bộ"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Lưu trữ phiên"
+    },
+    "sa_lbl_cookies": {
+        "message": "Cookie"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Nhớ đường dẫn tải xuống cuối cùng"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Bật nút để sao chép JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Hiển thị 'StorageAce' trong menu ngữ cảnh mở bằng cách nhấp chuột phải"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Định dạng tải xuống cookie"
+    },
+    "sa_lbl_name": {
+        "message": "Tên"
+    },
+    "sa_lbl_value": {
+        "message": "Giá trị"
+    },
+    "sa_lbl_domain": {
+        "message": "Domain"
+    },
+    "sa_lbl_path": {
+        "message": "Đường dẫn"
+    },
+    "sa_lbl_storeid": {
+        "message": "ID cửa hàng"
+    },
+    "sa_lbl_expiration": {
+        "message": "Sự hết hạn"
+    },
+    "sa_lbl_samesite": {
+        "message": "Cùng trang web"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Chỉ Host"
+    },
+    "sa_lbl_session": {
+        "message": "Phiên họp"
+    },
+    "sa_lbl_secure": {
+        "message": "An toàn"
+    },
+    "sa_lbl_httponly": {
+        "message": "Chỉ http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Sao chép JWT"
+    },
+    "sa_btn_add": {
+        "message": "Thêm vào"
+    },
+    "sa_btn_save": {
+        "message": "Cứu"
+    },
+    "sa_btn_ok": {
+        "message": "ĐƯỢC RỒI"
+    },
+    "sa_btn_cancel": {
+        "message": "Hủy bỏ"
+    },
+    "sa_btn_close": {
+        "message": "Đóng"
+    },
+    "sa_back": {
+        "message": "Mặt sau"
+    },
+    "sa_btn_save_settings": {
+        "message": "Lưu các thiết lập"
+    },
+    "sa_tltp_settings": {
+        "message": "Cài đặt"
+    },
+    "sa_tltp_refresh": {
+        "message": "Làm cho khỏe lại"
+    },
+    "sa_tltp_import_json": {
+        "message": "Nhập JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Xóa các mục đã chọn"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Tải xuống các mục đã chọn"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Sao chép các mục đã chọn"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Xem các mục đã chọn ở định dạng json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Chỉnh sửa các mục đã chọn ở định dạng json"
+    },
+    "sa_tltp_edit": {
+        "message": "Biên tập"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Đặt là chỉ đọc"
+    },
+    "sa_tltp_protected": {
+        "message": "Được bảo vệ"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Xem cookie được bảo vệ trên tất cả các miền"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Xóa khỏi danh sách Cookie được bảo vệ"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ trong tổng số $totalRowsCount$ đã chọn",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Làm đẹp"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Thêm cookie"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Chỉnh sửa cookie"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Xem cookie"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Thêm khóa/giá trị"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Chỉnh sửa khóa/giá trị"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Tất cả cookie được bảo vệ"
+    },
+    "sa_txt_rate": {
+        "message": "Đánh giá StorageAce và cung cấp phản hồi"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Không tìm thấy dữ liệu nào"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL phải có (các) giao thức http."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Không tìm thấy JWT trong loại bộ nhớ đã chọn!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Vui lòng chọn ít nhất 1 mục!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Để cho phép tiện ích mở rộng này chạy ở chế độ ẩn danh, vui lòng cập nhật cài đặt trong màn hình tại đây."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Để không cho phép tiện ích mở rộng này chạy ở chế độ ẩn danh, vui lòng cập nhật cài đặt trên màn hình tại đây."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Không thể thay đổi cookie được bảo vệ - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Đặt cookie thành công - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Không thể đặt cookie - "
+    },
+    "sa_col_name": {
+        "message": "Tên"
+    },
+    "sa_col_key": {
+        "message": "Chìa khóa"
+    },
+    "sa_col_value": {
+        "message": "Giá trị"
+    },
+    "sa_reload": {
+        "message": "Tải lại"
+    },
+    "sa_delete": {
+        "message": "Xóa bỏ"
+    },
+    "sa_unprotect": {
+        "message": "Không bảo vệ"
+    },
+    "sa_import": {
+        "message": "Nhập khẩu"
+    },
+    "sa_export": {
+        "message": "Xuất khẩu"
+    },
+    "sa_search": {
+        "message": "Tìm kiếm"
+    },
+    "sa_copy": {
+        "message": "Sao chép"
+    },
+    "sa_view_json": {
+        "message": "Xem JSON"
+    },
+    "sa_edit_json": {
+        "message": "Chỉnh sửa JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Xóa bộ lọc nhanh"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Giới hạn tuổi cookie tối đa"
+    },
+    "sa_lbl_max_age": {
+        "message": "Tuổi tối đa"
+    },
+    "sa_lbl_minute": {
+        "message": "Phút"
+    },
+    "sa_lbl_hour": {
+        "message": "Giờ"
+    },
+    "sa_lbl_day": {
+        "message": "Ngày"
+    },
+    "sa_lbl_month": {
+        "message": "Tháng"
+    },
+    "sa_lbl_year": {
+        "message": "Năm"
+    },
+    "sa_invalid_json": {
+        "message": "JSON không hợp lệ"
+    },
+    "sa_block": {
+        "message": "Khối"
+    },
+    "sa_block_rules": {
+        "message": "Tất cả cookie bị chặn"
+    },
+    "sa_edit_block_rule": {
+        "message": "Chỉnh sửa quy tắc chặn cookie"
+    },
+    "sa_add_block_rule": {
+        "message": "Thêm quy tắc chặn cookie"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Định dạng cookie không hợp lệ."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Cookie bị chặn - "
+    },
+    "sa_block_by_domain": {
+        "message": "Chặn theo tên miền:"
+    },
+    "sa_block_by_name": {
+        "message": "Chặn theo tên:"
+    },
+    "sa_block_by_value": {
+        "message": "Chặn theo giá trị:"
+    },
+    "sa_protect": {
+        "message": "Bảo vệ"
+    },
+    "sa_all_backups": {
+        "message": "Tất cả bản sao lưu"
+    },
+    "sa_creation_date": {
+        "message": "Ngày thành lập"
+    },
+    "sa_cookies": {
+        "message": "Đếm bánh quy"
+    },
+    "sa_invalid_format": {
+        "message": "Định dạng không hợp lệ. Thuộc tính hợp lệ là: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Đã sao chép!"
+    },
+    "sa_saved": {
+        "message": "Đã lưu!"
+    },
+    "sa_restore": {
+        "message": "Khôi phục cookie"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Tất cả miền"
+    },
+    "sa_path_root": {
+        "message": "Đường dẫn = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Không có"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lỏng lẻo"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Nghiêm ngặt"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Không hạn chế"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Tất cả các khung"
+    }
+}

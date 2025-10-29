@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Vidakuzi, Hifadhi ya Ndani na Kidhibiti cha Hifadhi ya Kipindi"
+    },
+    "sa_ext_description": {
+        "message": "Dhibiti Vidakuzi, Hifadhi ya Ndani na Hifadhi ya Kipindi kwa kichupo kilichochaguliwa."
+    },
+    "sa_ph_search": {
+        "message": "Tafuta kitufe au thamani..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Weka hapa vidakuzi vya kuingiza katika umbizo la JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Weka hapa vifunguo/thamani jozi za kuingiza katika umbizo la JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Hifadhi ya ndani"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Hifadhi ya kikao"
+    },
+    "sa_lbl_cookies": {
+        "message": "Vidakuzi"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Kumbuka Njia ya Mwisho ya Upakuaji"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Washa kitufe cha kunakili JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Onyesha 'StorageAce' kwenye menyu ya muktadha inayofungua kwa kubofya kulia"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Muundo wa Upakuaji wa Vidakuzi"
+    },
+    "sa_lbl_name": {
+        "message": "Jina"
+    },
+    "sa_lbl_value": {
+        "message": "Thamani"
+    },
+    "sa_lbl_domain": {
+        "message": "domain"
+    },
+    "sa_lbl_path": {
+        "message": "Njia"
+    },
+    "sa_lbl_storeid": {
+        "message": "Kitambulisho cha duka"
+    },
+    "sa_lbl_expiration": {
+        "message": "expirationDate"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "HostPekee"
+    },
+    "sa_lbl_session": {
+        "message": "Kipindi"
+    },
+    "sa_lbl_secure": {
+        "message": "Salama"
+    },
+    "sa_lbl_httponly": {
+        "message": "HttpPekee"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Nakili JWT"
+    },
+    "sa_btn_add": {
+        "message": "Ongeza"
+    },
+    "sa_btn_save": {
+        "message": "Hifadhi"
+    },
+    "sa_btn_ok": {
+        "message": "SAWA"
+    },
+    "sa_btn_cancel": {
+        "message": "Ghairi"
+    },
+    "sa_btn_close": {
+        "message": "Funga"
+    },
+    "sa_back": {
+        "message": "Nyuma"
+    },
+    "sa_btn_save_settings": {
+        "message": "Hifadhi Mipangilio"
+    },
+    "sa_tltp_settings": {
+        "message": "Mipangilio"
+    },
+    "sa_tltp_refresh": {
+        "message": "Onyesha upya"
+    },
+    "sa_tltp_import_json": {
+        "message": "Ingiza JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Futa vitu vilivyochaguliwa"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Pakua vitu vilivyochaguliwa"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Nakili vitu vilivyochaguliwa"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Angalia vitu vilivyochaguliwa katika umbizo la json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Hariri vitu vilivyochaguliwa katika umbizo la json"
+    },
+    "sa_tltp_edit": {
+        "message": "Hariri"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Weka kama kusoma tu"
+    },
+    "sa_tltp_protected": {
+        "message": "Imelindwa"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Angalia vidakuzi vilivyolindwa kwenye vikoa vyote"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Ondoa kwenye orodha ya Vidakuzi Vilivyolindwa"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ of $totalRowsCount$ imechaguliwa",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Pamba"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Ongeza Cookie"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Hariri Kuki"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Angalia Kuki"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Ongeza ufunguo/thamani"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Hariri ufunguo/thamani"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Vidakuzi Zote Zilizolindwa"
+    },
+    "sa_txt_rate": {
+        "message": "Kadiria StorageAce na utoe maoni"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Hakuna data iliyopatikana"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL lazima iwe na itifaki ya http."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Hakuna JWT iliyopatikana katika aina ya hifadhi iliyochaguliwa!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Tafadhali chagua angalau kipengee 1!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Ili kuruhusu kiendelezi hiki kiendeshwe katika hali fiche, tafadhali sasisha mpangilio kwenye skrini hapa."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Ili kutoruhusu kiendelezi hiki kuendeshwa katika hali fiche, tafadhali sasisha mpangilio kwenye skrini hapa."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Haiwezi kubadilisha vidakuzi vilivyolindwa - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Imefanikiwa kuweka vidakuzi -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Imeshindwa kuweka vidakuzi -"
+    },
+    "sa_col_name": {
+        "message": "Jina"
+    },
+    "sa_col_key": {
+        "message": "Ufunguo"
+    },
+    "sa_col_value": {
+        "message": "Thamani"
+    },
+    "sa_reload": {
+        "message": "Pakia upya"
+    },
+    "sa_delete": {
+        "message": "Futa"
+    },
+    "sa_unprotect": {
+        "message": "Usijilinde"
+    },
+    "sa_import": {
+        "message": "Ingiza"
+    },
+    "sa_export": {
+        "message": "Hamisha"
+    },
+    "sa_search": {
+        "message": "Tafuta"
+    },
+    "sa_copy": {
+        "message": "Nakala"
+    },
+    "sa_view_json": {
+        "message": "Tazama JSON"
+    },
+    "sa_edit_json": {
+        "message": "Hariri JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Futa Vichujio vya Haraka"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Punguza Umri wa Kuki wa Juu"
+    },
+    "sa_lbl_max_age": {
+        "message": "Umri mkubwa"
+    },
+    "sa_lbl_minute": {
+        "message": "Dakika"
+    },
+    "sa_lbl_hour": {
+        "message": "Saa"
+    },
+    "sa_lbl_day": {
+        "message": "Siku"
+    },
+    "sa_lbl_month": {
+        "message": "Miezi"
+    },
+    "sa_lbl_year": {
+        "message": "Miaka"
+    },
+    "sa_invalid_json": {
+        "message": "JSON batili"
+    },
+    "sa_block": {
+        "message": "Kuzuia"
+    },
+    "sa_block_rules": {
+        "message": "Vidakuzi Zote Zilizozuiwa"
+    },
+    "sa_edit_block_rule": {
+        "message": "Hariri Sheria ya Vidakuzi"
+    },
+    "sa_add_block_rule": {
+        "message": "Ongeza Sheria ya Kuzuia Kuki"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Muundo wa Kidakuzi si Sahihi."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Vidakuzi vilivyozuiwa -"
+    },
+    "sa_block_by_domain": {
+        "message": "Zuia kwa kikoa:"
+    },
+    "sa_block_by_name": {
+        "message": "Zuia kwa jina:"
+    },
+    "sa_block_by_value": {
+        "message": "Zuia kwa thamani:"
+    },
+    "sa_protect": {
+        "message": "Kulinda"
+    },
+    "sa_all_backups": {
+        "message": "Hifadhi zote"
+    },
+    "sa_creation_date": {
+        "message": "Tarehe ya uumbaji"
+    },
+    "sa_cookies": {
+        "message": "Hesabu ya kuki"
+    },
+    "sa_invalid_format": {
+        "message": "Muundo batili. Sifa halali ni: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Imenakiliwa!"
+    },
+    "sa_saved": {
+        "message": "Imehifadhiwa!"
+    },
+    "sa_restore": {
+        "message": "Rudisha vidakuzi"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Vikoa vyote"
+    },
+    "sa_path_root": {
+        "message": "Njia = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Hakuna"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Mkali"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Hakuna Kizuizi"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Fremu zote"
+    }
+}

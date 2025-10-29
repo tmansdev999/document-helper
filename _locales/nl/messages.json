@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookies, lokale opslag en Session Storage Manager"
+    },
+    "sa_ext_description": {
+        "message": "Beheer eenvoudig cookies, lokale opslag en sessieopslag voor het geselecteerde tabblad."
+    },
+    "sa_ph_search": {
+        "message": "Zoek sleutel of waarde..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Plaats hier de te importeren cookies in JSON formaat"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Plaats hier de sleutel/waarde-paren die u wilt importeren in JSON-formaat"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Lokale opslag"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Sessie-opslag"
+    },
+    "sa_lbl_cookies": {
+        "message": "Koekjes"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Onthoud laatste downloadpad"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Knop inschakelen om JWT te kopiëren"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Toon 'StorageAce' in contextmenu dat opent via rechtsklikken"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Cookies downloadformaat"
+    },
+    "sa_lbl_name": {
+        "message": "Naam"
+    },
+    "sa_lbl_value": {
+        "message": "Waarde"
+    },
+    "sa_lbl_domain": {
+        "message": "Domein"
+    },
+    "sa_lbl_path": {
+        "message": "Pad"
+    },
+    "sa_lbl_storeid": {
+        "message": "Winkel-ID"
+    },
+    "sa_lbl_expiration": {
+        "message": "Verlooptijd"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Alleen Host"
+    },
+    "sa_lbl_session": {
+        "message": "Sessie"
+    },
+    "sa_lbl_secure": {
+        "message": "Veilig"
+    },
+    "sa_lbl_httponly": {
+        "message": "Alleen HTTP"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "JWT kopiëren"
+    },
+    "sa_btn_add": {
+        "message": "Toevoegen"
+    },
+    "sa_btn_save": {
+        "message": "Redden"
+    },
+    "sa_btn_ok": {
+        "message": "OK"
+    },
+    "sa_btn_cancel": {
+        "message": "Annuleren"
+    },
+    "sa_btn_close": {
+        "message": "Dichtbij"
+    },
+    "sa_back": {
+        "message": "Rug"
+    },
+    "sa_btn_save_settings": {
+        "message": "Instellingen opslaan"
+    },
+    "sa_tltp_settings": {
+        "message": "Instellingen"
+    },
+    "sa_tltp_refresh": {
+        "message": "Vernieuwen"
+    },
+    "sa_tltp_import_json": {
+        "message": "JSON importeren"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Verwijder geselecteerde items"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Download geselecteerde items"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kopieer geselecteerde items"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Bekijk geselecteerde items in json-formaat"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Bewerk geselecteerde items in json-formaat"
+    },
+    "sa_tltp_edit": {
+        "message": "Bewerking"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Instellen als alleen-lezen"
+    },
+    "sa_tltp_protected": {
+        "message": "Beschermd"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Bekijk beschermde cookies voor alle domeinen"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Verwijderen uit de lijst met beschermde cookies"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ van $totalRowsCount$ geselecteerd",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Verfraaien"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Cookie toevoegen"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Cookies bewerken"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Cookie bekijken"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Sleutel/waarde toevoegen"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Sleutel/waarde bewerken"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Alle beschermde cookies"
+    },
+    "sa_txt_rate": {
+        "message": "Beoordeel StorageAce en geef feedback"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Geen data gevonden"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL moet een http(s)-protocol hebben."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Geen JWT gevonden in het geselecteerde opslagtype!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Selecteer ten minste 1 item!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Om deze extensie in de incognitomodus te laten werken, moet u de instelling in het scherm hier bijwerken."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Als u niet wilt dat deze extensie in de incognitomodus wordt uitgevoerd, moet u de instelling in het scherm hier bijwerken."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Kan beveiligde cookies niet wijzigen - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Cookies succesvol ingesteld - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Kan cookies niet instellen - "
+    },
+    "sa_col_name": {
+        "message": "Naam"
+    },
+    "sa_col_key": {
+        "message": "Sleutel"
+    },
+    "sa_col_value": {
+        "message": "Waarde"
+    },
+    "sa_reload": {
+        "message": "Opnieuw laden"
+    },
+    "sa_delete": {
+        "message": "Verwijderen"
+    },
+    "sa_unprotect": {
+        "message": "Bescherming opheffen"
+    },
+    "sa_import": {
+        "message": "Importeren"
+    },
+    "sa_export": {
+        "message": "Exporteren"
+    },
+    "sa_search": {
+        "message": "Zoekopdracht"
+    },
+    "sa_copy": {
+        "message": "Kopiëren"
+    },
+    "sa_view_json": {
+        "message": "JSON bekijken"
+    },
+    "sa_edit_json": {
+        "message": "JSON bewerken"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Snelle filters wissen"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Beperk de maximale cookieleeftijd"
+    },
+    "sa_lbl_max_age": {
+        "message": "Maximale leeftijd"
+    },
+    "sa_lbl_minute": {
+        "message": "Minuten"
+    },
+    "sa_lbl_hour": {
+        "message": "Uren"
+    },
+    "sa_lbl_day": {
+        "message": "Dagen"
+    },
+    "sa_lbl_month": {
+        "message": "Maanden"
+    },
+    "sa_lbl_year": {
+        "message": "Jaren"
+    },
+    "sa_invalid_json": {
+        "message": "Ongeldige JSON"
+    },
+    "sa_block": {
+        "message": "Blok"
+    },
+    "sa_block_rules": {
+        "message": "Alle geblokkeerde cookies"
+    },
+    "sa_edit_block_rule": {
+        "message": "Blokkeercookieregel bewerken"
+    },
+    "sa_add_block_rule": {
+        "message": "Blokcookieregel toevoegen"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Ongeldig cookieformaat."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Geblokkeerde cookies - "
+    },
+    "sa_block_by_domain": {
+        "message": "Blokkeren op domein:"
+    },
+    "sa_block_by_name": {
+        "message": "Blokkeren op naam:"
+    },
+    "sa_block_by_value": {
+        "message": "Blokkeren op waarde:"
+    },
+    "sa_protect": {
+        "message": "Beschermen"
+    },
+    "sa_all_backups": {
+        "message": "Alle back-ups"
+    },
+    "sa_creation_date": {
+        "message": "Aanmaakdatum"
+    },
+    "sa_cookies": {
+        "message": "Koekjetelling"
+    },
+    "sa_invalid_format": {
+        "message": "Ongeldig formaat. Geldige eigenschappen zijn: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Gekopieerd!"
+    },
+    "sa_saved": {
+        "message": "Opgeslagen!"
+    },
+    "sa_restore": {
+        "message": "Cookies herstellen"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Alle domeinen"
+    },
+    "sa_path_root": {
+        "message": "Pad = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Geen"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Streng"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = geen beperking"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Alle kaders"
+    }
+}

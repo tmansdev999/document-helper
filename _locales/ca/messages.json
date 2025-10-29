@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce: galetes, emmagatzematge local i gestor d'emmagatzematge de sessions"
+    },
+    "sa_ext_description": {
+        "message": "Gestiona fàcilment les galetes, l'emmagatzematge local i l'emmagatzematge de sessions per a la pestanya seleccionada."
+    },
+    "sa_ph_search": {
+        "message": "Cerca clau o valor..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Coloqueu aquí les galetes per importar en format JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Coloqueu aquí els parells clau/valor per importar en format JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Emmagatzematge local"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Emmagatzematge de la sessió"
+    },
+    "sa_lbl_cookies": {
+        "message": "galetes"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Recorda la darrera ruta de descàrrega"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Habilita el botó per copiar JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Mostra 'StorageAce' al menú contextual que s'obre fent clic amb el botó dret"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Format de descàrrega de galetes"
+    },
+    "sa_lbl_name": {
+        "message": "Nom"
+    },
+    "sa_lbl_value": {
+        "message": "Valor"
+    },
+    "sa_lbl_domain": {
+        "message": "Domini"
+    },
+    "sa_lbl_path": {
+        "message": "Camí"
+    },
+    "sa_lbl_storeid": {
+        "message": "storeId"
+    },
+    "sa_lbl_expiration": {
+        "message": "data de caducitat"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Només host"
+    },
+    "sa_lbl_session": {
+        "message": "Sessió"
+    },
+    "sa_lbl_secure": {
+        "message": "Segur"
+    },
+    "sa_lbl_httponly": {
+        "message": "Només Http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Copia JWT"
+    },
+    "sa_btn_add": {
+        "message": "Afegeix"
+    },
+    "sa_btn_save": {
+        "message": "Desa"
+    },
+    "sa_btn_ok": {
+        "message": "D'ACORD"
+    },
+    "sa_btn_cancel": {
+        "message": "Cancel · lar"
+    },
+    "sa_btn_close": {
+        "message": "Tanca"
+    },
+    "sa_back": {
+        "message": "Esquena"
+    },
+    "sa_btn_save_settings": {
+        "message": "Desa la configuració"
+    },
+    "sa_tltp_settings": {
+        "message": "Configuració"
+    },
+    "sa_tltp_refresh": {
+        "message": "Actualització"
+    },
+    "sa_tltp_import_json": {
+        "message": "Importa JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Suprimeix els elements seleccionats"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Baixa els elements seleccionats"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Copia els elements seleccionats"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Veure els elements seleccionats en format json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Edita els elements seleccionats en format json"
+    },
+    "sa_tltp_edit": {
+        "message": "Edita"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Estableix com a només lectura"
+    },
+    "sa_tltp_protected": {
+        "message": "Protegit"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Veure les galetes protegides a tots els dominis"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Elimina de la llista de galetes protegides"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ de $totalRowsCount$ seleccionats",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Embellir"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Afegeix una galeta"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Edita la cookie"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Mostra la cookie"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Afegeix clau/valor"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Edita clau/valor"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Totes les galetes protegides"
+    },
+    "sa_txt_rate": {
+        "message": "Valora StorageAce i proporciona comentaris"
+    },
+    "sa_msg_no_data_found": {
+        "message": "No s'han trobat dades"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "L'URL ha de tenir el protocol http(s)."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "No s'ha trobat cap JWT al tipus d'emmagatzematge seleccionat!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Seleccioneu almenys 1 element!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Per permetre que aquesta extensió s'executi en mode d'incògnit, actualitzeu la configuració a la pantalla aquí"
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Per no permetre que aquesta extensió s'executi en mode d'incògnit, actualitzeu la configuració a la pantalla aquí"
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "No es poden canviar les galetes protegides - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "S'han establert les galetes correctament -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "No s'han pogut configurar les galetes -"
+    },
+    "sa_col_name": {
+        "message": "Nom"
+    },
+    "sa_col_key": {
+        "message": "Clau"
+    },
+    "sa_col_value": {
+        "message": "Valor"
+    },
+    "sa_reload": {
+        "message": "Recarregar"
+    },
+    "sa_delete": {
+        "message": "Suprimeix"
+    },
+    "sa_unprotect": {
+        "message": "Desprotegir"
+    },
+    "sa_import": {
+        "message": "Importa"
+    },
+    "sa_export": {
+        "message": "Exportar"
+    },
+    "sa_search": {
+        "message": "Cerca"
+    },
+    "sa_copy": {
+        "message": "Copia"
+    },
+    "sa_view_json": {
+        "message": "Mostra JSON"
+    },
+    "sa_edit_json": {
+        "message": "Edita JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Esborra els filtres ràpids"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Limita l'edat màxima de les galetes"
+    },
+    "sa_lbl_max_age": {
+        "message": "Edat màxima"
+    },
+    "sa_lbl_minute": {
+        "message": "Minuts"
+    },
+    "sa_lbl_hour": {
+        "message": "Hores"
+    },
+    "sa_lbl_day": {
+        "message": "Dies"
+    },
+    "sa_lbl_month": {
+        "message": "mesos"
+    },
+    "sa_lbl_year": {
+        "message": "Anys"
+    },
+    "sa_invalid_json": {
+        "message": "JSON no vàlid"
+    },
+    "sa_block": {
+        "message": "Bloc"
+    },
+    "sa_block_rules": {
+        "message": "Totes les galetes bloquejades"
+    },
+    "sa_edit_block_rule": {
+        "message": "Edita la regla de galetes de bloqueig"
+    },
+    "sa_add_block_rule": {
+        "message": "Afegeix una regla de galetes de bloqueig"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Format de cookie no vàlid."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Galetes bloquejades -"
+    },
+    "sa_block_by_domain": {
+        "message": "Bloqueja per domini:"
+    },
+    "sa_block_by_name": {
+        "message": "Bloqueja pel nom:"
+    },
+    "sa_block_by_value": {
+        "message": "Bloqueja per valor:"
+    },
+    "sa_protect": {
+        "message": "Protegir"
+    },
+    "sa_all_backups": {
+        "message": "Totes les còpies de seguretat"
+    },
+    "sa_creation_date": {
+        "message": "Data de creació"
+    },
+    "sa_cookies": {
+        "message": "Recompte de galetes"
+    },
+    "sa_invalid_format": {
+        "message": "Format no vàlid. Les propietats vàlides són: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Copiat!"
+    },
+    "sa_saved": {
+        "message": "Salvat!"
+    },
+    "sa_restore": {
+        "message": "Restaurar cookies"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Tots els dominis"
+    },
+    "sa_path_root": {
+        "message": "Camí = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Cap"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Estricte"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Sense restricció"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Tots els fotogrames"
+    }
+}

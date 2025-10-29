@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "स्टोरेजऐस - कुकीज़, स्थानीय भंडारण और सत्र भंडारण प्रबंधक"
+    },
+    "sa_ext_description": {
+        "message": "चयनित टैब के लिए कुकीज़, स्थानीय भंडारण और सत्र भंडारण को आसानी से प्रबंधित करें।"
+    },
+    "sa_ph_search": {
+        "message": "खोज कुंजी या मान..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "JSON प्रारूप में आयात करने के लिए कुकीज़ यहां रखें"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "JSON प्रारूप में आयात करने के लिए कुंजी/मान जोड़े को यहां रखें"
+    },
+    "sa_lbl_local_storage": {
+        "message": "स्थानीय भंडारण"
+    },
+    "sa_lbl_session_storage": {
+        "message": "सत्र भंडारण"
+    },
+    "sa_lbl_cookies": {
+        "message": "कुकीज़"
+    },
+    "sa_lbl_url": {
+        "message": "यूआरएल"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "अंतिम डाउनलोड पथ याद रखें"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "JWT की प्रतिलिपि बनाने के लिए बटन सक्षम करें"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "राइट-क्लिक से खुलने वाले संदर्भ मेनू में 'स्टोरेजऐस' दिखाएं"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "कुकीज़ डाउनलोड प्रारूप"
+    },
+    "sa_lbl_name": {
+        "message": "नाम"
+    },
+    "sa_lbl_value": {
+        "message": "कीमत"
+    },
+    "sa_lbl_domain": {
+        "message": "कार्यक्षेत्र"
+    },
+    "sa_lbl_path": {
+        "message": "पथ"
+    },
+    "sa_lbl_storeid": {
+        "message": "स्टोर आईडी"
+    },
+    "sa_lbl_expiration": {
+        "message": "समाप्ति"
+    },
+    "sa_lbl_samesite": {
+        "message": "समान-साइट"
+    },
+    "sa_lbl_hostonly": {
+        "message": "केवल होस्ट"
+    },
+    "sa_lbl_session": {
+        "message": "सत्र"
+    },
+    "sa_lbl_secure": {
+        "message": "सुरक्षित"
+    },
+    "sa_lbl_httponly": {
+        "message": "केवल Http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "जेडब्ल्यूटी कॉपी करें"
+    },
+    "sa_btn_add": {
+        "message": "जोड़ना"
+    },
+    "sa_btn_save": {
+        "message": "बचाना"
+    },
+    "sa_btn_ok": {
+        "message": "ठीक है"
+    },
+    "sa_btn_cancel": {
+        "message": "रद्द करना"
+    },
+    "sa_btn_close": {
+        "message": "बंद करना"
+    },
+    "sa_back": {
+        "message": "पीछे"
+    },
+    "sa_btn_save_settings": {
+        "message": "सेटिंग्स सेव करें"
+    },
+    "sa_tltp_settings": {
+        "message": "समायोजन"
+    },
+    "sa_tltp_refresh": {
+        "message": "ताज़ा करें"
+    },
+    "sa_tltp_import_json": {
+        "message": "आयात JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "चयनित आइटम हटाएं"
+    },
+    "sa_tltp_download_selected": {
+        "message": "चयनित आइटम डाउनलोड करें"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "चयनित आइटम कॉपी करें"
+    },
+    "sa_tltp_view_selected": {
+        "message": "चयनित आइटम को json प्रारूप में देखें"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "चयनित आइटम को json प्रारूप में संपादित करें"
+    },
+    "sa_tltp_edit": {
+        "message": "संपादन करना"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "केवल पढ़ने के लिए सेट करें"
+    },
+    "sa_tltp_protected": {
+        "message": "संरक्षित"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "सभी डोमेन में संरक्षित कुकीज़ देखें"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "संरक्षित कुकीज़ सूची से हटाएँ"
+    },
+    "sa_txt_selected_count": {
+        "message": "$totalRowsCount$ में से $selectedRowsCount$ चयनित",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "सुशोभित करें"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "कुकी जोड़ें"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "कुकी संपादित करें"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "कुकी देखें"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "कुंजी/मान जोड़ें"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "कुंजी/मान संपादित करें"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "सभी संरक्षित कुकीज़"
+    },
+    "sa_txt_rate": {
+        "message": "स्टोरेजऐस को रेट करें और फीडबैक दें"
+    },
+    "sa_msg_no_data_found": {
+        "message": "डाटा प्राप्त नहीं हुआ"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "यूआरएल में http(s) प्रोटोकॉल होना चाहिए।"
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "चयनित भंडारण प्रकार में कोई JWT नहीं मिला!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "कृपया कम से कम 1 आइटम चुनें!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "इस एक्सटेंशन को गुप्त मोड में चलाने की अनुमति देने के लिए, कृपया यहां स्क्रीन में सेटिंग अपडेट करें।"
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "इस एक्सटेंशन को गुप्त मोड में चलाने की अनुमति न देने के लिए, कृपया यहां स्क्रीन में सेटिंग अपडेट करें।"
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "सुरक्षित कुकीज़ नहीं बदल सकते -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "सफलतापूर्वक कुकीज़ सेट करें -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "कुकीज़ सेट करने में विफल -"
+    },
+    "sa_col_name": {
+        "message": "नाम"
+    },
+    "sa_col_key": {
+        "message": "चाबी"
+    },
+    "sa_col_value": {
+        "message": "कीमत"
+    },
+    "sa_reload": {
+        "message": "पुनः लोड करें"
+    },
+    "sa_delete": {
+        "message": "मिटाना"
+    },
+    "sa_unprotect": {
+        "message": "असुरक्षित"
+    },
+    "sa_import": {
+        "message": "आयात करना"
+    },
+    "sa_export": {
+        "message": "निर्यात करना"
+    },
+    "sa_search": {
+        "message": "खोज"
+    },
+    "sa_copy": {
+        "message": "कॉपी करें"
+    },
+    "sa_view_json": {
+        "message": "JSON देखें"
+    },
+    "sa_edit_json": {
+        "message": "JSON संपादित करें"
+    },
+    "sa_clear_quick_filters": {
+        "message": "त्वरित फ़िल्टर साफ़ करें"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "अधिकतम कुकी आयु सीमित करें"
+    },
+    "sa_lbl_max_age": {
+        "message": "अधिकतम आयु"
+    },
+    "sa_lbl_minute": {
+        "message": "मिनट"
+    },
+    "sa_lbl_hour": {
+        "message": "घंटे"
+    },
+    "sa_lbl_day": {
+        "message": "दिन"
+    },
+    "sa_lbl_month": {
+        "message": "महीने"
+    },
+    "sa_lbl_year": {
+        "message": "साल"
+    },
+    "sa_invalid_json": {
+        "message": "अमान्य JSON"
+    },
+    "sa_block": {
+        "message": "अवरोध पैदा करना"
+    },
+    "sa_block_rules": {
+        "message": "सभी अवरुद्ध कुकीज़"
+    },
+    "sa_edit_block_rule": {
+        "message": "ब्लॉक कुकी नियम संपादित करें"
+    },
+    "sa_add_block_rule": {
+        "message": "ब्लॉक कुकी नियम जोड़ें"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "अमान्य कुकी प्रारूप।"
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "अवरुद्ध कुकीज़ - "
+    },
+    "sa_block_by_domain": {
+        "message": "डोमेन द्वारा ब्लॉक करें:"
+    },
+    "sa_block_by_name": {
+        "message": "नाम से ब्लॉक करें:"
+    },
+    "sa_block_by_value": {
+        "message": "मूल्य के अनुसार ब्लॉक करें:"
+    },
+    "sa_protect": {
+        "message": "रक्षा करना"
+    },
+    "sa_all_backups": {
+        "message": "सभी बैकअप"
+    },
+    "sa_creation_date": {
+        "message": "निर्माण तिथि"
+    },
+    "sa_cookies": {
+        "message": "कुकी गिनती"
+    },
+    "sa_invalid_format": {
+        "message": "अमान्य प्रारूप। मान्य गुण हैं: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "नकल किया गया!"
+    },
+    "sa_saved": {
+        "message": "बचाया!"
+    },
+    "sa_restore": {
+        "message": "कुकीज़ पुनर्स्थापित करें"
+    },
+    "sa_lbl_all_domains": {
+        "message": "सभी डोमेन"
+    },
+    "sa_path_root": {
+        "message": "पथ = /"
+    },
+    "sa_samesite_none": {
+        "message": "समान-साइट = कोई नहीं"
+    },
+    "sa_samesite_lax": {
+        "message": "समान-साइट = लैक्स"
+    },
+    "sa_samesite_strict": {
+        "message": "समान-साइट = सख्त"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "समान-साइट = कोई प्रतिबंध नहीं"
+    },
+    "sa_lbl_all_frames": {
+        "message": "सभी फ़्रेम"
+    }
+}

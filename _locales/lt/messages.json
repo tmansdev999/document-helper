@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce – slapukai, vietinė saugykla ir seansų saugyklos tvarkyklė"
+    },
+    "sa_ext_description": {
+        "message": "Lengvai tvarkykite pasirinkto skirtuko slapukus, vietinę saugyklą ir seanso saugyklą"
+    },
+    "sa_ph_search": {
+        "message": "Paieškos raktas arba reikšmė..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Įdėkite čia slapukus, kuriuos norite importuoti JSON formatu"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Įdėkite čia rakto/reikšmių poras, kurias norite importuoti JSON formatu"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Vietinė parduotuvė"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Seansų saugykla"
+    },
+    "sa_lbl_cookies": {
+        "message": "slapukai"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Prisiminti paskutinį atsisiuntimo kelią"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Įgalinti mygtuką kopijuoti JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Rodyti 'StorageAce' kontekstiniame meniu, kuris atidaromas spustelėjus dešinįjį pelės klavišą"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Slapukų atsisiuntimo formatas"
+    },
+    "sa_lbl_name": {
+        "message": "Vardas"
+    },
+    "sa_lbl_value": {
+        "message": "Vertė"
+    },
+    "sa_lbl_domain": {
+        "message": "domain"
+    },
+    "sa_lbl_path": {
+        "message": "Kelias"
+    },
+    "sa_lbl_storeid": {
+        "message": "Parduotuvės ID"
+    },
+    "sa_lbl_expiration": {
+        "message": "expirationDate"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Tik priegloba"
+    },
+    "sa_lbl_session": {
+        "message": "Sesija"
+    },
+    "sa_lbl_secure": {
+        "message": "Saugus"
+    },
+    "sa_lbl_httponly": {
+        "message": "Tik http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "JWT kopija"
+    },
+    "sa_btn_add": {
+        "message": "Papildyti"
+    },
+    "sa_btn_save": {
+        "message": "Sutaupyti"
+    },
+    "sa_btn_ok": {
+        "message": "GERAI"
+    },
+    "sa_btn_cancel": {
+        "message": "Atšaukti"
+    },
+    "sa_btn_close": {
+        "message": "Uždaryti"
+    },
+    "sa_back": {
+        "message": "Atgal"
+    },
+    "sa_btn_save_settings": {
+        "message": "Išsaugoti nustatymus"
+    },
+    "sa_tltp_settings": {
+        "message": "Nustatymai"
+    },
+    "sa_tltp_refresh": {
+        "message": "Atnaujinti"
+    },
+    "sa_tltp_import_json": {
+        "message": "Importuoti JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Ištrinti pasirinktus elementus"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Atsisiųsti pasirinktus elementus"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kopijuoti pasirinktus elementus"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Peržiūrėti pasirinktus elementus JSON formatu"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Redaguoti pasirinktus elementus JSON formatu"
+    },
+    "sa_tltp_edit": {
+        "message": "Redaguoti"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Nustatyti kaip tik skaityti"
+    },
+    "sa_tltp_protected": {
+        "message": "Apsaugota"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Peržiūrėti visų domenų apsaugotus slapukus"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Pašalinti iš saugomų slapukų sąrašo"
+    },
+    "sa_txt_selected_count": {
+        "message": "Pasirinkta $selectedRowsCount$ iš $totalRowsCount$",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Pagražinti"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Pridėti slapuką"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Redaguoti slapuką"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Peržiūrėti slapuką"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Pridėti raktą / vertę"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Redaguoti raktą / vertę"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Visi apsaugoti slapukai"
+    },
+    "sa_txt_rate": {
+        "message": "Įvertinkite StorageAce ir pateikite atsiliepimų"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Duomenų nerasta"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL turi turėti http protokolą."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Pasirinktame saugyklos tipe JWT nerasta!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Pasirinkite bent 1 prekę!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Jei norite leisti šį plėtinį veikti inkognito režimu, atnaujinkite nustatymą ekrane čia."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Jei norite neleisti šio plėtinio veikti inkognito režimu, atnaujinkite nustatymą ekrane čia."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Negalima pakeisti apsaugotų slapukų - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Sėkmingai nustatyti slapukus - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Nepavyko nustatyti slapukų - "
+    },
+    "sa_col_name": {
+        "message": "Vardas"
+    },
+    "sa_col_key": {
+        "message": "Raktas"
+    },
+    "sa_col_value": {
+        "message": "Vertė"
+    },
+    "sa_reload": {
+        "message": "Perkrauti"
+    },
+    "sa_delete": {
+        "message": "Ištrinti"
+    },
+    "sa_unprotect": {
+        "message": "Neapsaugoti"
+    },
+    "sa_import": {
+        "message": "Importuoti"
+    },
+    "sa_export": {
+        "message": "Eksportuoti"
+    },
+    "sa_search": {
+        "message": "Paieška"
+    },
+    "sa_copy": {
+        "message": "Kopijuoti"
+    },
+    "sa_view_json": {
+        "message": "Žiūrėti JSON"
+    },
+    "sa_edit_json": {
+        "message": "Redaguoti JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Išvalyti greituosius filtrus"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Apriboti maksimalų slapukų amžių"
+    },
+    "sa_lbl_max_age": {
+        "message": "Maksimalus amžius"
+    },
+    "sa_lbl_minute": {
+        "message": "Minutės"
+    },
+    "sa_lbl_hour": {
+        "message": "valandos"
+    },
+    "sa_lbl_day": {
+        "message": "Dienos"
+    },
+    "sa_lbl_month": {
+        "message": "Mėnesių"
+    },
+    "sa_lbl_year": {
+        "message": "Metai"
+    },
+    "sa_invalid_json": {
+        "message": "Netinkamas JSON"
+    },
+    "sa_block": {
+        "message": "Blokuoti"
+    },
+    "sa_block_rules": {
+        "message": "Visi užblokuoti slapukai"
+    },
+    "sa_edit_block_rule": {
+        "message": "Redaguoti bloko slapukų taisyklę"
+    },
+    "sa_add_block_rule": {
+        "message": "Pridėti blokavimo slapukų taisyklę"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Netinkamas slapuko formatas."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Užblokuoti slapukai –"
+    },
+    "sa_block_by_domain": {
+        "message": "Blokuoti pagal domeną:"
+    },
+    "sa_block_by_name": {
+        "message": "Blokuoti pagal pavadinimą:"
+    },
+    "sa_block_by_value": {
+        "message": "Blokuoti pagal vertę:"
+    },
+    "sa_protect": {
+        "message": "Apsaugoti"
+    },
+    "sa_all_backups": {
+        "message": "Visos atsarginės kopijos"
+    },
+    "sa_creation_date": {
+        "message": "Sukūrimo data"
+    },
+    "sa_cookies": {
+        "message": "slapukų skaičius"
+    },
+    "sa_invalid_format": {
+        "message": "Netinkamas formatas. Tinkamos savybės yra: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Nukopijuota!"
+    },
+    "sa_saved": {
+        "message": "Išsaugota!"
+    },
+    "sa_restore": {
+        "message": "Atkurti slapukus"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Visi domenai"
+    },
+    "sa_path_root": {
+        "message": "Kelias = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = nėra"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = griežtas"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = nėra apribojimų"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Visi kadrai"
+    }
+}

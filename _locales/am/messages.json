@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - ኩኪዎች, የአካባቢ ማከማቻ እና የክፍለ ጊዜ ማከማቻ አስተዳዳሪ"
+    },
+    "sa_ext_description": {
+        "message": "ለተመረጠው ትር ኩኪዎችን, የአካባቢ ማከማቻ እና የክፍለ ጊዜ ማከማቻን በቀላሉ አስተዳድር።"
+    },
+    "sa_ph_search": {
+        "message": "የፍለጋ ቁልፍ ወይም እሴት..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "በJSON ቅርጸት የሚገቡትን ኩኪዎች እዚህ ያስቀምጡ"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "በJSON ቅርጸት ለማስገባት የቁልፍ/የዋጋ ጥንዶችን እዚህ ያስቀምጡ"
+    },
+    "sa_lbl_local_storage": {
+        "message": "አካባቢያዊ ማከማቻ"
+    },
+    "sa_lbl_session_storage": {
+        "message": "የክፍለ-ጊዜ ማከማቻ"
+    },
+    "sa_lbl_cookies": {
+        "message": "ኩኪዎች"
+    },
+    "sa_lbl_url": {
+        "message": "ዩአርኤል"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "የመጨረሻውን የማውረጃ መንገድ አስታውስ"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "JWT ለመቅዳት አንቃ"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "'StorageAce' በቀኝ ጠቅታ በሚከፈተው አውድ ምናሌ ውስጥ አሳይ"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "የኩኪዎች ማውረድ ቅርጸት"
+    },
+    "sa_lbl_name": {
+        "message": "ስም"
+    },
+    "sa_lbl_value": {
+        "message": "እሴት"
+    },
+    "sa_lbl_domain": {
+        "message": "ጎራ"
+    },
+    "sa_lbl_path": {
+        "message": "መንገድ"
+    },
+    "sa_lbl_storeid": {
+        "message": "ማከማቻ መታወቂያ"
+    },
+    "sa_lbl_expiration": {
+        "message": "የመጠቀሚያ ግዜ"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "አስተናጋጅ ብቻ"
+    },
+    "sa_lbl_session": {
+        "message": "ክፍለ ጊዜ"
+    },
+    "sa_lbl_secure": {
+        "message": "አስተማማኝ"
+    },
+    "sa_lbl_httponly": {
+        "message": "ኤችቲቲፒ ብቻ"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "JWT ቅዳ"
+    },
+    "sa_btn_add": {
+        "message": "አክል"
+    },
+    "sa_btn_save": {
+        "message": "አስቀምጥ"
+    },
+    "sa_btn_ok": {
+        "message": "እሺ"
+    },
+    "sa_btn_cancel": {
+        "message": "ሰርዝ"
+    },
+    "sa_btn_close": {
+        "message": "ገጠመ"
+    },
+    "sa_back": {
+        "message": "ተመለስ"
+    },
+    "sa_btn_save_settings": {
+        "message": "ቅንብሮችን አስቀምጥ"
+    },
+    "sa_tltp_settings": {
+        "message": "ቅንጅቶች"
+    },
+    "sa_tltp_refresh": {
+        "message": "አድስ"
+    },
+    "sa_tltp_import_json": {
+        "message": "JSON አስመጣ"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "የተመረጡትን እቃዎች ሰርዝ"
+    },
+    "sa_tltp_download_selected": {
+        "message": "የተመረጡትን እቃዎች አውርድ"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "የተመረጡትን እቃዎች ቅዳ"
+    },
+    "sa_tltp_view_selected": {
+        "message": "የተመረጡትን እቃዎች በ json ቅርጸት ይመልከቱ"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "የተመረጡትን ንጥሎች በ json ቅርጸት አርትዕ"
+    },
+    "sa_tltp_edit": {
+        "message": "አርትዕ"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "እንደተነባቢ ብቻ አዘጋጅ"
+    },
+    "sa_tltp_protected": {
+        "message": "የተጠበቀ"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "በሁሉም ጎራዎች የተጠበቁ ኩኪዎችን ይመልከቱ"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "ከተጠበቁ የኩኪዎች ዝርዝር አስወግድ"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ of $totalRowsCount$ ተመርጧል",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "ማሳመር"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "ኩኪ ጨምር"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "ኩኪን አርትዕ"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "ኩኪን ይመልከቱ"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "ቁልፍ/እሴት አክል"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "ቁልፍ/እሴት አርትዕ"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "ሁሉም የተጠበቁ ኩኪዎች"
+    },
+    "sa_txt_rate": {
+        "message": "StorageAce ደረጃ ይስጡ እና ግብረመልስ ይስጡ"
+    },
+    "sa_msg_no_data_found": {
+        "message": "ምንም ውሂብ አልተገኘም"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL http(ዎች) ፕሮቶኮል ሊኖረው ይገባል።"
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "በተመረጠው የማከማቻ አይነት JWT አልተገኘም!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "እባክዎ ቢያንስ 1 ንጥል ይምረጡ!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "ይህ ቅጥያ ማንነትን በማያሳውቅ ሁነታ እንዲሰራ ለመፍቀድ,እባክዎ በስክሪኑ ላይ ያለውን ቅንብር እዚህ ያዘምኑ።"
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "ይህ ቅጥያ ማንነትን በማያሳውቅ ሁነታ እንዳይሰራ ላለመፍቀድ,እባክዎ ቅንብሩን እዚህ ማያ ያዘምኑ።"
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "የተጠበቁ ኩኪዎችን መቀየር አይቻልም -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "ኩኪዎችን በተሳካ ሁኔታ ያዘጋጁ -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "ኩኪዎችን ማዘጋጀት አልተሳካም -"
+    },
+    "sa_col_name": {
+        "message": "ስም"
+    },
+    "sa_col_key": {
+        "message": "ቁልፍ"
+    },
+    "sa_col_value": {
+        "message": "እሴት"
+    },
+    "sa_reload": {
+        "message": "ዳግም ጫን"
+    },
+    "sa_delete": {
+        "message": "ሰርዝ"
+    },
+    "sa_unprotect": {
+        "message": "አትከላከለው"
+    },
+    "sa_import": {
+        "message": "አስመጣ"
+    },
+    "sa_export": {
+        "message": "ወደ ውጭ ላክ"
+    },
+    "sa_search": {
+        "message": "ፈልግ"
+    },
+    "sa_copy": {
+        "message": "ኮፒ"
+    },
+    "sa_view_json": {
+        "message": "JSON ይመልከቱ"
+    },
+    "sa_edit_json": {
+        "message": "JSON አርትዕ"
+    },
+    "sa_clear_quick_filters": {
+        "message": "ፈጣን ማጣሪያዎችን አጽዳ"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "ከፍተኛውን የኩኪ ዘመን ይገድቡ"
+    },
+    "sa_lbl_max_age": {
+        "message": "ከፍተኛ ዕድሜ"
+    },
+    "sa_lbl_minute": {
+        "message": "ደቂቃዎች"
+    },
+    "sa_lbl_hour": {
+        "message": "ሰዓታት"
+    },
+    "sa_lbl_day": {
+        "message": "ቀናት"
+    },
+    "sa_lbl_month": {
+        "message": "ወሮች"
+    },
+    "sa_lbl_year": {
+        "message": "ዓመታት"
+    },
+    "sa_invalid_json": {
+        "message": "ልክ ያልሆነ JSON"
+    },
+    "sa_block": {
+        "message": "አግድ"
+    },
+    "sa_block_rules": {
+        "message": "ሁሉም የታገዱ ኩኪዎች"
+    },
+    "sa_edit_block_rule": {
+        "message": "የኩኪ ህግን አግድ"
+    },
+    "sa_add_block_rule": {
+        "message": "የኩኪ ደንብ አክል"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "ልክ ያልሆነ የኩኪ ቅርጸት።"
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "የታገዱ ኩኪዎች -"
+    },
+    "sa_block_by_domain": {
+        "message": "በጎራ አግድ::"
+    },
+    "sa_block_by_name": {
+        "message": "በስም አግድ::"
+    },
+    "sa_block_by_value": {
+        "message": "በዋጋ አግድ::"
+    },
+    "sa_protect": {
+        "message": "ጠብቅ"
+    },
+    "sa_all_backups": {
+        "message": "ሁሉም ምትኬዎች"
+    },
+    "sa_creation_date": {
+        "message": "የተፈጠረበት ቀን"
+    },
+    "sa_cookies": {
+        "message": "የኩኪ ብዛት"
+    },
+    "sa_invalid_format": {
+        "message": "ልክ ያልሆነ ቅርጸት። ልክ ያልሆኑ ንብረቶች፡ $validKeys$ናቸው።",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "የተገለበጠ!"
+    },
+    "sa_saved": {
+        "message": "የተቀመጠ!"
+    },
+    "sa_restore": {
+        "message": "ኩኪዎችን ወደነበረበት መልስ"
+    },
+    "sa_lbl_all_domains": {
+        "message": "ሁሉም ጎራዎች"
+    },
+    "sa_path_root": {
+        "message": "መንገድ = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = የለም"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = ላክስ"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = ጥብቅ"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = ምንም ገደብ የለም"
+    },
+    "sa_lbl_all_frames": {
+        "message": "ሁሉም ክፈፎች"
+    }
+}

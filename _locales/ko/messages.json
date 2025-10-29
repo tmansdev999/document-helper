@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - 쿠키, 로컬 저장소 및 세션 저장소 관리자"
+    },
+    "sa_ext_description": {
+        "message": "선택한 탭에 대한 쿠키, 로컬 저장소 및 세션 저장소를 쉽게 관리합니다."
+    },
+    "sa_ph_search": {
+        "message": "검색 키 또는 값..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "JSON 형식으로 가져올 쿠키를 여기에 배치하십시오"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "JSON 형식으로 가져올 키/값 쌍을 여기에 배치하십시오"
+    },
+    "sa_lbl_local_storage": {
+        "message": "로컬 저장소"
+    },
+    "sa_lbl_session_storage": {
+        "message": "세션 저장소"
+    },
+    "sa_lbl_cookies": {
+        "message": "쿠키"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "마지막 다운로드 경로 기억"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "JWT 복사 버튼 활성화"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "마우스 오른쪽 버튼을 클릭하면 열리는 상황에 맞는 메뉴에 'StorageAce' 표시"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "쿠키 다운로드 형식"
+    },
+    "sa_lbl_name": {
+        "message": "이름"
+    },
+    "sa_lbl_value": {
+        "message": "값"
+    },
+    "sa_lbl_domain": {
+        "message": "도메인"
+    },
+    "sa_lbl_path": {
+        "message": "길"
+    },
+    "sa_lbl_storeid": {
+        "message": "매장 ID"
+    },
+    "sa_lbl_expiration": {
+        "message": "만료"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "호스트 전용"
+    },
+    "sa_lbl_session": {
+        "message": "세션"
+    },
+    "sa_lbl_secure": {
+        "message": "안전한"
+    },
+    "sa_lbl_httponly": {
+        "message": "HttpOnly"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "JWT 복사"
+    },
+    "sa_btn_add": {
+        "message": "추가하다"
+    },
+    "sa_btn_save": {
+        "message": "구하다"
+    },
+    "sa_btn_ok": {
+        "message": "좋아요"
+    },
+    "sa_btn_cancel": {
+        "message": "취소"
+    },
+    "sa_btn_close": {
+        "message": "닫다"
+    },
+    "sa_back": {
+        "message": "뒤쪽에"
+    },
+    "sa_btn_save_settings": {
+        "message": "설정 저장"
+    },
+    "sa_tltp_settings": {
+        "message": "설정"
+    },
+    "sa_tltp_refresh": {
+        "message": "새로 고치다"
+    },
+    "sa_tltp_import_json": {
+        "message": "JSON 가져오기"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "선택한 항목 삭제"
+    },
+    "sa_tltp_download_selected": {
+        "message": "선택한 항목 다운로드"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "선택 항목 복사"
+    },
+    "sa_tltp_view_selected": {
+        "message": "선택한 항목을 json 형식으로 보기"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "선택한 항목을 json 형식으로 편집"
+    },
+    "sa_tltp_edit": {
+        "message": "편집하다"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "읽기 전용으로 설정"
+    },
+    "sa_tltp_protected": {
+        "message": "보호"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "모든 도메인에서 보호된 쿠키 보기"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "보호된 쿠키 목록에서 제거"
+    },
+    "sa_txt_selected_count": {
+        "message": "$totalRowsCount$ 중 $selectedRowsCount$ 선택됨",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "멋있게 하다"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "쿠키 추가"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "쿠키 편집"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "쿠키 보기"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "키/값 추가"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "키/값 편집"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "모든 보호된 쿠키"
+    },
+    "sa_txt_rate": {
+        "message": "StorageAce 평가 및 피드백 제공"
+    },
+    "sa_msg_no_data_found": {
+        "message": "데이터가 없습니다"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL에는 http(s) 프로토콜이 있어야 합니다."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "선택한 스토리지 유형에서 JWT를 찾을 수 없습니다!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "최소 1개의 항목을 선택하십시오!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "이 확장 프로그램을 시크릿 모드로 실행하려면 여기 화면에서 설정을 업데이트하세요."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "시크릿 모드에서 이 확장 프로그램 실행을 허용하지 않으려면 여기 화면에서 설정을 업데이트하십시오."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "보호된 쿠키를 변경할 수 없습니다 - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "성공적으로 쿠키를 설정했습니다 - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "쿠키 설정 실패 - "
+    },
+    "sa_col_name": {
+        "message": "이름"
+    },
+    "sa_col_key": {
+        "message": "열쇠"
+    },
+    "sa_col_value": {
+        "message": "값"
+    },
+    "sa_reload": {
+        "message": "재장전"
+    },
+    "sa_delete": {
+        "message": "삭제"
+    },
+    "sa_unprotect": {
+        "message": "보호 해제"
+    },
+    "sa_import": {
+        "message": "수입"
+    },
+    "sa_export": {
+        "message": "내보내다"
+    },
+    "sa_search": {
+        "message": "찾다"
+    },
+    "sa_copy": {
+        "message": "복사"
+    },
+    "sa_view_json": {
+        "message": "JSON 보기"
+    },
+    "sa_edit_json": {
+        "message": "JSON 편집"
+    },
+    "sa_clear_quick_filters": {
+        "message": "빠른 필터 지우기"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "최대 쿠키 연령 제한"
+    },
+    "sa_lbl_max_age": {
+        "message": "최대 연령"
+    },
+    "sa_lbl_minute": {
+        "message": "분"
+    },
+    "sa_lbl_hour": {
+        "message": "시간"
+    },
+    "sa_lbl_day": {
+        "message": "날"
+    },
+    "sa_lbl_month": {
+        "message": "달"
+    },
+    "sa_lbl_year": {
+        "message": "연령"
+    },
+    "sa_invalid_json": {
+        "message": "잘못된 JSON"
+    },
+    "sa_block": {
+        "message": "차단하다"
+    },
+    "sa_block_rules": {
+        "message": "모든 차단된 쿠키"
+    },
+    "sa_edit_block_rule": {
+        "message": "쿠키 차단 규칙 편집"
+    },
+    "sa_add_block_rule": {
+        "message": "차단 쿠키 규칙 추가"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "잘못된 쿠키 형식입니다."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "차단된 쿠키 - "
+    },
+    "sa_block_by_domain": {
+        "message": "도메인별 차단:"
+    },
+    "sa_block_by_name": {
+        "message": "이름으로 차단:"
+    },
+    "sa_block_by_value": {
+        "message": "값으로 차단:"
+    },
+    "sa_protect": {
+        "message": "보호하다"
+    },
+    "sa_all_backups": {
+        "message": "모든 백업"
+    },
+    "sa_creation_date": {
+        "message": "생산 일"
+    },
+    "sa_cookies": {
+        "message": "쿠키 카운트"
+    },
+    "sa_invalid_format": {
+        "message": "잘못된 형식입니다. 유효한 속성: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "복사했습니다!"
+    },
+    "sa_saved": {
+        "message": "저장!"
+    },
+    "sa_restore": {
+        "message": "쿠키 복원"
+    },
+    "sa_lbl_all_domains": {
+        "message": "모든 도메인"
+    },
+    "sa_path_root": {
+        "message": "경로 = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = 없음"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = 엄격함"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = 제한 없음"
+    },
+    "sa_lbl_all_frames": {
+        "message": "모든 프레임"
+    }
+}

@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - คุกกี้, ที่เก็บข้อมูลในเครื่องและตัวจัดการพื้นที่เก็บข้อมูลเซสชัน"
+    },
+    "sa_ext_description": {
+        "message": "จัดการคุกกี้ พื้นที่เก็บข้อมูลในเครื่อง และพื้นที่เก็บข้อมูลเซสชันสำหรับแท็บที่เลือกได้อย่างง่ายดาย"
+    },
+    "sa_ph_search": {
+        "message": "คีย์หรือค่าค้นหา..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "วางคุกกี้ที่จะนำเข้าในรูปแบบ JSON ที่นี่"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "วางคู่คีย์/ค่าที่จะนำเข้าในรูปแบบ JSON ที่นี่"
+    },
+    "sa_lbl_local_storage": {
+        "message": "ที่เก็บข้อมูลในเครื่อง"
+    },
+    "sa_lbl_session_storage": {
+        "message": "การจัดเก็บเซสชัน"
+    },
+    "sa_lbl_cookies": {
+        "message": "คุ้กกี้"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "จำเส้นทางการดาวน์โหลดล่าสุด"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "เปิดใช้งานปุ่มเพื่อคัดลอก JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "แสดง 'StorageAce' ในเมนูบริบทที่เปิดขึ้นด้วยการคลิกขวา"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "รูปแบบการดาวน์โหลดคุกกี้"
+    },
+    "sa_lbl_name": {
+        "message": "ชื่อ"
+    },
+    "sa_lbl_value": {
+        "message": "ค่า"
+    },
+    "sa_lbl_domain": {
+        "message": "โดเมน"
+    },
+    "sa_lbl_path": {
+        "message": "เส้นทาง"
+    },
+    "sa_lbl_storeid": {
+        "message": "รหัสร้านค้า"
+    },
+    "sa_lbl_expiration": {
+        "message": "วันหมดอายุ"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "โฮสต์เท่านั้น"
+    },
+    "sa_lbl_session": {
+        "message": "การประชุม"
+    },
+    "sa_lbl_secure": {
+        "message": "ปลอดภัย"
+    },
+    "sa_lbl_httponly": {
+        "message": "httpเท่านั้น"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "คัดลอก JWT"
+    },
+    "sa_btn_add": {
+        "message": "เพิ่ม"
+    },
+    "sa_btn_save": {
+        "message": "บันทึก"
+    },
+    "sa_btn_ok": {
+        "message": "ตกลง"
+    },
+    "sa_btn_cancel": {
+        "message": "ยกเลิก"
+    },
+    "sa_btn_close": {
+        "message": "ปิด"
+    },
+    "sa_back": {
+        "message": "กลับ"
+    },
+    "sa_btn_save_settings": {
+        "message": "บันทึกการตั้งค่า"
+    },
+    "sa_tltp_settings": {
+        "message": "การตั้งค่า"
+    },
+    "sa_tltp_refresh": {
+        "message": "รีเฟรช"
+    },
+    "sa_tltp_import_json": {
+        "message": "นำเข้า JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "ลบรายการที่เลือก"
+    },
+    "sa_tltp_download_selected": {
+        "message": "ดาวน์โหลดรายการที่เลือก"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "คัดลอกรายการที่เลือก"
+    },
+    "sa_tltp_view_selected": {
+        "message": "ดูรายการที่เลือกในรูปแบบ json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "แก้ไขรายการที่เลือกในรูปแบบ json"
+    },
+    "sa_tltp_edit": {
+        "message": "แก้ไข"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "ตั้งค่าเป็นแบบอ่านอย่างเดียว"
+    },
+    "sa_tltp_protected": {
+        "message": "มีการป้องกัน"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "ดูคุกกี้ที่ได้รับการป้องกันในทุกโดเมน"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "ลบออกจากรายการคุกกี้ที่ได้รับการป้องกัน"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ จาก $totalRowsCount$ ที่เลือก",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "เสริมสวย"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "เพิ่มคุกกี้"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "แก้ไขคุกกี้"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "ดูคุกกี้"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "เพิ่มคีย์/ค่า"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "แก้ไขคีย์/ค่า"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "คุกกี้ที่ได้รับการป้องกันทั้งหมด"
+    },
+    "sa_txt_rate": {
+        "message": "ให้คะแนน StorageAce และให้ข้อเสนอแนะ"
+    },
+    "sa_msg_no_data_found": {
+        "message": "ไม่พบข้อมูล"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL ต้องมีโปรโตคอล http(s)"
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "ไม่พบ JWT ในประเภทพื้นที่เก็บข้อมูลที่เลือก!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "กรุณาเลือกอย่างน้อย 1 รายการ!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "เพื่อให้ส่วนขยายนี้ทำงานในโหมดไม่ระบุตัวตน โปรดอัปเดตการตั้งค่าในหน้าจอที่นี่"
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "หากไม่ต้องการให้ส่วนขยายนี้ทำงานในโหมดไม่ระบุตัวตน โปรดอัปเดตการตั้งค่าในหน้าจอที่นี่"
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "ไม่สามารถเปลี่ยนคุกกี้ที่ได้รับการป้องกัน - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "ตั้งค่าคุกกี้สำเร็จ -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "ไม่สามารถตั้งค่าคุกกี้ - "
+    },
+    "sa_col_name": {
+        "message": "ชื่อ"
+    },
+    "sa_col_key": {
+        "message": "สำคัญ"
+    },
+    "sa_col_value": {
+        "message": "ค่า"
+    },
+    "sa_reload": {
+        "message": "โหลดซ้ำ"
+    },
+    "sa_delete": {
+        "message": "ลบ"
+    },
+    "sa_unprotect": {
+        "message": "ไม่ป้องกัน"
+    },
+    "sa_import": {
+        "message": "นำเข้า"
+    },
+    "sa_export": {
+        "message": "ส่งออก"
+    },
+    "sa_search": {
+        "message": "ค้นหา"
+    },
+    "sa_copy": {
+        "message": "สำเนา"
+    },
+    "sa_view_json": {
+        "message": "ดู JSON"
+    },
+    "sa_edit_json": {
+        "message": "แก้ไข JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "ล้างตัวกรองด่วน"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "จำกัดอายุคุกกี้สูงสุด"
+    },
+    "sa_lbl_max_age": {
+        "message": "อายุสูงสุด"
+    },
+    "sa_lbl_minute": {
+        "message": "นาที"
+    },
+    "sa_lbl_hour": {
+        "message": "ชั่วโมง"
+    },
+    "sa_lbl_day": {
+        "message": "วัน"
+    },
+    "sa_lbl_month": {
+        "message": "เดือน"
+    },
+    "sa_lbl_year": {
+        "message": "ปี"
+    },
+    "sa_invalid_json": {
+        "message": "JSON ไม่ถูกต้อง"
+    },
+    "sa_block": {
+        "message": "ปิดกั้น"
+    },
+    "sa_block_rules": {
+        "message": "คุกกี้ที่ถูกบล็อกทั้งหมด"
+    },
+    "sa_edit_block_rule": {
+        "message": "แก้ไขกฎบล็อกคุกกี้"
+    },
+    "sa_add_block_rule": {
+        "message": "เพิ่มกฎบล็อกคุกกี้"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "รูปแบบคุกกี้ไม่ถูกต้อง"
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "คุกกี้ที่ถูกบล็อก -"
+    },
+    "sa_block_by_domain": {
+        "message": "บล็อกตามโดเมน:"
+    },
+    "sa_block_by_name": {
+        "message": "บล็อกโดยใช้ชื่อ:"
+    },
+    "sa_block_by_value": {
+        "message": "บล็อกตามค่า:"
+    },
+    "sa_protect": {
+        "message": "ปกป้อง"
+    },
+    "sa_all_backups": {
+        "message": "การสำรองข้อมูลทั้งหมด"
+    },
+    "sa_creation_date": {
+        "message": "วันที่สร้าง"
+    },
+    "sa_cookies": {
+        "message": "นับคุกกี้"
+    },
+    "sa_invalid_format": {
+        "message": "รูปแบบไม่ถูกต้อง คุณสมบัติที่ถูกต้องคือ: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "คัดลอก!"
+    },
+    "sa_saved": {
+        "message": "บันทึก!"
+    },
+    "sa_restore": {
+        "message": "กู้คืนคุกกี้"
+    },
+    "sa_lbl_all_domains": {
+        "message": "โดเมนทั้งหมด"
+    },
+    "sa_path_root": {
+        "message": "เส้นทาง = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = ไม่มี"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = หละหลวม"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = เข้มงวด"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = ไม่มีข้อจำกัด"
+    },
+    "sa_lbl_all_frames": {
+        "message": "เฟรมทั้งหมด"
+    }
+}

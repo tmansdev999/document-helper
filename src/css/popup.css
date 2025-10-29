@@ -1,0 +1,282 @@
+@import url('custom-srollbar.css');
+@import url('toast.css');
+
+body,
+div,
+p,
+img,
+form,
+input,
+button {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    --bs-body-font-family: Verdana, Arial, sans-serif;
+    --bs-body-line-height: 1.4;
+    --bs-body-bg: var(--bs-gray-100);
+    --bs-body-font-size: 12.5px;
+    position: relative;
+    width: 778px;
+    min-height: 550px;
+    padding-right: 10px;
+    margin: auto;
+}
+
+label.form-label {
+    margin-bottom: 1px;
+}
+
+pre,
+.form-control,
+.btn {
+    font-size: 12.5px;
+}
+
+.btn {
+    --bs-btn-font-size: 12.5px;
+}
+
+.command.btn {
+    --bs-btn-padding-x: 0.25rem;
+}
+
+img {
+    display: inline-block;
+}
+
+.dataMsg {
+    font-size: 15px;
+    font-style: italic;
+    color: #E65100;
+    text-align: center;
+}
+
+.control {
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+
+/*******START: Table for Key/value data ************/
+.headerSortDown:after,
+.headerSortUp:after {
+    content: ' ';
+    position: relative;
+    left: 2px;
+    border: 8px solid transparent;
+}
+
+.headerSortDown:after {
+    top: 14px;
+    border-top-color: grey;
+}
+
+.headerSortUp:after {
+    bottom: 12px;
+    border-bottom-color: grey;
+}
+
+.headerSortDown,
+.headerSortUp {
+    padding-right: 10px;
+}
+
+table>thead.local {
+    background-color: #FFF59D
+}
+
+table>thead.session {
+    background-color: #CCFF90
+}
+
+table>thead.cookie.protectedHeader {
+    background-color: #48ff30;
+}
+
+table>thead.cookie.unprotectedHeader {
+    background-color: aqua;
+}
+
+table>thead.cookie.blockedHeader {
+    background-color: #ff000069;
+}
+
+table>thead.cookie.backupRestoreHeader {
+    background-color: gainsboro;
+}
+
+th,
+td {
+    border: 1px solid #DDD;
+    white-space: nowrap;
+    /*to control height*/
+    overflow: hidden;
+    text-overflow: ellipsis;
+    /*to control width*/
+    max-width: 200px;
+}
+
+/*******END: Table for Key/value data ************/
+
+/*******START: Text boxes of hierarchy************/
+input[type="text"].storage,
+input[type="number"].storage {
+    width: 200px;
+}
+
+input[type="text"].storage.cookie,
+input[type="number"].storage.cookie,
+select.storage.cookie {
+    width: 500px;
+}
+
+input[type="text"].storage,
+input[type="number"].storage,
+input[type="checkbox"].storage,
+select.storage {
+    margin-right: 5px;
+}
+
+/*******END: Text boxes of hierarchy************/
+
+/*******START: Code and systax Highlight************/
+.string {
+    color: #DF0101
+}
+
+.number {
+    color: #0B610B
+}
+
+.boolean {
+    color: #5F04B4
+}
+
+.null {
+    color: #FF8000
+}
+
+.key {
+    color: #0000FF
+}
+
+/*******END: Code and systax Highlight************/
+
+.hide {
+    visibility: hidden;
+}
+
+#ta-validation-msg {
+    color: #DF0101;
+    text-align: center;
+}
+
+/*used in import/export popup*/
+textarea {
+    tab-size: 2;
+}
+
+#beautify {
+    margin-left: 50%;
+    text-align: center;
+    cursor: pointer;
+    background-color: #CCFF90;
+}
+
+.protected {
+    color: green;
+    font-weight: bold;
+}
+
+.big-checkbox {
+    width: 16px;
+    height: 16px;
+}
+
+#count-section {
+    background-color: lightgreen;
+}
+
+
+.bkColor {
+    background-color: yellow;
+}
+
+td:not(.td-select),
+#viewAllPck,
+#viewAllBlockRules,
+#viewAllBackups,
+#reportIcon,
+.action-icon {
+    cursor: pointer;
+}
+
+.quick-filter-badge>label {
+    padding: 0;
+    white-space: nowrap;
+}
+
+.svg {
+    filter: invert(1);
+}
+
+.command {
+    flex: 1 1 0px;
+    text-align: center;
+}
+
+.command-max-width {
+    max-width: 57px;
+}
+
+.command-width {
+    width: 20px;
+    display: block;
+    margin: auto;
+}
+
+#txtSearch {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.quick-filter-badge {
+    text-align: center;
+}
+
+.td-ellipsis {
+    opacity: 0.3;
+    width: 20px;
+}
+
+.block {
+    color: red;
+}
+
+.make-scrollable {
+    max-width: 660px;
+    overflow-x: scroll;
+    position: relative;
+}
+
+.inverter {
+    margin-left: 40%;
+}
+
+.attention-indicator {
+    color: orange;
+}
+
+.command > span[i18n] {
+    transition: opacity 1s ease-out;
+    opacity: 0;
+    position: relative;
+    overflow: scroll;
+}
+
+.command:hover > span[i18n] {
+    opacity: 1;
+}

@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce — sīkfaili, vietējā krātuve un sesiju krātuves pārvaldnieks"
+    },
+    "sa_ext_description": {
+        "message": "Vienkārši pārvaldiet sīkfailus, vietējo krātuvi un sesijas krātuvi atlasītajai cilnei."
+    },
+    "sa_ph_search": {
+        "message": "Meklēšanas atslēga vai vērtība..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Novietojiet šeit sīkfailus, lai importētu JSON formātā"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Ievietojiet šeit atslēgu/vērtību pārus, ko importēt JSON formātā"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Vietējā krātuve"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Sesiju krātuve"
+    },
+    "sa_lbl_cookies": {
+        "message": "Sīkfaili"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Atcerēties pēdējo lejupielādes ceļu"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Iespējot pogu JWT kopēšanai"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Rādīt 'StorageAce' konteksta izvēlnē, kas tiek atvērta, noklikšķinot ar peles labo pogu"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Sīkfailu lejupielādes formāts"
+    },
+    "sa_lbl_name": {
+        "message": "Vārds"
+    },
+    "sa_lbl_value": {
+        "message": "Vērtība"
+    },
+    "sa_lbl_domain": {
+        "message": "Domēns"
+    },
+    "sa_lbl_path": {
+        "message": "Ceļš"
+    },
+    "sa_lbl_storeid": {
+        "message": "Veikala ID"
+    },
+    "sa_lbl_expiration": {
+        "message": "expirationDate"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Tikai saimniekdators"
+    },
+    "sa_lbl_session": {
+        "message": "Sesija"
+    },
+    "sa_lbl_secure": {
+        "message": "Drošs"
+    },
+    "sa_lbl_httponly": {
+        "message": "Tikai http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Kopēt JWT"
+    },
+    "sa_btn_add": {
+        "message": "Pievienot"
+    },
+    "sa_btn_save": {
+        "message": "Saglabāt"
+    },
+    "sa_btn_ok": {
+        "message": "LABI"
+    },
+    "sa_btn_cancel": {
+        "message": "Atcelt"
+    },
+    "sa_btn_close": {
+        "message": "Aizvērt"
+    },
+    "sa_back": {
+        "message": "Atpakaļ"
+    },
+    "sa_btn_save_settings": {
+        "message": "Saglabāt iestatījumus"
+    },
+    "sa_tltp_settings": {
+        "message": "Iestatījumi"
+    },
+    "sa_tltp_refresh": {
+        "message": "Atjaunot"
+    },
+    "sa_tltp_import_json": {
+        "message": "Importēt JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Dzēst atlasītos vienumus"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Lejupielādēt atlasītos vienumus"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kopēt atlasītos vienumus"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Skatīt atlasītos vienumus json formātā"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Rediģēt atlasītos vienumus JSON formātā"
+    },
+    "sa_tltp_edit": {
+        "message": "Rediģēt"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Iestatīt kā tikai lasāmu"
+    },
+    "sa_tltp_protected": {
+        "message": "aizsargāts"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Skatīt aizsargātos sīkfailus visos domēnos"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Noņemt no aizsargāto sīkfailu saraksta"
+    },
+    "sa_txt_selected_count": {
+        "message": "Atlasīts $selectedRowsCount$ no $totalRowsCount$",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Izskaistināt"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Pievienot sīkfailu"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Rediģēt sīkfailu"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Skatīt sīkfailu"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Pievienot atslēgu/vērtību"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Rediģēt atslēgu/vērtību"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Visas aizsargātās sīkdatnes"
+    },
+    "sa_txt_rate": {
+        "message": "Novērtējiet StorageAce un sniedziet atsauksmes"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Nav atrasti dati"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL ir jābūt http(-iem) protokolam."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Atlasītajā krātuves tipā nav atrasts neviens JWT!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Lūdzu, atlasiet vismaz 1 vienumu!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Lai ļautu šim paplašinājumam darboties inkognito režīmā, lūdzu, atjauniniet iestatījumu ekrānā šeit."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Lai neļautu šim paplašinājumam darboties inkognito režīmā, lūdzu, atjauniniet iestatījumu ekrānā šeit."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Nevar mainīt aizsargātos sīkfailus - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Veiksmīgi iestatīt sīkfailus - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Neizdevās iestatīt sīkfailus - "
+    },
+    "sa_col_name": {
+        "message": "Vārds"
+    },
+    "sa_col_key": {
+        "message": "Atslēga"
+    },
+    "sa_col_value": {
+        "message": "Vērtība"
+    },
+    "sa_reload": {
+        "message": "Pārlādēt"
+    },
+    "sa_delete": {
+        "message": "Dzēst"
+    },
+    "sa_unprotect": {
+        "message": "Noņemt aizsardzību"
+    },
+    "sa_import": {
+        "message": "Importēt"
+    },
+    "sa_export": {
+        "message": "Eksportēt"
+    },
+    "sa_search": {
+        "message": "Meklēt"
+    },
+    "sa_copy": {
+        "message": "Kopēt"
+    },
+    "sa_view_json": {
+        "message": "Skatīt JSON"
+    },
+    "sa_edit_json": {
+        "message": "Rediģēt JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Notīrīt ātros filtrus"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Ierobežot maksimālo sīkfailu vecumu"
+    },
+    "sa_lbl_max_age": {
+        "message": "Maksimālais vecums"
+    },
+    "sa_lbl_minute": {
+        "message": "Minūtes"
+    },
+    "sa_lbl_hour": {
+        "message": "Stundas"
+    },
+    "sa_lbl_day": {
+        "message": "Dienas"
+    },
+    "sa_lbl_month": {
+        "message": "Mēneši"
+    },
+    "sa_lbl_year": {
+        "message": "Gadi"
+    },
+    "sa_invalid_json": {
+        "message": "Nederīgs JSON"
+    },
+    "sa_block": {
+        "message": "Bloķēt"
+    },
+    "sa_block_rules": {
+        "message": "Visi bloķētie sīkfaili"
+    },
+    "sa_edit_block_rule": {
+        "message": "Rediģēt bloķēšanas sīkfailu kārtulu"
+    },
+    "sa_add_block_rule": {
+        "message": "Pievienot bloķēšanas sīkfailu kārtulu"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Nederīgs sīkfaila formāts."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Bloķētie sīkfaili - "
+    },
+    "sa_block_by_domain": {
+        "message": "Bloķēt pēc domēna:"
+    },
+    "sa_block_by_name": {
+        "message": "Bloķēt pēc nosaukuma:"
+    },
+    "sa_block_by_value": {
+        "message": "Bloķēt pēc vērtības:"
+    },
+    "sa_protect": {
+        "message": "Aizsargāt"
+    },
+    "sa_all_backups": {
+        "message": "Visas dublējumkopijas"
+    },
+    "sa_creation_date": {
+        "message": "Izveidošanas datums"
+    },
+    "sa_cookies": {
+        "message": "Cepumu skaits"
+    },
+    "sa_invalid_format": {
+        "message": "Nederīgs formāts. Derīgie rekvizīti ir: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Nokopēts!"
+    },
+    "sa_saved": {
+        "message": "Saglabāts!"
+    },
+    "sa_restore": {
+        "message": "Atjaunot sīkfailus"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Visi domēni"
+    },
+    "sa_path_root": {
+        "message": "Ceļš = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = nav"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Stingri"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = bez ierobežojumiem"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Visi kadri"
+    }
+}

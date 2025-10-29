@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookie、ローカル ストレージ、およびセッション ストレージ マネージャー"
+    },
+    "sa_ext_description": {
+        "message": "選択したタブの Cookie、ローカル ストレージ、セッション ストレージを簡単に管理します。"
+    },
+    "sa_ph_search": {
+        "message": "検索キーまたは値..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "JSON 形式でインポートする Cookie をここに配置します"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "JSON 形式でインポートするキーと値のペアをここに配置します"
+    },
+    "sa_lbl_local_storage": {
+        "message": "ローカルストレージ"
+    },
+    "sa_lbl_session_storage": {
+        "message": "セッションストレージ"
+    },
+    "sa_lbl_cookies": {
+        "message": "Cookies"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "最後のダウンロード パスを記憶する"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "JWT をコピーするためのボタンを有効にする"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "右クリックで開くコンテキスト メニューに「StorageAce」を表示します"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Cookieのダウンロード形式"
+    },
+    "sa_lbl_name": {
+        "message": "名前"
+    },
+    "sa_lbl_value": {
+        "message": "価値"
+    },
+    "sa_lbl_domain": {
+        "message": "ドメイン"
+    },
+    "sa_lbl_path": {
+        "message": "道"
+    },
+    "sa_lbl_storeid": {
+        "message": "ストアID"
+    },
+    "sa_lbl_expiration": {
+        "message": "有効期限"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "ホストのみ"
+    },
+    "sa_lbl_session": {
+        "message": "セッション"
+    },
+    "sa_lbl_secure": {
+        "message": "安全"
+    },
+    "sa_lbl_httponly": {
+        "message": "HTTPのみ"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "JWT をコピー"
+    },
+    "sa_btn_add": {
+        "message": "追加"
+    },
+    "sa_btn_save": {
+        "message": "保存"
+    },
+    "sa_btn_ok": {
+        "message": "OK"
+    },
+    "sa_btn_cancel": {
+        "message": "キャンセル"
+    },
+    "sa_btn_close": {
+        "message": "近い"
+    },
+    "sa_back": {
+        "message": "戻る"
+    },
+    "sa_btn_save_settings": {
+        "message": "設定を保存する"
+    },
+    "sa_tltp_settings": {
+        "message": "設定"
+    },
+    "sa_tltp_refresh": {
+        "message": "リフレッシュ"
+    },
+    "sa_tltp_import_json": {
+        "message": "JSON をインポート"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "選択したアイテムを削除"
+    },
+    "sa_tltp_download_selected": {
+        "message": "選択したアイテムをダウンロード"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "選択した項目をコピー"
+    },
+    "sa_tltp_view_selected": {
+        "message": "選択したアイテムを json 形式で表示"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "選択したアイテムを json 形式で編集"
+    },
+    "sa_tltp_edit": {
+        "message": "編集"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "読み取り専用として設定"
+    },
+    "sa_tltp_protected": {
+        "message": "保護されています"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "すべてのドメインの保護された Cookie を表示"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "保護された Cookie リストから削除"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$/$totalRowsCount$ が選択されました",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "美しくする"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "クッキーを追加"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "クッキーを編集"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "クッキーを表示"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "キー/値を追加"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "キー/値を編集"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "すべての保護された Cookie"
+    },
+    "sa_txt_rate": {
+        "message": "StorageAce を評価してフィードバックを提供してください"
+    },
+    "sa_msg_no_data_found": {
+        "message": "何もデータが見つかりませんでした"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL には http(s) プロトコルが必要です。"
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "選択したストレージ タイプに JWT が見つかりません!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "少なくとも 1 つの項目を選択してください!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "この拡張機能をシークレット モードで実行できるようにするには、ここの画面の設定を更新してください。"
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "この拡張機能をシークレット モードで実行できないようにするには、ここの画面で設定を更新してください。"
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "保護された Cookie を変更できません - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Cookie が正常に設定されました - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Cookie の設定に失敗しました - "
+    },
+    "sa_col_name": {
+        "message": "名前"
+    },
+    "sa_col_key": {
+        "message": "鍵"
+    },
+    "sa_col_value": {
+        "message": "価値"
+    },
+    "sa_reload": {
+        "message": "リロード"
+    },
+    "sa_delete": {
+        "message": "消去"
+    },
+    "sa_unprotect": {
+        "message": "保護を解除する"
+    },
+    "sa_import": {
+        "message": "輸入"
+    },
+    "sa_export": {
+        "message": "輸出"
+    },
+    "sa_search": {
+        "message": "検索"
+    },
+    "sa_copy": {
+        "message": "コピー"
+    },
+    "sa_view_json": {
+        "message": "JSON を表示"
+    },
+    "sa_edit_json": {
+        "message": "JSON の編集"
+    },
+    "sa_clear_quick_filters": {
+        "message": "クイックフィルターをクリア"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Cookie の最大有効期間を制限する"
+    },
+    "sa_lbl_max_age": {
+        "message": "最大年齢"
+    },
+    "sa_lbl_minute": {
+        "message": "分"
+    },
+    "sa_lbl_hour": {
+        "message": "時間"
+    },
+    "sa_lbl_day": {
+        "message": "日々"
+    },
+    "sa_lbl_month": {
+        "message": "月"
+    },
+    "sa_lbl_year": {
+        "message": "年"
+    },
+    "sa_invalid_json": {
+        "message": "無効な JSON"
+    },
+    "sa_block": {
+        "message": "ブロック"
+    },
+    "sa_block_rules": {
+        "message": "すべてのブロックされた Cookie"
+    },
+    "sa_edit_block_rule": {
+        "message": "ブロック Cookie ルールの編集"
+    },
+    "sa_add_block_rule": {
+        "message": "ブロック Cookie ルールを追加"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "無効な Cookie 形式です。"
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "ブロックされた Cookie - "
+    },
+    "sa_block_by_domain": {
+        "message": "ドメインによるブロック:"
+    },
+    "sa_block_by_name": {
+        "message": "名前でブロック:"
+    },
+    "sa_block_by_value": {
+        "message": "値によるブロック:"
+    },
+    "sa_protect": {
+        "message": "守る"
+    },
+    "sa_all_backups": {
+        "message": "すべてのバックアップ"
+    },
+    "sa_creation_date": {
+        "message": "作成日"
+    },
+    "sa_cookies": {
+        "message": "クッキー数"
+    },
+    "sa_invalid_format": {
+        "message": "無効な形式です。有効なプロパティは次のとおりです: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "コピーされました！"
+    },
+    "sa_saved": {
+        "message": "保存しました！"
+    },
+    "sa_restore": {
+        "message": "クッキーを復元"
+    },
+    "sa_lbl_all_domains": {
+        "message": "すべてのドメイン"
+    },
+    "sa_path_root": {
+        "message": "パス = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = なし"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = 緩い"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = 厳格"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = 制限なし"
+    },
+    "sa_lbl_all_frames": {
+        "message": "すべてのフレーム"
+    }
+}

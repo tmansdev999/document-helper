@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Çerezler, Yerel Depolama ve Oturum Depolama Yöneticisi"
+    },
+    "sa_ext_description": {
+        "message": "Seçilen sekme için Çerezleri, Yerel Depolamayı ve Oturum Depolamayı kolayca yönetin."
+    },
+    "sa_ph_search": {
+        "message": "Anahtar veya değer ara..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "JSON formatında içe aktarılacak çerezleri buraya yerleştirin"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "JSON biçiminde içe aktarılacak anahtar/değer çiftlerini buraya yerleştirin"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Yerel depolama"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Oturum Depolama"
+    },
+    "sa_lbl_cookies": {
+        "message": "Kurabiye"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Son İndirme Yolunu Hatırla"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "JWT'yi kopyalamak için etkinleştir düğmesi"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Sağ tıklamayla açılan içerik menüsünde 'StorageAce'i göster"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Çerez İndirme Formatı"
+    },
+    "sa_lbl_name": {
+        "message": "İsim"
+    },
+    "sa_lbl_value": {
+        "message": "Değer"
+    },
+    "sa_lbl_domain": {
+        "message": "alanadı"
+    },
+    "sa_lbl_path": {
+        "message": "Yol"
+    },
+    "sa_lbl_storeid": {
+        "message": "Mağaza Kimliği"
+    },
+    "sa_lbl_expiration": {
+        "message": "geçerlilik"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "hostOnly"
+    },
+    "sa_lbl_session": {
+        "message": "Oturum"
+    },
+    "sa_lbl_secure": {
+        "message": "Güvenli"
+    },
+    "sa_lbl_httponly": {
+        "message": "httpOnly"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "JWT'yi Kopyala"
+    },
+    "sa_btn_add": {
+        "message": "Eklemek"
+    },
+    "sa_btn_save": {
+        "message": "Kaydetmek"
+    },
+    "sa_btn_ok": {
+        "message": "TAMAM"
+    },
+    "sa_btn_cancel": {
+        "message": "İptal etmek"
+    },
+    "sa_btn_close": {
+        "message": "Kapalı"
+    },
+    "sa_back": {
+        "message": "Geri"
+    },
+    "sa_btn_save_settings": {
+        "message": "Ayarları kaydet"
+    },
+    "sa_tltp_settings": {
+        "message": "Ayarlar"
+    },
+    "sa_tltp_refresh": {
+        "message": "Yenile"
+    },
+    "sa_tltp_import_json": {
+        "message": "JSON'u içe aktar"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Seçili öğeleri sil"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Seçilen öğeleri indir"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Seçili öğeleri kopyala"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Seçili öğeleri json formatında görüntüle"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Seçili öğeleri json formatında düzenle"
+    },
+    "sa_tltp_edit": {
+        "message": "Düzenlemek"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Salt okunur olarak ayarla"
+    },
+    "sa_tltp_protected": {
+        "message": "Korumalı"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Tüm etki alanlarında korumalı çerezleri görüntüle"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Korumalı Çerezler listesinden çıkar"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ / $totalRowsCount$ seçildi",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Güzelleştirmek"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Çerez Ekle"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Çerez Düzenle"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Çerez Görüntüle"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Anahtar/değer ekle"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Anahtarı/değeri düzenle"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Tüm Korumalı Çerezler"
+    },
+    "sa_txt_rate": {
+        "message": "StorageAce'i derecelendirin ve geri bildirim sağlayın"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Veri bulunamadı"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL, http(s) protokolüne sahip olmalıdır."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Seçilen depolama türünde JWT bulunamadı!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Lütfen en az 1 öğe seçin!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Bu uzantının gizli modda çalışmasına izin vermek için lütfen buradaki ekrandaki ayarı güncelleyin."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Bu uzantının gizli modda çalışmasına izin vermemek için lütfen buradaki ekrandaki ayarı güncelleyin."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Korunan çerezler değiştirilemez - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Çerezler başarıyla ayarlandı - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Çerezler ayarlanamadı - "
+    },
+    "sa_col_name": {
+        "message": "İsim"
+    },
+    "sa_col_key": {
+        "message": "Anahtar"
+    },
+    "sa_col_value": {
+        "message": "Değer"
+    },
+    "sa_reload": {
+        "message": "Tekrar yükle"
+    },
+    "sa_delete": {
+        "message": "Silmek"
+    },
+    "sa_unprotect": {
+        "message": "Korumayı kaldır"
+    },
+    "sa_import": {
+        "message": "İçe aktarmak"
+    },
+    "sa_export": {
+        "message": "İhracat"
+    },
+    "sa_search": {
+        "message": "Aramak"
+    },
+    "sa_copy": {
+        "message": "Kopyala"
+    },
+    "sa_view_json": {
+        "message": "JSON'u Görüntüle"
+    },
+    "sa_edit_json": {
+        "message": "JSON'u Düzenle"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Hızlı Filtreleri Temizle"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Maksimum Çerez Yaşını Sınırla"
+    },
+    "sa_lbl_max_age": {
+        "message": "Maksimum Yaş"
+    },
+    "sa_lbl_minute": {
+        "message": "Dakika"
+    },
+    "sa_lbl_hour": {
+        "message": "Saat"
+    },
+    "sa_lbl_day": {
+        "message": "Günler"
+    },
+    "sa_lbl_month": {
+        "message": "Aylar"
+    },
+    "sa_lbl_year": {
+        "message": "Yıllar"
+    },
+    "sa_invalid_json": {
+        "message": "Geçersiz JSON"
+    },
+    "sa_block": {
+        "message": "Engellemek"
+    },
+    "sa_block_rules": {
+        "message": "Engellenen Tüm Çerezler"
+    },
+    "sa_edit_block_rule": {
+        "message": "Blok Çerez Kuralını Düzenle"
+    },
+    "sa_add_block_rule": {
+        "message": "Blok Çerez Kuralı Ekle"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Geçersiz Çerez biçimi."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Engellenen çerezler -"
+    },
+    "sa_block_by_domain": {
+        "message": "Etki alanına göre engelle:"
+    },
+    "sa_block_by_name": {
+        "message": "Ada göre engelle:"
+    },
+    "sa_block_by_value": {
+        "message": "Değerine göre engelle:"
+    },
+    "sa_protect": {
+        "message": "Korumak"
+    },
+    "sa_all_backups": {
+        "message": "Tüm Yedeklemeler"
+    },
+    "sa_creation_date": {
+        "message": "Oluşturulma tarihi"
+    },
+    "sa_cookies": {
+        "message": "Çerez Sayısı"
+    },
+    "sa_invalid_format": {
+        "message": "Geçersiz biçim. Geçerli özellikler: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Kopyalandı!"
+    },
+    "sa_saved": {
+        "message": "Kaydedildi!"
+    },
+    "sa_restore": {
+        "message": "Çerezleri geri yükle"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Tüm Alanlar"
+    },
+    "sa_path_root": {
+        "message": "Yol = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Yok"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Gevşek"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Katı"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Kısıtlama Yok"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Tüm Çerçeveler"
+    }
+}

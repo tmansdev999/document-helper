@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="description" content="">
+   <title></title>
+   <link rel="stylesheet" href="../libs/bootstrap.min.css">
+</head>
+
+<body>
+   <div class="container-fluid">
+      <input id="txtSearch" type="text" i18n_placeholder="sa_ph_search" class="hideInitially">
+      <div id="copiedMsg" class="toast" i18n="sa_copied"></div>
+      <div id="savedMsg" class="toast" i18n="sa_saved"></div>
+
+      <div class="d-flex flex-row justify-content-center">
+         <a id="reload" class="command btn btn-light yKVy yCy nPn nBn nBRn">
+            <img src="../img/arrow-clockwise.svg" class="command-width">
+            <span i18n="sa_reload"></span>
+         </a>
+
+         <a id="back" class="command btn btn-light nKVn nCn yPy yBy yBRy">
+            <img src="../img/arrow-left.svg" class="command-width">
+            <span i18n="sa_back"></span>
+         </a>
+         <div class="vr"></div>
+         <a id="protectSelected" class="command btn btn-light nKVn yCy nPn nBn nBRn">
+            <img src="../img/lock-fill.svg" class="command-width">
+            <span i18n="sa_protect"></span>
+         </a>
+         <div class="vr"></div>
+         <a id="unprotectSelected" class="command btn btn-light nKVn nCn yPy nBn nBRn">
+            <img src="../img/unlock-fill.svg" class="command-width">
+            <span i18n="sa_unprotect"></span>
+         </a>
+         <a id="add" class="command btn btn-light yKVy yCy nPn yBy nBRn" data-bs-toggle="modal"
+            data-bs-target="#editModal">
+            <img src="../img/plus-circle.svg" class="command-width">
+            <span i18n="sa_btn_add"></span>
+         </a>
+         <div class="vr"></div>
+         <a id="blockSelected" class="command btn btn-light nKVn yCy nPn nBn nBRn">
+            <img src="../img/ban-solid.svg" class="command-width">
+            <span i18n="sa_block"></span>
+         </a>
+         <div class="vr"></div>
+         <a id="deleteSelected" class="command btn btn-light yKVy yCy nPn yBy yBRy">
+            <img src="../img/trash.svg" class="command-width">
+            <span i18n="sa_delete"></span>
+         </a>
+         <div class="vr"></div>
+         <a id="import" class="command btn btn-light yKVy yCy yPy yBy yBRy" data-bs-toggle="modal"
+            data-bs-target="#editorModal">
+            <img src="../img/upload.svg" class="command-width">
+            <span i18n="sa_import"></span>
+         </a>
+         <div class="vr"></div>
+         <a id="export" class="command btn btn-light yKVy yCy yPy yBy yBRy">
+            <img src="../img/download.svg" class="command-width">
+            <span i18n="sa_export"></span>
+         </a>
+         <div class="vr"></div>
+         <a id="search" class="command btn btn-light yKVy yCy yPy yBy yBRy">
+            <img src="../img/search.svg" class="command-width">
+            <span i18n="sa_search"></span>
+            <span class="attention-indicator hideInitially">●</span>
+         </a>
+         <div class="vr"></div>
+         <a id="copySelected" class="command btn btn-light yKVy yCy yPy yBy yBRy">
+            <img src="../img/clipboard2.svg" class="command-width">
+            <span i18n="sa_copy"></span>
+         </a>
+         <div class="vr"></div>
+         <a class="command btn btn-light nKVn yCy nPn nBn nBRn" data-bs-toggle="modal" data-bs-target="#backupModal">
+            <img src="../img/floppy-disk-regular.svg" class="command-width">
+            <span i18n="sa_btn_save"></span>
+         </a>
+         <div class="vr"></div>
+         <a class="command btn btn-light yKVy yCy yPy yBy yBRy" data-bs-toggle="modal" data-bs-target="#jsonViewModal">
+            <img src="../img/box-arrow-up-right.svg" class="command-width">
+            <span i18n="sa_view_json"></span>
+         </a>
+         <div class="vr"></div>
+         <a id="edit-text" class="command btn btn-light yKVy yCy nPn nBn nBRn" data-bs-toggle="modal"
+            data-bs-target="#editorModal">
+            <img src="../img/edit-text.png" class="command-width">
+            <span i18n="sa_edit_json"></span>
+         </a>
+         <div class="vr"></div>
+         <a id="settings" class="command btn btn-light yKVy yCy yPy yBy yBRy">
+            <img src="../img/gear.svg" class="command-width">
+            <span i18n="sa_tltp_settings"></span>
+         </a>
+      </div>
+
+      <hr class="my-0">
+      <div class="yKVy yCy nPn nBn nBRn">
+         <div class="d-flex flex-column justify-content-center gap-1">
+            <input id="txtTabUrl" type="text" list="urlSuggestions" class="w-100">
+            <datalist id="urlSuggestions">
+            </datalist>
+
+            <div class="d-flex flex-row justify-content-center gap-3 mt-2">
+               <div class="form-check">
+                  <input class="form-check-input" type="radio" name="storage" id="txtLocal" value="local">
+                  <label class="form-check-label" for="txtLocal" i18n="sa_lbl_local_storage">
+                  </label>
+               </div>
+               <div class="form-check">
+                  <input class="form-check-input" type="radio" name="storage" id="txtSession" value="session">
+                  <label class="form-check-label" for="txtSession" i18n="sa_lbl_session_storage">
+                  </label>
+               </div>
+               <div class="form-check">
+                  <input class="form-check-input" type="radio" name="storage" id="txtCookie" value="cookie">
+                  <label class="form-check-label" for="txtCookie" i18n="sa_lbl_cookies">
+                  </label>
+               </div>
+            </div>
+         </div>
+      </div>
+
+      <div id="liveAlertPlaceholder"></div>
+
+      <div class="py-1 d-flex flex-row justify-content-between gap-3 align-items-center">
+         <h4 id="tblHeading"></h4>
+         <div class="form-check form-switch nKVn yCy nPn nBn nBRn">
+            <input class="form-check-input" type="checkbox" value="" id="chkAllDomainsToggle">
+            <label class="form-check-label" for="chkAllDomainsToggle" i18n="sa_lbl_all_domains">
+            </label>
+         </div>
+         <div class="form-check form-switch nKVn yCy nPn nBn nBRn">
+            <input class="form-check-input" type="checkbox" value="" id="chkAllFramesToggle">
+            <label class="form-check-label" for="chkAllFramesToggle" i18n="sa_lbl_all_frames">
+            </label>
+         </div>
+         <button id="btnCopyJwt" i18n_btn="sa_btn_copy_jwt" class="btn btn-info btn-sm"></button>
+         <img id="reportIcon" src="../img/bug-solid.svg" class="yKVy yCy yPy yBy yBRy">
+      </div>
+      <div class="d-flex flex-row gap-4 justify-content-start align-items-center py-1">
+         <a id="viewAllPck" data-toggle="tooltip" i18n="sa_txt_protected_cookies_title"
+            class="nKVn yCy nPn nBn nBRn"></a>
+         <a id="viewAllBlockRules" data-toggle="tooltip" i18n="sa_block_rules" class="nKVn yCy nPn nBn nBRn"></a>
+         <a id="viewAllBackups" data-toggle="tooltip" i18n="sa_all_backups" class="nKVn yCy nPn nBn nBRn"></a>
+      </div>
+      <div class="d-flex flex-row gap-4 justify-content-between align-items-center py-1 mb-3">
+         <img src="../img/filter-solid.svg" class="nKVn yCy yPy nBn nBRn">
+         <div class="nKVn yCy yPy nBn nBRn validUrlOnly">
+            <div class="d-flex flex-row gap-1 align-items-center make-scrollable">
+               <div class="quick-filter-badge">
+                  <span class="rounded-pill">0</span>
+                  <input type="checkbox" class="btn-check qFilter" id="httpOnlyToggle" autocomplete="off">
+                  <label class="btn btn-outline-secondary rounded-pill px-2 position-relative" for="httpOnlyToggle"
+                     i18n="sa_lbl_httponly">
+                     <img src="../img/check-solid.svg">
+                  </label>
+                  <div class="form-check form-switch inverter">
+                     <input class="form-check-input" type="checkbox" value="" id="httpOnlyInvert">
+                  </div>
+               </div>
+
+               <div class="quick-filter-badge">
+                  <span class="rounded-pill">0</span>
+                  <input type="checkbox" class="btn-check qFilter" id="hostOnlyToggle" autocomplete="off">
+                  <label class="btn btn-outline-secondary rounded-pill px-2 position-relative" for="hostOnlyToggle"
+                     i18n="sa_lbl_hostonly">
+                     <img src="../img/check-solid.svg">
+                  </label>
+                  <div class="form-check form-switch inverter">
+                     <input class="form-check-input" type="checkbox" value="" id="hostOnlyInvert">
+                  </div>
+               </div>
+
+               <div class="quick-filter-badge">
+                  <span class="rounded-pill">0</span>
+                  <input type="checkbox" class="btn-check qFilter" id="secureToggle" autocomplete="off">
+                  <label class="btn btn-outline-secondary rounded-pill px-2 position-relative" for="secureToggle"
+                     i18n="sa_lbl_secure">
+                     <img src="../img/check-solid.svg">
+                  </label>
+                  <div class="form-check form-switch inverter">
+                     <input class="form-check-input" type="checkbox" value="" id="secureInvert">
+                  </div>
+               </div>
+
+               <div class="quick-filter-badge">
+                  <span class="rounded-pill">0</span>
+                  <input type="checkbox" class="btn-check qFilter" id="sessionToggle" autocomplete="off">
+                  <label class="btn btn-outline-secondary rounded-pill px-2 position-relative" for="sessionToggle"
+                     i18n="sa_lbl_session">
+                     <img src="../img/check-solid.svg">
+                  </label>
+                  <div class="form-check form-switch inverter">
+                     <input class="form-check-input" type="checkbox" value="" id="sessionInvert">
+                  </div>
+               </div>
+
+               <div class="quick-filter-badge">
+                  <span class="rounded-pill">0</span>
+                  <input type="checkbox" class="btn-check qFilter" id="readOnlyToggle" autocomplete="off">
+                  <label class="btn btn-outline-secondary rounded-pill px-2 position-relative" for="readOnlyToggle"
+                     i18n="sa_tltp_protected">
+                     <img src="../img/check-solid.svg">
+                  </label>
+                  <div class="form-check form-switch inverter">
+                     <input class="form-check-input" type="checkbox" value="" id="readonlyInvert">
+                  </div>
+               </div>
+               <div class="quick-filter-badge">
+                  <span class="rounded-pill">0</span>
+                  <input type="checkbox" class="btn-check qFilter" id="pathToggle" autocomplete="off">
+                  <label class="btn btn-outline-secondary rounded-pill px-2 position-relative" for="pathToggle"
+                     i18n="sa_path_root">
+                     <img src="../img/check-solid.svg">
+                  </label>
+                  <div class="form-check form-switch inverter">
+                     <input class="form-check-input" type="checkbox" value="" id="pathInvert">
+                  </div>
+               </div>
+               <div class="quick-filter-badge">
+                  <span class="rounded-pill">0</span>
+                  <input type="checkbox" class="btn-check qFilter" id="ssNoneToggle" autocomplete="off">
+                  <label class="btn btn-outline-secondary rounded-pill px-2 position-relative" for="ssNoneToggle"
+                     i18n="sa_samesite_none">
+                     <img src="../img/check-solid.svg">
+                  </label>
+                  <div class="form-check form-switch inverter">
+                     <input class="form-check-input" type="checkbox" value="" id="ssNoneInvert">
+                  </div>
+               </div>
+               <div class="quick-filter-badge">
+                  <span class="rounded-pill">0</span>
+                  <input type="checkbox" class="btn-check qFilter" id="ssLaxToggle" autocomplete="off">
+                  <label class="btn btn-outline-secondary rounded-pill px-2 position-relative" for="ssLaxToggle"
+                     i18n="sa_samesite_lax">
+                     <img src="../img/check-solid.svg">
+                  </label>
+                  <div class="form-check form-switch inverter">
+                     <input class="form-check-input" type="checkbox" value="" id="ssLaxInvert">
+                  </div>
+               </div>
+               <div class="quick-filter-badge">
+                  <span class="rounded-pill">0</span>
+                  <input type="checkbox" class="btn-check qFilter" id="ssStrictToggle" autocomplete="off">
+                  <label class="btn btn-outline-secondary rounded-pill px-2 position-relative" for="ssStrictToggle"
+                     i18n="sa_samesite_strict">
+                     <img src="../img/check-solid.svg">
+                  </label>
+                  <div class="form-check form-switch inverter">
+                     <input class="form-check-input" type="checkbox" value="" id="ssStrictInvert">
+                  </div>
+               </div>
+               <div class="quick-filter-badge">
+                  <span class="rounded-pill">0</span>
+                  <input type="checkbox" class="btn-check qFilter" id="ssNoRestrictionToggle" autocomplete="off">
+                  <label class="btn btn-outline-secondary rounded-pill px-2 position-relative"
+                     for="ssNoRestrictionToggle" i18n="sa_samesite_no_restriction">
+                     <img src="../img/check-solid.svg">
+                  </label>
+                  <div class="form-check form-switch inverter">
+                     <input class="form-check-input" type="checkbox" value="" id="ssNoRestrictionInvert">
+                  </div>
+               </div>
+            </div>
+         </div>
+         <a id="btnClearQuickFilters" data-toggle="tooltip" i18n_title="sa_clear_quick_filters"
+            class="btn-close nKVn yCy yPy nBn nBRn validUrlOnly"></a>
+      </div>
+      <div>
+         <span id="count-section"></span>
+      </div>
+      <div id="table">
+      </div>
+   </div>
+
+   <p id="msgNoData" class="dataMsg hideInitially validUrlOnly" i18n="sa_msg_no_data_found"></p>
+   <p id="msgInvalidUrl" class="dataMsg hideInitially nBn nPn nBRn" i18n="sa_msg_invalid_web_url"></p>
+
+   <div class="modal fade hideInitially" id="jsonViewModal" tabindex="-1" aria-labelledby="lblJsonViewModal"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+         <div class="modal-content">
+            <div class="modal-header py-1">
+               <h1 class="modal-title fs-5" id="lblJsonViewModal">JSON</h1>
+               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+               <pre id="code"></pre>
+            </div>
+            <div class="modal-footer justify-content-center">
+               <button i18n_btn="sa_btn_cancel" class="btn btn-secondary" data-bs-dismiss="modal"></button>
+            </div>
+         </div>
+      </div>
+   </div>
+
+   <div class="modal fade hideInitially" id="editorModal" tabindex="-1" aria-labelledby="lblEditorModal"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+         <div class="modal-content">
+            <div class="modal-header py-1">
+               <h1 class="modal-title fs-5" id="lblEditorModal" i18n="sa_import"></h1>
+               <span id="beautify" i18n="sa_txt_beautify"></span>
+               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+               <span id="ta-validation-msg" class="btn-danger"></span>
+               <textarea id="ta-popup" rows="20" spellcheck="false" i18n_placeholder="sa_ph_import_cookies_json"
+                  class="w-100">
+                  </textarea>
+            </div>
+            <div class="modal-footer justify-content-center">
+               <button id="taCancel" i18n_btn="sa_btn_cancel" class="btn btn-outline-secondary btn-sm"></button>
+               <button id="taOk" i18n_btn="sa_btn_ok" class="btn btn-success btn-sm" disabled></button>
+            </div>
+         </div>
+      </div>
+   </div>
+
+   <div class="modal fade hideInitially" id="backupModal" tabindex="-1" aria-labelledby="lblBackupModal"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+         <div class="modal-content">
+            <div class="modal-header py-1">
+               <h1 class="modal-title fs-5" id="lblBackupModal" i18n="sa_btn_save"></h1>
+               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+               <div class="nKVn yCy nPn nBn nBRn">
+                  <label for="txtBackupTitle" i18n="sa_lbl_name" class="form-label"></label>
+                  <input id="txtBackupTitle" type="text" class="form-control">
+               </div>
+            </div>
+            <div class="modal-footer justify-content-center">
+               <button id="btnCancelBackup" i18n_btn="sa_btn_cancel" class="btn btn-outline-secondary btn-sm"></button>
+               <button id="btnBackup" i18n_btn="sa_btn_save" class="btn btn-success btn-sm"></button>
+            </div>
+         </div>
+      </div>
+   </div>
+
+   <div class="modal fade hideInitially" id="blockModal" tabindex="-1" aria-labelledby="lblBlockModal"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+         <div class="modal-content">
+            <div class="modal-header py-1">
+               <h1 class="modal-title fs-5" id="lblBlockModal" i18n="sa_add_block_rule"></h1>
+               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+               <div class="mb-2 yCy nKVn yCy yPy nBn nBRn">
+                  <div class="form-check">
+                     <input id="chkBlockByDomain" class="form-check-input big-checkbox" type="checkbox">
+                     <label for="chkBlockByDomain" class="form-check-label" i18n="sa_block_by_domain">
+                     </label>
+                     <span id="txtBlockByDomain" class="block"></span>
+                  </div>
+               </div>
+               <div class="mb-2 yCy nKVn yCy yPy nBn nBRn">
+                  <div class="form-check">
+                     <input id="chkBlockByName" class="form-check-input big-checkbox" type="checkbox">
+                     <label for="chkBlockByName" class="form-check-label" i18n="sa_block_by_name">
+                     </label>
+                     <span id="txtBlockByName" class="block"></span>
+                  </div>
+               </div>
+               <div class="mb-2 yCy nKVn yCy yPy nBn nBRn">
+                  <div class="form-check">
+                     <input id="chkBlockByValue" class="form-check-input big-checkbox" type="checkbox">
+                     <label for="chkBlockByValue" class="form-check-label" i18n="sa_block_by_value">
+                     </label>
+                     <span id="txtBlockByValue" class="block"></span>
+                  </div>
+               </div>
+            </div>
+            <div class="modal-footer justify-content-center">
+               <button id="cancel" i18n_btn="sa_btn_cancel"
+                  class="btn btn-outline-secondary yKVy yCy nPn yBy nBRn"></button>
+               <button id="saveBlockRule" i18n_btn="sa_btn_save" class="btn btn-success yKVy yCy nPn yBy nBRn"></button>
+            </div>
+         </div>
+      </div>
+   </div>
+
+   <div class="modal fade hideInitially" id="editModal" tabindex="-1" aria-labelledby="editModalTitle"
+      aria-hidden="true">
+      <div class="modal-dialog modal-dialog-scrollable">
+         <div class="modal-content">
+            <div class="modal-header py-1">
+               <h1 class="modal-title fs-5" id="editModalTitle" i18n="sa_txt_add_cookie_title"></h1>
+               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+               <div id="edit-section">
+                  <form spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="none">
+                     <div id="data">
+                     </div>
+                     <div id="commonForm">
+                        <div class="d-flex flex-row justify-content-start">
+                           <div class="d-flex flex-column justify-content-start me-3">
+                              <img id="unprotect" class="action-icon mb-3 nKVn yCy nPn nBn nBRn" data-toggle="tooltip"
+                                 i18n_title="sa_tltp_protected" src="../img/lock-fill.svg" style="width: 30px;">
+                              <img id="protect" class="action-icon mb-3 nKVn yCy nPn nBn nBRn" data-toggle="tooltip"
+                                 i18n_title="sa_tltp_set_readonly" src="../img/unlock-fill.svg" style="width: 30px;">
+                           </div>
+                           <div class="d-flex flex-column justify-content-between w-100">
+                              <div class="mb-2 yKVy yCy yPy yBy nBRn">
+                                 <label for="txtName" i18n="sa_lbl_name" class="form-label"></label>
+                                 <input id="txtName" type="text" class="form-control">
+                              </div>
+
+                              <div class="mb-2 yKVy yCy yPy yBy nBRn">
+                                 <label for="txtValue" i18n="sa_lbl_value" class="form-label"></label>
+                                 <textarea id="txtValue" rows="5" class="form-control" type="textarea"
+                                    spellcheck="false"></textarea>
+                              </div>
+
+                              <div class="mb-2 nKVn yCy yPy yBy nBRn">
+                                 <label for="txtDomain" i18n="sa_lbl_domain" class="form-label"></label>
+                                 <input id="txtDomain" type="text" disabled="disabled" class="form-control">
+                              </div>
+
+                              <div class="mb-2 yCy nKVn yCy yPy nBn nBRn">
+                                 <label for="txtPath" i18n="sa_lbl_path" class="form-label"></label>
+                                 <input id="txtPath" type="text" class="form-control">
+                              </div>
+
+                              <div class="mb-2" style="display:none">
+                                 <label for="txtStoreId" i18n="sa_lbl_storeid" class="form-label"></label>
+                                 <input id="txtStoreId" disabled="disabled" class="form-control">
+                              </div>
+
+                              <div class="mb-2 yCy nKVn yCy yPy nBn nBRn">
+                                 <label for="txtExpiration" i18n="sa_lbl_expiration" class="form-label"></label>
+                                 <input id="txtExpiration" type="text" class="form-control">
+                              </div>
+
+                              <div class="mb-2 yCy nKVn yCy yPy nBn nBRn">
+                                 <label for="drpSameSite" i18n="sa_lbl_samesite" class="form-label"></label>
+                                 <select id="drpSameSite" type="text" class="form-control">
+                                    <option value="no_restriction">No Restriction</option>
+                                    <option value="lax">Lax</option>
+                                    <option value="strict">Strict</option>
+                                 </select>
+                              </div>
+
+                              <div class="d-flex flex-row justify-content-between">
+                                 <div class="mb-2 yCy nKVn yCy yPy nBn nBRn">
+                                    <div class="form-check">
+                                       <input id="chkHostOnly" class="form-check-input big-checkbox" type="checkbox">
+                                       <label for="chkHostOnly" class="form-check-label" i18n="sa_lbl_hostonly">
+                                       </label>
+                                    </div>
+                                 </div>
+                                 <div class="mb-2 yCy nKVn yCy yPy nBn nBRn">
+                                    <div class="form-check">
+                                       <input id="chkSession" class="form-check-input big-checkbox" type="checkbox">
+                                       <label for="chkSession" class="form-check-label" i18n="sa_lbl_session">
+                                       </label>
+                                    </div>
+                                 </div>
+                                 <div class="mb-2 yCy nKVn yCy yPy nBn nBRn">
+                                    <div class="form-check">
+                                       <input id="chkSecure" class="form-check-input big-checkbox" type="checkbox">
+                                       <label for="chkSecure" class="form-check-label" i18n="sa_lbl_secure">
+                                       </label>
+                                    </div>
+                                 </div>
+                                 <div class="mb-2 yCy nKVn yCy yPy nBn nBRn">
+                                    <div class="form-check">
+                                       <input id="chkHttpOnly" class="form-check-input big-checkbox" type="checkbox">
+                                       <label for="chkHttpOnly" class="form-check-label" i18n="sa_lbl_httponly">
+                                       </label>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </form>
+               </div>
+            </div>
+            <div class="modal-footer justify-content-center">
+               <button id="cancel" i18n_btn="sa_btn_cancel"
+                  class="btn btn-outline-secondary yKVy yCy nPn yBy nBRn"></button>
+               <button id="save" i18n_btn="sa_btn_save" class="btn btn-success yKVy yCy nPn yBy nBRn"></button>
+               <button id="btnClose" i18n_btn="sa_btn_close" class="btn btn-secondary nKVn nCn yPy nBn nBRn"
+                  style="display:none"></button>
+            </div>
+         </div>
+      </div>
+   </div>
+
+   <div id="moreList" class="hideInitially" tabindex="0">
+      <div class="dropdown-menu d-grid shadow">
+         <a id="restoreSingle" class="dropdown-item rounded-2 nKVn nCn nPn nBn yBRy" href="#" i18n="sa_restore"></a>
+         <a id="protectSingle" class="dropdown-item rounded-2 nKVn yCy yPy nBn nBRn" href="#"><img
+               src="../img/lock-fill.svg"></a>
+         <a id="unprotectSingle" class="dropdown-item rounded-2 nKVn yCy yPy nBn nBRn" href="#"><img
+               src="../img/unlock-fill.svg"></a>
+         <a id="copySingle" class="dropdown-item rounded-2 yKVy yCy yPy yBy yBRy" href="#"><img
+               src="../img/clipboard2.svg"></a>
+         <a id="blockSingle" class="dropdown-item rounded-2 nKVn yCy nPn nBn nBRn" href="#" data-bs-toggle="modal"
+            data-bs-target="#blockModal"><img src="../img/ban-solid.svg"></a>
+         <a id="deleteSingle" class="dropdown-item rounded-2 yKVy yCy nPn yBy yBRy" href="#"><img
+               src="../img/trash.svg"></a>
+      </div>
+   </div>
+
+   <script src="../libs/jquery.min.js"></script>
+   <script src="../js/indent-textarea.js"></script>
+   <script src="../js/i18n-translator.js"></script>
+   <script src="../js/shared-helper.js"></script>
+   <script src="../js/cookies-helper.js"></script>
+   <script src="../js/utilities.js"></script>
+   <script src="./popup.js"></script>
+   <link rel="stylesheet" href="../css/popup.css">
+   <script src="../libs/popper.min.js"></script>
+   <script src="../libs/bootstrap.min.js"></script>
+</body>
+
+</html>

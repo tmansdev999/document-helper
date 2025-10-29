@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Informasjonskapsler, lokal lagring og øktlagringsbehandling"
+    },
+    "sa_ext_description": {
+        "message": "Administrer enkelt informasjonskapsler, lokal lagring og øktlagring for den valgte fanen."
+    },
+    "sa_ph_search": {
+        "message": "Søk nøkkel eller verdi..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Plasser her informasjonskapslene som skal importeres i JSON-format"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Plasser nøkkel/verdi-parene her som skal importeres i JSON-format"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Lokal lagring"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Session Storage"
+    },
+    "sa_lbl_cookies": {
+        "message": "informasjonskapsler"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Husk siste nedlastingsbane"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Aktiver-knapp for å kopiere JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Vis 'StorageAce' i kontekstmenyen som åpnes via høyreklikk"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Nedlastingsformat for informasjonskapsler"
+    },
+    "sa_lbl_name": {
+        "message": "Navn"
+    },
+    "sa_lbl_value": {
+        "message": "Verdi"
+    },
+    "sa_lbl_domain": {
+        "message": "Domene"
+    },
+    "sa_lbl_path": {
+        "message": "Sti"
+    },
+    "sa_lbl_storeid": {
+        "message": "Butikk-ID"
+    },
+    "sa_lbl_expiration": {
+        "message": "Utløp"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "HostOnly"
+    },
+    "sa_lbl_session": {
+        "message": "Økt"
+    },
+    "sa_lbl_secure": {
+        "message": "Sikker"
+    },
+    "sa_lbl_httponly": {
+        "message": "HttpOnly"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Kopier JWT"
+    },
+    "sa_btn_add": {
+        "message": "Legg til"
+    },
+    "sa_btn_save": {
+        "message": "Lagre"
+    },
+    "sa_btn_ok": {
+        "message": "OK"
+    },
+    "sa_btn_cancel": {
+        "message": "Avbryt"
+    },
+    "sa_btn_close": {
+        "message": "Lukk"
+    },
+    "sa_back": {
+        "message": "Tilbake"
+    },
+    "sa_btn_save_settings": {
+        "message": "Lagre innstillinger"
+    },
+    "sa_tltp_settings": {
+        "message": "Innstillinger"
+    },
+    "sa_tltp_refresh": {
+        "message": "Forfriske"
+    },
+    "sa_tltp_import_json": {
+        "message": "Importer JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Slett valgte elementer"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Last ned valgte elementer"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kopier valgte elementer"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Se valgte elementer i json-format"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Rediger valgte elementer i json-format"
+    },
+    "sa_tltp_edit": {
+        "message": "Redigere"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Angi som skrivebeskyttet"
+    },
+    "sa_tltp_protected": {
+        "message": "Beskyttet"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Se beskyttede informasjonskapsler på tvers av alle domener"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Fjern fra listen over beskyttede informasjonskapsler"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ av $totalRowsCount$ valgt",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "forskjønne"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Legg til informasjonskapsel"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Rediger informasjonskapsel"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Se informasjonskapsel"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Legg til nøkkel/verdi"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Rediger nøkkel/verdi"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Alle beskyttede informasjonskapsler"
+    },
+    "sa_txt_rate": {
+        "message": "Vurder StorageAce og gi tilbakemelding"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Ingen data funnet"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL må ha http(e)-protokoll."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Ingen JWT funnet i den valgte lagringstypen!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Vennligst velg minst 1 element!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "For å tillate at denne utvidelsen kjøres i inkognitomodus, vennligst oppdater innstillingen på skjermen her."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "For å ikke tillate at denne utvidelsen kjøres i inkognitomodus, vennligst oppdater innstillingen på skjermen her."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Kan ikke endre beskyttede informasjonskapsler -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Vellykket satt informasjonskapsler -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Kunne ikke sette informasjonskapsler -"
+    },
+    "sa_col_name": {
+        "message": "Navn"
+    },
+    "sa_col_key": {
+        "message": "Nøkkel"
+    },
+    "sa_col_value": {
+        "message": "Verdi"
+    },
+    "sa_reload": {
+        "message": "Last på nytt"
+    },
+    "sa_delete": {
+        "message": "Slett"
+    },
+    "sa_unprotect": {
+        "message": "Opphev beskyttelse"
+    },
+    "sa_import": {
+        "message": "Import"
+    },
+    "sa_export": {
+        "message": "Eksport"
+    },
+    "sa_search": {
+        "message": "Søk"
+    },
+    "sa_copy": {
+        "message": "Kopiere"
+    },
+    "sa_view_json": {
+        "message": "Se JSON"
+    },
+    "sa_edit_json": {
+        "message": "Rediger JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Tøm hurtigfiltre"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Begrens maks cookie-alder"
+    },
+    "sa_lbl_max_age": {
+        "message": "Maks alder"
+    },
+    "sa_lbl_minute": {
+        "message": "Minutter"
+    },
+    "sa_lbl_hour": {
+        "message": "Timer"
+    },
+    "sa_lbl_day": {
+        "message": "Dager"
+    },
+    "sa_lbl_month": {
+        "message": "Måneder"
+    },
+    "sa_lbl_year": {
+        "message": "År"
+    },
+    "sa_invalid_json": {
+        "message": "Ugyldig JSON"
+    },
+    "sa_block": {
+        "message": "Blokkere"
+    },
+    "sa_block_rules": {
+        "message": "Alle blokkerte informasjonskapsler"
+    },
+    "sa_edit_block_rule": {
+        "message": "Rediger regel for blokkering av informasjonskapsler"
+    },
+    "sa_add_block_rule": {
+        "message": "Legg til regel for blokkering av informasjonskapsler"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Ugyldig informasjonskapselformat."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Blokkerte informasjonskapsler -"
+    },
+    "sa_block_by_domain": {
+        "message": "Blokkér etter domene:"
+    },
+    "sa_block_by_name": {
+        "message": "Blokkér etter navn:"
+    },
+    "sa_block_by_value": {
+        "message": "Blokkér etter verdi:"
+    },
+    "sa_protect": {
+        "message": "Beskytte"
+    },
+    "sa_all_backups": {
+        "message": "Alle sikkerhetskopier"
+    },
+    "sa_creation_date": {
+        "message": "Opprettelsesdato"
+    },
+    "sa_cookies": {
+        "message": "Cookie Count"
+    },
+    "sa_invalid_format": {
+        "message": "Ugyldig format. Gyldige egenskaper er: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Kopiert!"
+    },
+    "sa_saved": {
+        "message": "Lagret!"
+    },
+    "sa_restore": {
+        "message": "Gjenopprett informasjonskapsler"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Alle domener"
+    },
+    "sa_path_root": {
+        "message": "Bi = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Ingen"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Strict"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Ingen begrensning"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Alle rammer"
+    }
+}

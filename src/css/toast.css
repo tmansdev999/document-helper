@@ -1,0 +1,13 @@
+.toast {
+    top: 5%;
+    left: 60%;
+    display: none;
+    position: fixed;
+    z-index: 100;
+    background-color: #4D4D4D;
+    color: white;
+    border-radius: 5px;
+    font-size: 1em;
+    padding: 7px;
+    width: auto;
+}

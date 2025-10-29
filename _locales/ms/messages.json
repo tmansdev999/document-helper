@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Pengurus Kuki, Storan Tempatan dan Storan Sesi"
+    },
+    "sa_ext_description": {
+        "message": "Uruskan Kuki, Storan Tempatan dan Storan Sesi dengan mudah untuk tab yang dipilih."
+    },
+    "sa_ph_search": {
+        "message": "Kunci carian atau nilai..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Letakkan di sini kuki untuk diimport dalam format JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Letakkan di sini pasangan kunci/nilai untuk diimport dalam format JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Storan Tempatan"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Storan Sesi"
+    },
+    "sa_lbl_cookies": {
+        "message": "Kuki"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Ingat Laluan Muat Turun Terakhir"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Dayakan butang untuk menyalin JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Tunjukkan 'StorageAce' dalam menu konteks yang dibuka melalui klik kanan"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Format Muat Turun Kuki"
+    },
+    "sa_lbl_name": {
+        "message": "Nama"
+    },
+    "sa_lbl_value": {
+        "message": "Nilai"
+    },
+    "sa_lbl_domain": {
+        "message": "Domain"
+    },
+    "sa_lbl_path": {
+        "message": "Laluan"
+    },
+    "sa_lbl_storeid": {
+        "message": "storeId"
+    },
+    "sa_lbl_expiration": {
+        "message": "expirationDate"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Hos Sahaja"
+    },
+    "sa_lbl_session": {
+        "message": "Sesi"
+    },
+    "sa_lbl_secure": {
+        "message": "Selamat"
+    },
+    "sa_lbl_httponly": {
+        "message": "HttpSahaja"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Salin JWT"
+    },
+    "sa_btn_add": {
+        "message": "Tambah"
+    },
+    "sa_btn_save": {
+        "message": "Simpan"
+    },
+    "sa_btn_ok": {
+        "message": "OKEY"
+    },
+    "sa_btn_cancel": {
+        "message": "Batal"
+    },
+    "sa_btn_close": {
+        "message": "Tutup"
+    },
+    "sa_back": {
+        "message": "Kembali"
+    },
+    "sa_btn_save_settings": {
+        "message": "Simpan Tetapan"
+    },
+    "sa_tltp_settings": {
+        "message": "Tetapan"
+    },
+    "sa_tltp_refresh": {
+        "message": "Segarkan semula"
+    },
+    "sa_tltp_import_json": {
+        "message": "Import JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Padam item yang dipilih"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Muat turun item yang dipilih"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Salin item yang dipilih"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Lihat item yang dipilih dalam format json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Edit item yang dipilih dalam format json"
+    },
+    "sa_tltp_edit": {
+        "message": "Edit"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Tetapkan sebagai baca sahaja"
+    },
+    "sa_tltp_protected": {
+        "message": "Dilindungi"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Lihat kuki dilindungi merentas semua domain"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Alih keluar daripada senarai Kuki Dilindungi"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ daripada $totalRowsCount$ dipilih",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Cantik"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Tambah Kuki"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Edit Kuki"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Lihat Kuki"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Tambah kunci/nilai"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Edit kunci/nilai"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Semua Kuki Dilindungi"
+    },
+    "sa_txt_rate": {
+        "message": "Nilai StorageAce dan berikan maklum balas"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Tiada data dijumpai"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL mesti mempunyai protokol http."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Tiada JWT ditemui dalam jenis storan yang dipilih!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Sila pilih sekurang-kurangnya 1 item!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Untuk membenarkan sambungan ini dijalankan dalam mod inkognito, sila kemas kini tetapan dalam skrin di sini."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Untuk tidak membenarkan sambungan ini dijalankan dalam mod inkognito, sila kemas kini tetapan dalam skrin di sini."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Tidak boleh menukar kuki yang dilindungi - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Berjaya menetapkan kuki - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Gagal menetapkan kuki - "
+    },
+    "sa_col_name": {
+        "message": "Nama"
+    },
+    "sa_col_key": {
+        "message": "Kunci"
+    },
+    "sa_col_value": {
+        "message": "Nilai"
+    },
+    "sa_reload": {
+        "message": "Tambah nilai"
+    },
+    "sa_delete": {
+        "message": "Padam"
+    },
+    "sa_unprotect": {
+        "message": "Tidak melindungi"
+    },
+    "sa_import": {
+        "message": "Import"
+    },
+    "sa_export": {
+        "message": "Eksport"
+    },
+    "sa_search": {
+        "message": "Cari"
+    },
+    "sa_copy": {
+        "message": "Salinan"
+    },
+    "sa_view_json": {
+        "message": "Lihat JSON"
+    },
+    "sa_edit_json": {
+        "message": "Edit JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Kosongkan Penapis Pantas"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Hadkan Umur Kuki Maks"
+    },
+    "sa_lbl_max_age": {
+        "message": "Umur Maks"
+    },
+    "sa_lbl_minute": {
+        "message": "Minit"
+    },
+    "sa_lbl_hour": {
+        "message": "Jam"
+    },
+    "sa_lbl_day": {
+        "message": "Hari"
+    },
+    "sa_lbl_month": {
+        "message": "Bulan"
+    },
+    "sa_lbl_year": {
+        "message": "Tahun"
+    },
+    "sa_invalid_json": {
+        "message": "JSON tidak sah"
+    },
+    "sa_block": {
+        "message": "Sekat"
+    },
+    "sa_block_rules": {
+        "message": "Semua Kuki Tersekat"
+    },
+    "sa_edit_block_rule": {
+        "message": "Edit Peraturan Kuki Sekat"
+    },
+    "sa_add_block_rule": {
+        "message": "Tambah Peraturan Kuki Sekat"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Format Kuki tidak sah."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Kuki disekat -"
+    },
+    "sa_block_by_domain": {
+        "message": "Sekat mengikut domain:"
+    },
+    "sa_block_by_name": {
+        "message": "Sekat mengikut nama:"
+    },
+    "sa_block_by_value": {
+        "message": "Sekat mengikut nilai:"
+    },
+    "sa_protect": {
+        "message": "Lindungi"
+    },
+    "sa_all_backups": {
+        "message": "Semua Sandaran"
+    },
+    "sa_creation_date": {
+        "message": "Tarikh Penciptaan"
+    },
+    "sa_cookies": {
+        "message": "Kiraan Kuki"
+    },
+    "sa_invalid_format": {
+        "message": "Format tidak sah. Sifat sah ialah: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Disalin!"
+    },
+    "sa_saved": {
+        "message": "Disimpan!"
+    },
+    "sa_restore": {
+        "message": "Pulihkan kuki"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Semua Domain"
+    },
+    "sa_path_root": {
+        "message": "Laluan = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Tiada"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Longgar"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Ketat"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Tiada Sekatan"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Semua Bingkai"
+    }
+}

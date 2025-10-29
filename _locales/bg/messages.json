@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce – бисквитки, локално съхранение и мениджър за съхранение на сесии"
+    },
+    "sa_ext_description": {
+        "message": "Управлявайте лесно бисквитки, локално съхранение и съхранение на сесии за избрания раздел."
+    },
+    "sa_ph_search": {
+        "message": "Ключ за търсене или стойност..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Поставете тук бисквитките за импортиране във формат JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Поставете тук двойките ключ/стойност за импортиране във формат JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Локално хранилище"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Съхранение на сесии"
+    },
+    "sa_lbl_cookies": {
+        "message": "Бисквитки"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Запомни последния път на изтегляне"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Активиране на бутона за копиране на JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Показване на 'StorageAce' в контекстното меню, което се отваря чрез щракване с десен бутон"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Формат за изтегляне на бисквитки"
+    },
+    "sa_lbl_name": {
+        "message": "Име"
+    },
+    "sa_lbl_value": {
+        "message": "Стойност"
+    },
+    "sa_lbl_domain": {
+        "message": "домейн"
+    },
+    "sa_lbl_path": {
+        "message": "път"
+    },
+    "sa_lbl_storeid": {
+        "message": "storeId"
+    },
+    "sa_lbl_expiration": {
+        "message": "срок на годност"
+    },
+    "sa_lbl_samesite": {
+        "message": "Същият сайт"
+    },
+    "sa_lbl_hostonly": {
+        "message": "hostOnly"
+    },
+    "sa_lbl_session": {
+        "message": "Сесия"
+    },
+    "sa_lbl_secure": {
+        "message": "Сигурен"
+    },
+    "sa_lbl_httponly": {
+        "message": "Само Http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Копиране на JWT"
+    },
+    "sa_btn_add": {
+        "message": "Добавяне"
+    },
+    "sa_btn_save": {
+        "message": "Запазване"
+    },
+    "sa_btn_ok": {
+        "message": "ДОБРЕ"
+    },
+    "sa_btn_cancel": {
+        "message": "Отказ"
+    },
+    "sa_btn_close": {
+        "message": "Близо"
+    },
+    "sa_back": {
+        "message": "Обратно"
+    },
+    "sa_btn_save_settings": {
+        "message": "Запазване на настройките"
+    },
+    "sa_tltp_settings": {
+        "message": "Настройки"
+    },
+    "sa_tltp_refresh": {
+        "message": "Опресняване"
+    },
+    "sa_tltp_import_json": {
+        "message": "Импортиране на JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Изтриване на избрани елементи"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Изтегляне на избрани елементи"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Копиране на избрани елементи"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Преглед на избраните елементи във формат json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Редактиране на избрани елементи във формат json"
+    },
+    "sa_tltp_edit": {
+        "message": "Редактиране"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Задаване като само за четене"
+    },
+    "sa_tltp_protected": {
+        "message": "Защитен"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Преглед на защитени бисквитки във всички домейни"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Премахване от списъка със защитени бисквитки"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ от $totalRowsCount$ избрани",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Разкрасяване"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Добавяне на бисквитка"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Редактиране на бисквитка"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Преглед на бисквитката"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Добавяне на ключ/стойност"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Редактиране на ключ/стойност"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Всички защитени бисквитки"
+    },
+    "sa_txt_rate": {
+        "message": "Оценете StorageAce и дайте обратна връзка"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Няма намерени данни"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL трябва да има http(s) протокол."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Няма намерен JWT в избрания тип съхранение!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Моля, изберете поне 1 елемент!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "За да позволите на това разширение да работи в режим 'инкогнито', моля, актуализирайте настройката на екрана тук."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "За да забраните това разширение да се изпълнява в режим инкогнито, моля, актуализирайте настройката на екрана тук."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Не могат да се променят защитените бисквитки – "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Успешно зададени бисквитки – "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Неуспешно задаване на бисквитки – "
+    },
+    "sa_col_name": {
+        "message": "Име"
+    },
+    "sa_col_key": {
+        "message": "Ключ"
+    },
+    "sa_col_value": {
+        "message": "Стойност"
+    },
+    "sa_reload": {
+        "message": "Презареждане"
+    },
+    "sa_delete": {
+        "message": "Изтрий"
+    },
+    "sa_unprotect": {
+        "message": "Премахване на защитата"
+    },
+    "sa_import": {
+        "message": "Импортиране"
+    },
+    "sa_export": {
+        "message": "Експортиране"
+    },
+    "sa_search": {
+        "message": "Търсене"
+    },
+    "sa_copy": {
+        "message": "Копие"
+    },
+    "sa_view_json": {
+        "message": "Преглед на JSON"
+    },
+    "sa_edit_json": {
+        "message": "Редактиране на JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Изчистване на бързи филтри"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Ограничаване на максималната възраст на бисквитката"
+    },
+    "sa_lbl_max_age": {
+        "message": "Максимална възраст"
+    },
+    "sa_lbl_minute": {
+        "message": "Минути"
+    },
+    "sa_lbl_hour": {
+        "message": "Часа"
+    },
+    "sa_lbl_day": {
+        "message": "Дни"
+    },
+    "sa_lbl_month": {
+        "message": "Месеци"
+    },
+    "sa_lbl_year": {
+        "message": "Години"
+    },
+    "sa_invalid_json": {
+        "message": "Невалиден JSON"
+    },
+    "sa_block": {
+        "message": "Блок"
+    },
+    "sa_block_rules": {
+        "message": "Всички блокирани бисквитки"
+    },
+    "sa_edit_block_rule": {
+        "message": "Редактиране на правилото за блокиране на бисквитки"
+    },
+    "sa_add_block_rule": {
+        "message": "Добавяне на правило за блокиране на бисквитки"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Невалиден формат на бисквитката."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Блокирани бисквитки - "
+    },
+    "sa_block_by_domain": {
+        "message": "Блокиране по домейн:"
+    },
+    "sa_block_by_name": {
+        "message": "Блокиране по име:"
+    },
+    "sa_block_by_value": {
+        "message": "Блокиране по стойност:"
+    },
+    "sa_protect": {
+        "message": "Защита"
+    },
+    "sa_all_backups": {
+        "message": "Всички резервни копия"
+    },
+    "sa_creation_date": {
+        "message": "Дата на създаване"
+    },
+    "sa_cookies": {
+        "message": "Броене на бисквитки"
+    },
+    "sa_invalid_format": {
+        "message": "Невалиден формат. Валидни свойства са: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Копирано!"
+    },
+    "sa_saved": {
+        "message": "Запазено!"
+    },
+    "sa_restore": {
+        "message": "Възстановяване на бисквитки"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Всички домейни"
+    },
+    "sa_path_root": {
+        "message": "Път = /"
+    },
+    "sa_samesite_none": {
+        "message": "Същият сайт = Няма"
+    },
+    "sa_samesite_lax": {
+        "message": "Същият сайт = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "Същият сайт = строг"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "Същият сайт = Без ограничение"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Всички рамки"
+    }
+}

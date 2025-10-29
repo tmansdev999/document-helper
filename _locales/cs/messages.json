@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookies, místní úložiště a správce úložiště relací"
+    },
+    "sa_ext_description": {
+        "message": "Snadná správa souborů cookie, místního úložiště a úložiště relací pro vybranou kartu."
+    },
+    "sa_ph_search": {
+        "message": "Vyhledávací klíč nebo hodnota..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Sem umístěte soubory cookie k importu ve formátu JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Sem vložte páry klíč/hodnota pro import ve formátu JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Místní úložiště"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Úložiště relace"
+    },
+    "sa_lbl_cookies": {
+        "message": "cookies"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Pamatovat si poslední cestu stahování"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Povolit tlačítko pro kopírování JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Zobrazit 'StorageAce' v kontextové nabídce, která se otevře kliknutím pravým tlačítkem myši"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Formát stahování souborů cookie"
+    },
+    "sa_lbl_name": {
+        "message": "Název"
+    },
+    "sa_lbl_value": {
+        "message": "Hodnota"
+    },
+    "sa_lbl_domain": {
+        "message": "Doména"
+    },
+    "sa_lbl_path": {
+        "message": "Cesta"
+    },
+    "sa_lbl_storeid": {
+        "message": "storeId"
+    },
+    "sa_lbl_expiration": {
+        "message": "Datum spotřeby"
+    },
+    "sa_lbl_samesite": {
+        "message": "sameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "HostOnly"
+    },
+    "sa_lbl_session": {
+        "message": "Zasedání"
+    },
+    "sa_lbl_secure": {
+        "message": "Zajistit"
+    },
+    "sa_lbl_httponly": {
+        "message": "HttpOnly"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Kopírovat JWT"
+    },
+    "sa_btn_add": {
+        "message": "Přidat"
+    },
+    "sa_btn_save": {
+        "message": "Uložit"
+    },
+    "sa_btn_ok": {
+        "message": "OK"
+    },
+    "sa_btn_cancel": {
+        "message": "Zrušení"
+    },
+    "sa_btn_close": {
+        "message": "Zavřít"
+    },
+    "sa_back": {
+        "message": "Zadní"
+    },
+    "sa_btn_save_settings": {
+        "message": "Uložit nastavení"
+    },
+    "sa_tltp_settings": {
+        "message": "Nastavení"
+    },
+    "sa_tltp_refresh": {
+        "message": "Obnovit"
+    },
+    "sa_tltp_import_json": {
+        "message": "Importovat JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Smazat vybrané položky"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Stáhnout vybrané položky"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kopírovat vybrané položky"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Zobrazit vybrané položky ve formátu json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Upravit vybrané položky ve formátu json"
+    },
+    "sa_tltp_edit": {
+        "message": "Upravit"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Nastavit jako pouze pro čtení"
+    },
+    "sa_tltp_protected": {
+        "message": "Chráněný"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Zobrazit chráněné soubory cookie ve všech doménách"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Odebrat ze seznamu chráněných souborů cookie"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ z $totalRowsCount$ vybraných",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Zkrášlit"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Přidat cookie"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Upravit cookie"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Zobrazit cookie"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Přidat klíč/hodnotu"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Upravit klíč/hodnotu"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Všechny chráněné soubory cookie"
+    },
+    "sa_txt_rate": {
+        "message": "Ohodnoťte StorageAce a poskytněte zpětnou vazbu"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Nenalezena žádná data"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL musí mít protokol http(s)."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Ve vybraném typu úložiště nebyl nalezen žádný JWT!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Vyberte prosím alespoň 1 položku!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Chcete-li tomuto rozšíření povolit spuštění v anonymním režimu, aktualizujte nastavení na obrazovce zde."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Chcete-li zakázat spuštění tohoto rozšíření v anonymním režimu, aktualizujte nastavení na obrazovce zde."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Nelze změnit chráněné soubory cookie - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Úspěšně nastaveny soubory cookie - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Nepodařilo se nastavit soubory cookie - "
+    },
+    "sa_col_name": {
+        "message": "Název"
+    },
+    "sa_col_key": {
+        "message": "Klíč"
+    },
+    "sa_col_value": {
+        "message": "Hodnota"
+    },
+    "sa_reload": {
+        "message": "Znovu načíst"
+    },
+    "sa_delete": {
+        "message": "Vymazat"
+    },
+    "sa_unprotect": {
+        "message": "Nechránit"
+    },
+    "sa_import": {
+        "message": "Import"
+    },
+    "sa_export": {
+        "message": "Vývozní"
+    },
+    "sa_search": {
+        "message": "Vyhledávání"
+    },
+    "sa_copy": {
+        "message": "Kopírovat"
+    },
+    "sa_view_json": {
+        "message": "Zobrazit JSON"
+    },
+    "sa_edit_json": {
+        "message": "Upravit JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Vymazat rychlé filtry"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Omezit maximální věk souborů cookie"
+    },
+    "sa_lbl_max_age": {
+        "message": "Maximální věk"
+    },
+    "sa_lbl_minute": {
+        "message": "Minut"
+    },
+    "sa_lbl_hour": {
+        "message": "hodiny"
+    },
+    "sa_lbl_day": {
+        "message": "Dny"
+    },
+    "sa_lbl_month": {
+        "message": "Měsíce"
+    },
+    "sa_lbl_year": {
+        "message": "roky"
+    },
+    "sa_invalid_json": {
+        "message": "Neplatný JSON"
+    },
+    "sa_block": {
+        "message": "Blok"
+    },
+    "sa_block_rules": {
+        "message": "Všechny blokované soubory cookie"
+    },
+    "sa_edit_block_rule": {
+        "message": "Upravit pravidlo blokování souborů cookie"
+    },
+    "sa_add_block_rule": {
+        "message": "Přidat pravidlo bloku cookie"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Neplatný formát souboru cookie."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Blokované soubory cookie - "
+    },
+    "sa_block_by_domain": {
+        "message": "Blokovat podle domény:"
+    },
+    "sa_block_by_name": {
+        "message": "Blokovat podle jména:"
+    },
+    "sa_block_by_value": {
+        "message": "Blokovat podle hodnoty:"
+    },
+    "sa_protect": {
+        "message": "Chránit"
+    },
+    "sa_all_backups": {
+        "message": "Všechny zálohy"
+    },
+    "sa_creation_date": {
+        "message": "Datum vzniku"
+    },
+    "sa_cookies": {
+        "message": "Počet souborů cookie"
+    },
+    "sa_invalid_format": {
+        "message": "Neplatný formát. Platné vlastnosti jsou: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Zkopírováno!"
+    },
+    "sa_saved": {
+        "message": "Uložené!"
+    },
+    "sa_restore": {
+        "message": "Obnovit soubory cookie"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Všechny domény"
+    },
+    "sa_path_root": {
+        "message": "Cesta = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = žádný"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = přísný"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = žádné omezení"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Všechny snímky"
+    }
+}

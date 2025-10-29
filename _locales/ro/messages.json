@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookie-uri, stocare locală și manager de stocare sesiune"
+    },
+    "sa_ext_description": {
+        "message": "Gestionați cu ușurință modulele cookie, stocarea locală și stocarea sesiunii pentru fila selectată."
+    },
+    "sa_ph_search": {
+        "message": "Căutați cheia sau valoarea..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Plasați aici cookie-urile de importat în format JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Plasați aici perechile cheie/valoare de importat în format JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Depozitare locală"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Stocare sesiune"
+    },
+    "sa_lbl_cookies": {
+        "message": "Cookie-uri"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Amintiți-vă ultima cale de descărcare"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Buton de activare pentru a copia JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Afișați 'StorageAce' în meniul contextual care se deschide prin clic dreapta"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Format de descărcare cookie"
+    },
+    "sa_lbl_name": {
+        "message": "Nume"
+    },
+    "sa_lbl_value": {
+        "message": "Continut"
+    },
+    "sa_lbl_domain": {
+        "message": "Domeniu"
+    },
+    "sa_lbl_path": {
+        "message": "Adresa (path)"
+    },
+    "sa_lbl_storeid": {
+        "message": "ID magazin"
+    },
+    "sa_lbl_expiration": {
+        "message": "Expirare"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Doar Domeniu"
+    },
+    "sa_lbl_session": {
+        "message": "Sesiune"
+    },
+    "sa_lbl_secure": {
+        "message": "Doar HTTPS"
+    },
+    "sa_lbl_httponly": {
+        "message": "Numai Http"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Copiați JWT"
+    },
+    "sa_btn_add": {
+        "message": "Adăuga"
+    },
+    "sa_btn_save": {
+        "message": "Salva"
+    },
+    "sa_btn_ok": {
+        "message": "BINE"
+    },
+    "sa_btn_cancel": {
+        "message": "Anulare"
+    },
+    "sa_btn_close": {
+        "message": "Închide"
+    },
+    "sa_back": {
+        "message": "Înapoi"
+    },
+    "sa_btn_save_settings": {
+        "message": "Salvează setările"
+    },
+    "sa_tltp_settings": {
+        "message": "Setări"
+    },
+    "sa_tltp_refresh": {
+        "message": "Reîmprospăta"
+    },
+    "sa_tltp_import_json": {
+        "message": "Importați JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Ștergeți elementele selectate"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Descărcați articolele selectate"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Copiați elementele selectate"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Vizualizați elementele selectate în format json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Editați elementele selectate în format json"
+    },
+    "sa_tltp_edit": {
+        "message": "Editați | ×"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Setați ca doar citire"
+    },
+    "sa_tltp_protected": {
+        "message": "Protejat"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Vedeți cookie-urile protejate pe toate domeniile"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Eliminați din lista de cookie-uri protejate"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ din $totalRowsCount$ selectat",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Înfrumuseţa"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Adăugați cookie"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Editați cookie"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Vizualizare cookie"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Adăugați cheia/valoarea"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Editați cheia/valoarea"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Toate cookie-urile protejate"
+    },
+    "sa_txt_rate": {
+        "message": "Evaluează StorageAce și oferă feedback"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Nu s-au gasit date"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "Adresa URL trebuie să aibă protocolul http(s)."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Nu s-a găsit niciun JWT în tipul de stocare selectat!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Vă rugăm să selectați cel puțin 1 articol!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Pentru a permite rularea acestei extensii în modul incognito, actualizați setarea de pe ecran aici."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Pentru a interzice rularea acestei extensii în modul incognito, actualizați setarea de pe ecran aici."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Nu se pot schimba cookie-urile protejate -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Setarea cookie-urilor – "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Eșuat la setarea cookie-urilor -"
+    },
+    "sa_col_name": {
+        "message": "Nume"
+    },
+    "sa_col_key": {
+        "message": "Cheie"
+    },
+    "sa_col_value": {
+        "message": "Valoare"
+    },
+    "sa_reload": {
+        "message": "Reîncărcare"
+    },
+    "sa_delete": {
+        "message": "Șterge"
+    },
+    "sa_unprotect": {
+        "message": "Deprotejați"
+    },
+    "sa_import": {
+        "message": "Import"
+    },
+    "sa_export": {
+        "message": "Export"
+    },
+    "sa_search": {
+        "message": "Căutare"
+    },
+    "sa_copy": {
+        "message": "Copie"
+    },
+    "sa_view_json": {
+        "message": "Vizualizați JSON"
+    },
+    "sa_edit_json": {
+        "message": "Editați JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Ștergeți filtrele rapide"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Limitați vârsta maximă a cookie-urilor"
+    },
+    "sa_lbl_max_age": {
+        "message": "Vârsta maximă"
+    },
+    "sa_lbl_minute": {
+        "message": "Minute"
+    },
+    "sa_lbl_hour": {
+        "message": "Ore"
+    },
+    "sa_lbl_day": {
+        "message": "Zile"
+    },
+    "sa_lbl_month": {
+        "message": "Luni"
+    },
+    "sa_lbl_year": {
+        "message": "Ani"
+    },
+    "sa_invalid_json": {
+        "message": "JSON nevalid"
+    },
+    "sa_block": {
+        "message": "Bloc"
+    },
+    "sa_block_rules": {
+        "message": "Toate cookie-urile blocate"
+    },
+    "sa_edit_block_rule": {
+        "message": "Editați regula bloc cookie"
+    },
+    "sa_add_block_rule": {
+        "message": "Adăugați regula bloc cookie"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Format cookie invalid."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Cookie-uri blocate -"
+    },
+    "sa_block_by_domain": {
+        "message": "Blocați după domeniu:"
+    },
+    "sa_block_by_name": {
+        "message": "Blocați după nume:"
+    },
+    "sa_block_by_value": {
+        "message": "Blocați după valoare:"
+    },
+    "sa_protect": {
+        "message": "Proteja"
+    },
+    "sa_all_backups": {
+        "message": "Toate copiile de rezervă"
+    },
+    "sa_creation_date": {
+        "message": "Data crearii"
+    },
+    "sa_cookies": {
+        "message": "Numărul de cookie-uri"
+    },
+    "sa_invalid_format": {
+        "message": "Format nevalid. Proprietățile valide sunt: ​​$validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Copiat!"
+    },
+    "sa_saved": {
+        "message": "Salvat!"
+    },
+    "sa_restore": {
+        "message": "Restaurați cookie-urile"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Toate domeniile"
+    },
+    "sa_path_root": {
+        "message": "Cale = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Niciunul"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Strict"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Nicio restricție"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Toate cadrele"
+    }
+}

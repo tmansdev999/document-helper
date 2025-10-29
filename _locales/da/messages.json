@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookies, Local Storage and Session Storage Manager"
+    },
+    "sa_ext_description": {
+        "message": "Administrer nemt cookies, lokal lagring og sessionslagring for den valgte fane."
+    },
+    "sa_ph_search": {
+        "message": "Søg nøgle eller værdi..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Placer her de cookies, der skal importeres i JSON-format"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Placer nøgle/værdi-parrene her, der skal importeres i JSON-format"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Lokal opbevaring"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Sessionslagring"
+    },
+    "sa_lbl_cookies": {
+        "message": "Cookies"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Husk sidste downloadsti"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Aktiver knap for at kopiere JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Vis 'StorageAce' i kontekstmenuen, der åbnes via højreklik"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Cookies Download Format"
+    },
+    "sa_lbl_name": {
+        "message": "Navn"
+    },
+    "sa_lbl_value": {
+        "message": "Værdi"
+    },
+    "sa_lbl_domain": {
+        "message": "Domæne"
+    },
+    "sa_lbl_path": {
+        "message": "Sti"
+    },
+    "sa_lbl_storeid": {
+        "message": "storeId"
+    },
+    "sa_lbl_expiration": {
+        "message": "udløbsdato"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "Kun vært"
+    },
+    "sa_lbl_session": {
+        "message": "Session"
+    },
+    "sa_lbl_secure": {
+        "message": "Sikker"
+    },
+    "sa_lbl_httponly": {
+        "message": "Kun HTTP"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Kopier JWT"
+    },
+    "sa_btn_add": {
+        "message": "Tilføje"
+    },
+    "sa_btn_save": {
+        "message": "Gemme"
+    },
+    "sa_btn_ok": {
+        "message": "OKAY"
+    },
+    "sa_btn_cancel": {
+        "message": "Afbestille"
+    },
+    "sa_btn_close": {
+        "message": "Tæt"
+    },
+    "sa_back": {
+        "message": "Tilbage"
+    },
+    "sa_btn_save_settings": {
+        "message": "Gem indstillinger"
+    },
+    "sa_tltp_settings": {
+        "message": "Indstillinger"
+    },
+    "sa_tltp_refresh": {
+        "message": "Opdater"
+    },
+    "sa_tltp_import_json": {
+        "message": "Importer JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Slet valgte elementer"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Download valgte elementer"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Kopier valgte elementer"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Se valgte elementer i json-format"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Rediger valgte elementer i json-format"
+    },
+    "sa_tltp_edit": {
+        "message": "Redigere"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Sæt som skrivebeskyttet"
+    },
+    "sa_tltp_protected": {
+        "message": "Beskyttet"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Se beskyttede cookies på tværs af alle domæner"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Fjern fra listen over beskyttede cookies"
+    },
+    "sa_txt_selected_count": {
+        "message": "$selectedRowsCount$ af $totalRowsCount$ valgt",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "forskønne"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Tilføj cookie"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Rediger cookie"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Se cookie"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Tilføj nøgle/værdi"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Rediger nøgle/værdi"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Alle beskyttede cookies"
+    },
+    "sa_txt_rate": {
+        "message": "Vurder StorageAce og giv feedback"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Ingen data fundet"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "URL skal have http(s) protokol."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Ingen JWT fundet i den valgte lagertype!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Vælg venligst mindst 1 vare!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "For at tillade, at denne udvidelse kører i inkognitotilstand, skal du opdatere indstillingen på skærmen her."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "For at ikke tillade, at denne udvidelse kører i inkognitotilstand, skal du opdatere indstillingen på skærmen her."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Kan ikke ændre beskyttede cookies -"
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Set cookies lykkedes -"
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Kunne ikke indstille cookies -"
+    },
+    "sa_col_name": {
+        "message": "Navn"
+    },
+    "sa_col_key": {
+        "message": "Nøgle"
+    },
+    "sa_col_value": {
+        "message": "Værdi"
+    },
+    "sa_reload": {
+        "message": "Genindlæs"
+    },
+    "sa_delete": {
+        "message": "Slet"
+    },
+    "sa_unprotect": {
+        "message": "Fjern beskyttelse"
+    },
+    "sa_import": {
+        "message": "Importere"
+    },
+    "sa_export": {
+        "message": "Eksport"
+    },
+    "sa_search": {
+        "message": "Søg"
+    },
+    "sa_copy": {
+        "message": "Kopi"
+    },
+    "sa_view_json": {
+        "message": "Se JSON"
+    },
+    "sa_edit_json": {
+        "message": "Rediger JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Ryd hurtige filtre"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Begræns maks. cookiealder"
+    },
+    "sa_lbl_max_age": {
+        "message": "Maksimal alder"
+    },
+    "sa_lbl_minute": {
+        "message": "Minutter"
+    },
+    "sa_lbl_hour": {
+        "message": "Timer"
+    },
+    "sa_lbl_day": {
+        "message": "Dage"
+    },
+    "sa_lbl_month": {
+        "message": "Måneder"
+    },
+    "sa_lbl_year": {
+        "message": "Flere år"
+    },
+    "sa_invalid_json": {
+        "message": "Ugyldig JSON"
+    },
+    "sa_block": {
+        "message": "Blok"
+    },
+    "sa_block_rules": {
+        "message": "Alle blokerede cookies"
+    },
+    "sa_edit_block_rule": {
+        "message": "Rediger blok-cookie-regel"
+    },
+    "sa_add_block_rule": {
+        "message": "Tilføj blok cookie-regel"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Ugyldigt cookie-format."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Blokerede cookies -"
+    },
+    "sa_block_by_domain": {
+        "message": "Bloker efter domæne:"
+    },
+    "sa_block_by_name": {
+        "message": "Bloker ved navn:"
+    },
+    "sa_block_by_value": {
+        "message": "Bloker efter værdi:"
+    },
+    "sa_protect": {
+        "message": "Beskytte"
+    },
+    "sa_all_backups": {
+        "message": "Alle sikkerhedskopier"
+    },
+    "sa_creation_date": {
+        "message": "Oprettelsesdato"
+    },
+    "sa_cookies": {
+        "message": "Cookie Count"
+    },
+    "sa_invalid_format": {
+        "message": "Ugyldigt format. Gyldige egenskaber er: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Kopieret!"
+    },
+    "sa_saved": {
+        "message": "Gem!"
+    },
+    "sa_restore": {
+        "message": "Gendan cookies"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Alle domæner"
+    },
+    "sa_path_root": {
+        "message": "Sti = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Ingen"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Strenge"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Ingen begrænsning"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Alle rammer"
+    }
+}

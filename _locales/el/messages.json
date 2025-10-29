@@ -1,0 +1,339 @@
+{
+    "sa_ext_title": {
+        "message": "StorageAce - Cookies, Local Storage και Session Storage Manager"
+    },
+    "sa_ext_description": {
+        "message": "Διαχειριστείτε εύκολα τα cookie, τον τοπικό χώρο αποθήκευσης και τον χώρο αποθήκευσης περιόδου λειτουργίας για την επιλεγμένη καρτέλα."
+    },
+    "sa_ph_search": {
+        "message": "Κλειδί ή τιμή αναζήτησης..."
+    },
+    "sa_ph_import_cookies_json": {
+        "message": "Τοποθετήστε εδώ τα cookies για εισαγωγή σε μορφή JSON"
+    },
+    "sa_ph_import_kv_pairs_json": {
+        "message": "Τοποθετήστε εδώ τα ζεύγη κλειδιών/τιμών για εισαγωγή σε μορφή JSON"
+    },
+    "sa_lbl_local_storage": {
+        "message": "Τοπική αποθήκευση"
+    },
+    "sa_lbl_session_storage": {
+        "message": "Αποθήκευση συνεδρίας"
+    },
+    "sa_lbl_cookies": {
+        "message": "Cookies"
+    },
+    "sa_lbl_url": {
+        "message": "URL"
+    },
+    "sa_lbl_rem_last_dwnld_path": {
+        "message": "Remember Last Download Path"
+    },
+    "sa_lbl_enable_copy_jwt": {
+        "message": "Κουμπί ενεργοποίησης για αντιγραφή JWT"
+    },
+    "sa_lbl_show_context_menu": {
+        "message": "Εμφάνιση 'StorageAce' στο μενού περιβάλλοντος που ανοίγει με δεξί κλικ"
+    },
+    "sa_lbl_cookies_dwnld_format": {
+        "message": "Μορφή λήψης cookies"
+    },
+    "sa_lbl_name": {
+        "message": "Ονομα"
+    },
+    "sa_lbl_value": {
+        "message": "Αξία"
+    },
+    "sa_lbl_domain": {
+        "message": "Όνομα χώρου"
+    },
+    "sa_lbl_path": {
+        "message": "Path"
+    },
+    "sa_lbl_storeid": {
+        "message": "Αναγνωριστικό καταστήματος"
+    },
+    "sa_lbl_expiration": {
+        "message": "Λήξη"
+    },
+    "sa_lbl_samesite": {
+        "message": "SameSite"
+    },
+    "sa_lbl_hostonly": {
+        "message": "HostOnly"
+    },
+    "sa_lbl_session": {
+        "message": "Συνεδρία"
+    },
+    "sa_lbl_secure": {
+        "message": "Ασφαλής"
+    },
+    "sa_lbl_httponly": {
+        "message": "HttpOnly"
+    },
+    "sa_btn_copy_jwt": {
+        "message": "Αντιγραφή JWT"
+    },
+    "sa_btn_add": {
+        "message": "Προσθήκη"
+    },
+    "sa_btn_save": {
+        "message": "Αποθηκεύσετε"
+    },
+    "sa_btn_ok": {
+        "message": "ΕΝΤΑΞΕΙ"
+    },
+    "sa_btn_cancel": {
+        "message": "Ματαίωση"
+    },
+    "sa_btn_close": {
+        "message": "Κλείσε"
+    },
+    "sa_back": {
+        "message": "Πίσω"
+    },
+    "sa_btn_save_settings": {
+        "message": "Αποθήκευση ρυθμίσεων"
+    },
+    "sa_tltp_settings": {
+        "message": "Ρυθμίσεις"
+    },
+    "sa_tltp_refresh": {
+        "message": "Φρεσκάρω"
+    },
+    "sa_tltp_import_json": {
+        "message": "Εισαγωγή JSON"
+    },
+    "sa_tltp_clear_selected": {
+        "message": "Διαγραφή επιλεγμένων στοιχείων"
+    },
+    "sa_tltp_download_selected": {
+        "message": "Λήψη επιλεγμένων στοιχείων"
+    },
+    "sa_tltp_copy_selected": {
+        "message": "Αντιγραφή επιλεγμένων στοιχείων"
+    },
+    "sa_tltp_view_selected": {
+        "message": "Προβολή επιλεγμένων στοιχείων σε μορφή json"
+    },
+    "sa_tltp_edit_selected": {
+        "message": "Επεξεργασία επιλεγμένων στοιχείων σε μορφή json"
+    },
+    "sa_tltp_edit": {
+        "message": "Επεξεργασία"
+    },
+    "sa_tltp_set_readonly": {
+        "message": "Ορισμός ως μόνο για ανάγνωση"
+    },
+    "sa_tltp_protected": {
+        "message": "Προστατευμένο"
+    },
+    "sa_tltp_view_all_protected": {
+        "message": "Προβολή προστατευμένων cookie σε όλους τους τομείς"
+    },
+    "sa_tltp_remove_protection": {
+        "message": "Κατάργηση από τη λίστα προστατευμένων cookies"
+    },
+    "sa_txt_selected_count": {
+        "message": "Επιλέχτηκε $selectedRowsCount$ από $totalRowsCount$",
+        "placeholders": {
+            "selectedRowsCount": {
+                "content": "$1"
+            },
+            "totalRowsCount": {
+                "content": "$2"
+            }
+        }
+    },
+    "sa_txt_beautify": {
+        "message": "Καλλωπίζω"
+    },
+    "sa_txt_add_cookie_title": {
+        "message": "Προσθήκη cookie"
+    },
+    "sa_txt_edit_cookie_title": {
+        "message": "Επεξεργασία cookie"
+    },
+    "sa_txt_view_cookie_title": {
+        "message": "Προβολή cookie"
+    },
+    "sa_txt_add_kv_title": {
+        "message": "Προσθήκη κλειδιού/τιμής"
+    },
+    "sa_txt_edit_kv_title": {
+        "message": "Επεξεργασία κλειδιού/τιμής"
+    },
+    "sa_txt_protected_cookies_title": {
+        "message": "Όλα τα προστατευμένα cookies"
+    },
+    "sa_txt_rate": {
+        "message": "Βαθμολογήστε το StorageAce και παρέχετε σχόλια"
+    },
+    "sa_msg_no_data_found": {
+        "message": "Δε βρέθηκαν δεδομένα"
+    },
+    "sa_msg_invalid_web_url": {
+        "message": "Η διεύθυνση URL πρέπει να έχει πρωτόκολλο http(s)."
+    },
+    "sa_msg_no_jwt_found": {
+        "message": "Δεν βρέθηκε JWT στον επιλεγμένο τύπο αποθήκευσης!"
+    },
+    "sa_msg_selet_atleast_1_item": {
+        "message": "Παρακαλώ επιλέξτε τουλάχιστον 1 στοιχείο!"
+    },
+    "sa_msg_allow_incognito": {
+        "message": "Για να επιτραπεί η εκτέλεση αυτής της επέκτασης σε κατάσταση ανώνυμης περιήγησης, ενημερώστε τη ρύθμιση στην οθόνη εδώ."
+    },
+    "sa_msg_disallow_incognito": {
+        "message": "Για να μην επιτρέπεται η εκτέλεση αυτής της επέκτασης σε κατάσταση ανώνυμης περιήγησης, ενημερώστε τη ρύθμιση στην οθόνη εδώ."
+    },
+    "sa_msg_warn_ck_initial": {
+        "message": "Δεν είναι δυνατή η αλλαγή των προστατευμένων cookie - "
+    },
+    "sa_msg_success_ck_initial": {
+        "message": "Ορισμός cookie με επιτυχία - "
+    },
+    "sa_msg_error_ck_initial": {
+        "message": "Αποτυχία ορισμού cookie - "
+    },
+    "sa_col_name": {
+        "message": "Ονομα"
+    },
+    "sa_col_key": {
+        "message": "Κλειδί"
+    },
+    "sa_col_value": {
+        "message": "Αξία"
+    },
+    "sa_reload": {
+        "message": "Γεμίζω πάλι"
+    },
+    "sa_delete": {
+        "message": "Διαγράφω"
+    },
+    "sa_unprotect": {
+        "message": "Αποπροστασία"
+    },
+    "sa_import": {
+        "message": "Εισαγωγή"
+    },
+    "sa_export": {
+        "message": "Εξαγωγή"
+    },
+    "sa_search": {
+        "message": "Αναζήτηση"
+    },
+    "sa_copy": {
+        "message": "Αντίγραφο"
+    },
+    "sa_view_json": {
+        "message": "Προβολή JSON"
+    },
+    "sa_edit_json": {
+        "message": "Επεξεργασία JSON"
+    },
+    "sa_clear_quick_filters": {
+        "message": "Διαγραφή γρήγορων φίλτρων"
+    },
+    "sa_lbl_limit_max_age": {
+        "message": "Limit Max Cookie Age"
+    },
+    "sa_lbl_max_age": {
+        "message": "Μέγιστη ηλικία"
+    },
+    "sa_lbl_minute": {
+        "message": "Λεπτά"
+    },
+    "sa_lbl_hour": {
+        "message": "Ωρες"
+    },
+    "sa_lbl_day": {
+        "message": "Ημέρες"
+    },
+    "sa_lbl_month": {
+        "message": "Μήνες"
+    },
+    "sa_lbl_year": {
+        "message": "Χρόνια"
+    },
+    "sa_invalid_json": {
+        "message": "Μη έγκυρο JSON"
+    },
+    "sa_block": {
+        "message": "ΟΙΚΟΔΟΜΙΚΟ ΤΕΤΡΑΓΩΝΟ"
+    },
+    "sa_block_rules": {
+        "message": "Όλα τα αποκλεισμένα cookies"
+    },
+    "sa_edit_block_rule": {
+        "message": "Επεξεργασία κανόνα για cookie μπλοκ"
+    },
+    "sa_add_block_rule": {
+        "message": "Προσθήκη αποκλεισμού κανόνα cookie"
+    },
+    "sa_invalid_cookie_format": {
+        "message": "Μη έγκυρη μορφή cookie."
+    },
+    "sa_msg_block_ck_initial": {
+        "message": "Αποκλεισμένα cookies - "
+    },
+    "sa_block_by_domain": {
+        "message": "Αποκλεισμός κατά τομέα:"
+    },
+    "sa_block_by_name": {
+        "message": "Αποκλεισμός με όνομα:"
+    },
+    "sa_block_by_value": {
+        "message": "Αποκλεισμός κατά τιμή:"
+    },
+    "sa_protect": {
+        "message": "Προστατεύω"
+    },
+    "sa_all_backups": {
+        "message": "Όλα τα αντίγραφα ασφαλείας"
+    },
+    "sa_creation_date": {
+        "message": "Ημερομηνία δημιουργίας"
+    },
+    "sa_cookies": {
+        "message": "Αριθμός cookie"
+    },
+    "sa_invalid_format": {
+        "message": "Μη έγκυρη μορφή. Οι έγκυρες ιδιότητες είναι: $validKeys$",
+        "placeholders": {
+            "validKeys": {
+                "content": "$1"
+            }
+        }
+    },
+    "sa_copied": {
+        "message": "Αντιγράφηκε!"
+    },
+    "sa_saved": {
+        "message": "Σώθηκε!"
+    },
+    "sa_restore": {
+        "message": "Επαναφορά cookies"
+    },
+    "sa_lbl_all_domains": {
+        "message": "Όλοι οι τομείς"
+    },
+    "sa_path_root": {
+        "message": "Διαδρομή = /"
+    },
+    "sa_samesite_none": {
+        "message": "SameSite = Κανένα"
+    },
+    "sa_samesite_lax": {
+        "message": "SameSite = Lax"
+    },
+    "sa_samesite_strict": {
+        "message": "SameSite = Αυστηρός"
+    },
+    "sa_samesite_no_restriction": {
+        "message": "SameSite = Χωρίς περιορισμούς"
+    },
+    "sa_lbl_all_frames": {
+        "message": "Όλα τα καρέ"
+    }
+}
